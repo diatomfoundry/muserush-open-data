@@ -1,0 +1,317 @@
+[
+  {
+    "cond": "خصم 20% على تراخيص وترقيات Live 12 منذ 2026-11-10 مع ترقية مجانية مماثلة إلى Live 13 حتى إطلاقه مطلع 2027. لا يجتمع الخصم مع عروض EDU أو التقسيط. وتنتهي عروض Move وPush 3 وUpgrade kit في 2026-11-30.",
+    "expires": null,
+    "src": "https://www.ableton.com/en/shop/live/",
+    "title": "Ableton Live 12 · عرض بسعر مخفّض",
+    "tool": "ableton-live"
+  },
+  {
+    "cond": "توفر Adobe إصدارًا مجانيًا لمدارس التعليم الابتدائي والثانوي ومعلميها وطلابها. يُدار الوصول عبر البرنامج التعليمي.",
+    "expires": null,
+    "src": "https://www.adobe.com/education/express/",
+    "title": "Adobe Express for Education · وصول للمدارس",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "تعرض صفحة Adobe في الولايات المتحدة تجربة لمدة 30 يومًا. تبدأ الفوترة بعدها ما لم تُلغَ مقدمًا. يتجدد الاشتراك حتى الإلغاء.",
+    "expires": null,
+    "src": "https://www.adobe.com/express/pricing",
+    "title": "Adobe Express Premium · تجربة مجانية",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "عدد محدود من عمليات التوليد المجانية يوميًا حسب النموذج ونوع الوسائط والمنطقة.",
+    "expires": null,
+    "src": "https://www.adobe.com/products/firefly/plans.html",
+    "title": "Adobe Firefly · وصول مجاني",
+    "tool": "adobe-firefly"
+  },
+  {
+    "cond": "عالج ساعتين من الصوت مجانًا كل شهر. تتضمن المخرجات المجانية علامة صوتية قصيرة من Auphonic. لا يُرحّل الوقت غير المستخدم. لا تذكر صفحة الأسعار تاريخ انتهاء.",
+    "expires": null,
+    "src": "https://auphonic.com/pricing",
+    "title": "Auphonic Free · وصول مجاني",
+    "tool": "auphonic"
+  },
+  {
+    "cond": "يتوفر Blender بلا اشتراك بموجب GNU GPL. تحقق من التراخيص المنفصلة للأصول والإضافات الخارجية.",
+    "expires": null,
+    "src": "https://github.com/blender/blender/blob/main/COPYING",
+    "title": "Blender · حزمة ثلاثية الأبعاد مفتوحة المصدر",
+    "tool": "blender"
+  },
+  {
+    "cond": "مجاني للمعلمين والطلاب المؤهلين في التعليم الابتدائي والثانوي. ينضم الطلاب بدعوة من المعلم.",
+    "expires": null,
+    "src": "https://www.canva.com/help/about-canva-for-education/",
+    "title": "Canva Education · وصول للمدارس",
+    "tool": "canva"
+  },
+  {
+    "cond": "أدوات التصميم الأساسية مجانية. لكل ميزة ذكاء اصطناعي حصتها الخاصة.",
+    "expires": null,
+    "src": "https://www.canva.com/pricing/",
+    "title": "Canva · وصول مجاني",
+    "tool": "canva"
+  },
+  {
+    "cond": "تتيح خطة Hobby استخدامًا محدودًا لميزات الوكيل.",
+    "expires": null,
+    "src": "https://cursor.com/pricing",
+    "title": "Cursor · وصول مجاني",
+    "tool": "cursor"
+  },
+  {
+    "cond": "قد يحصل الطلاب بعد التحقق على سنة من Pro وفق المؤسسة التعليمية والمنطقة.",
+    "expires": null,
+    "src": "https://www.cursor.com/en/students",
+    "title": "Cursor · عرض Pro للطلاب",
+    "tool": "cursor"
+  },
+  {
+    "cond": "تحرير مجاني ضمن حدود الاستخدام. راجع مقارنة الخطط لمعرفة حصة كل ميزة.",
+    "expires": null,
+    "src": "https://www.descript.com/pricing",
+    "title": "Descript · وصول مجاني",
+    "tool": "descript"
+  },
+  {
+    "cond": "تبلغ تكلفة Creator ‏11 دولارًا للشهر الأول ثم 22 دولارًا شهريًا. لا تحدد صفحة الأسعار الرسمية موعد انتهاء العرض.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Creator · عرض بسعر مخفّض",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "الخطة المجانية الدائمة (0$) توفر 10,000 رصيد شهريًا لتوليد الصوت والنسخ والمؤثرات والموسيقى والصور و3 مشاريع Studio. ليست عرضًا مؤقتًا ولا تشمل الترخيص التجاري للخطط المدفوعة.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Free · أرصدة شهرية مجانية",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "تتضمن خطة ElevenCreative المجانية 10,000 رصيد شهريًا. تحقق من الترخيص التجاري في مقارنة الخطط قبل النشر.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Free · وصول مجاني",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "يشمل العرض الطلابي الرسمي 3 أشهر مجانية من ElevenCreative وElevenAgents وElevenAPI، وسنة مجانية واحدة من ElevenReader Ultra. وهو لطلاب الجامعات بعمر 18 عامًا فأكثر في الولايات المتحدة وكندا ودول الاتحاد الأوروبي الـ27 وأستراليا والمملكة المتحدة. لم يُعلن موعد موحد للتقديم. يحدد البرنامج الطلابي الرسمي الأهلية. خصم اشتراكات الجمعة السوداء عرض منفصل.",
+    "expires": null,
+    "src": "https://elevenlabs.io/blog/introducing-elevenlabs-for-students",
+    "title": "ElevenLabs for Students · وصول مجاني",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "توفر صفحة النموذج الرسمية توليد صور 2K أو التعديل بصورة مرجعية واحدة؛ وتختلف المحاولات المجانية حسب الحملة وأهلية الحساب وتظهر قبل التوليد. عند عدم توفر محاولات مجانية تُحتسب أسعار أرصدة وAPI لدى fal.",
+    "expires": null,
+    "src": "https://fal.ai/minimax-h3-image",
+    "title": "MiniMax H3 Image on fal · وصول مجاني",
+    "tool": "fal"
+  },
+  {
+    "cond": "سجّل الدخول إلى حساب fal أُنشئ خلال آخر 7 أيام للحصول على عمليتي توليد ويب مجانيتين عبر Seedance 2.5. تحقّق من وسيلة دفع خلال 7 أيام من إنشاء الحساب لتحصل على 3 إضافية، أي 5 إجمالًا، بلا منح بأثر رجعي. مدة كل توليد 10 ثوانٍ بدقة 480p. يسري العرض في Seedance 2.5 playground وfal sandbox وfal Agent. تبقى Workflows وطلبات API مدفوعة. لا يعلن الموقع الرسمي تاريخ انتهاء موحدًا.",
+    "expires": null,
+    "src": "https://fal.ai/seedance-2.5",
+    "title": "fal Seedance 2.5 · وصول مجاني",
+    "tool": "fal"
+  },
+  {
+    "cond": "لا يتطلب التسجيل بطاقة. يكلّف طلب توليد واحد 10 أرصدة ويعطي نسختين من الأغنية. يمكن للحسابات المؤهلة بحسب المنطقة طلب رصيدين إضافيين مرة يوميًا. المقاطع المجانية عامة ويمكن بثّها أو مشاركة صفحاتها العامة. يتطلب التنزيل والوضع الخاص وV6 وV6 Wild والترخيص التجاري الدفع. لا يوجد تاريخ انتهاء محدد.",
+    "expires": null,
+    "src": "https://gensong.ai/",
+    "title": "GenSong Free · أرصدة يومية مجانية",
+    "tool": "gensong"
+  },
+  {
+    "cond": "تتيح Higgsfield MCP حاليًا تجربة مدتها 72 ساعة مقابل 0 دولار، مع وصول غير محدود إلى نماذج رائدة للفيديو والصور والصوت. تبدأ مدة الـ72 ساعة من لحظة بدء كل مستخدم تجربته، ولا يوجد تاريخ انتهاء تقويمي موحّد. يمكنك الإلغاء في أي وقت، ويصلك بريد إلكتروني للتذكير قبل انتهاء التجربة. إذا لم تُلغِ، ينتقل حسابك تلقائيًا إلى Higgsfield Ultra بعد 72 ساعة مع خصم 40% على الشهر الأول. ولا يذكر المنشور السعر الأساسي لباقة Ultra أو سعر التجديد اللاحق.",
+    "expires": null,
+    "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
+    "title": "Higgsfield MCP · تجربة مجانية",
+    "tool": "higgsfield-mcp"
+  },
+  {
+    "cond": "تستمر الحملة من 19 أكتوبر إلى 14 ديسمبر 2026، وتبدأ أسعار الجمعة السوداء الكاملة في 9 نوفمبر. عند اختيار مدة 48 شهرًا، يعادل سعر Premium ‏1.99 دولارًا شهريًا (بدفع 95.52 دولارًا مقدمًا)، ثم يتجدد بسعر 10.99 دولارًا شهريًا للمدة نفسها. ويعادل سعر Unlimited ‏2.79 دولارًا شهريًا (بدفع 133.92 دولارًا مقدمًا)، ثم يتجدد بسعر 16.99 دولارًا شهريًا. وترتفع حصص نقاط الذكاء الاصطناعي الترويجية من 250 و500 المعتادة إلى 500 و1,000 على التوالي. ولا حاجة إلى رمز خصم. تأكد من المدة المؤهلة وسعر التجديد عند الدفع؛ فلم يُذكر وقت الانتهاء أو المنطقة الزمنية.",
+    "expires": "2026-12-14",
+    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
+    "title": "Hostinger AI Builder · عرض بسعر مخفّض",
+    "tool": "hostinger-ai-builder"
+  },
+  {
+    "cond": "يمكن للحسابات الجديدة طلب 20 رصيدًا لمرة واحدة بلا بطاقة. قد يعدّل المزوّد الرصيد أو يوقفه وقد ينفد مؤقتًا عند ارتفاع الطلب. لا يوجد موعد انتهاء عام معلن. مخرجات الخطة المجانية للمشاريع الشخصية فقط. لا تمنح الترقية حقوقًا تجارية للمخرجات السابقة.",
+    "expires": null,
+    "src": "https://www.hyperdream.co/terms",
+    "title": "Hyperdream · وصول مجاني",
+    "tool": "hyperdream"
+  },
+  {
+    "cond": "قد تحصل الحسابات المجانية المؤهلة المسجّلة عبر Google أو Apple أو Microsoft على أرصدة أسبوعية متغيرة.",
+    "expires": null,
+    "src": "https://ideogram.ai/pricing/",
+    "title": "Ideogram · وصول مجاني",
+    "tool": "ideogram"
+  },
+  {
+    "cond": "تتضمن الخطة المجانية 10 أرصدة وتصديرًا بدقة 720p بعلامة مائية حتى 4 دقائق لكل ملف، وبحد 30 دقيقة شهريًا، مع 5 غيغابايت للتخزين. تُحفظ ملفات المشاريع المجانية 3 أيام. لا تجربة للخطط المدفوعة ولا تاريخ انتهاء معلن للخطة المجانية.",
+    "expires": null,
+    "src": "https://www.kapwing.com/pricing",
+    "title": "Kapwing Free · وصول مجاني",
+    "tool": "kapwing"
+  },
+  {
+    "cond": "من 2026-11-17 الساعة 09:00 حتى 2026-12-10 الساعة 09:00 PT (UTC-08:00). خصم تلقائي 40% دون رمز على الحزم الفردية والسنة الأولى للخطط السنوية المؤهلة، ويتجدد بالسعر العادي (Teams بـ 569$/مقعد للسنة الأولى).",
+    "expires": "2026-12-10",
+    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
+    "title": "KitBash3D Cyber Month · عرض بسعر مخفّض",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "تسرد صفحة المساعدة الرسمية أصول Cargo المجانية والحزم المجانية على الموقع. تتطلب الحزم الكاملة وتنزيل FBX/OBJ التسجيل وإتمام طلب مجاني. يجوز الاستخدام الشخصي أو التجاري عند دمج الأصول في عمل أكبر يضم قدرًا ملموسًا من المحتوى الجديد. تُحظر إعادة بيعها مستقلة. قد يعدّل المزوّد الوصول المجاني أو ينهيه دون تاريخ ثابت معلن.",
+    "expires": null,
+    "src": "https://help.kitbash3d.com/en/articles/6449598-do-you-offer-free-assets",
+    "title": "KitBash3D free Kits and Cargo assets for use within a larger work · وصول مجاني",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "مستمر",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea Free · أرصدة يومية مجانية",
+    "tool": "krea"
+  },
+  {
+    "cond": "لمشتريات الاشتراك السنوي المؤهلة في Pro أو Max فقط. لم يُذكر تاريخ الانتهاء؛ راجع صفحة العرض. تستمر الميزة 14 يومًا وليست تجربة مجانية غير مشروطة.",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea · أرصدة ومزايا إضافية",
+    "tool": "krea"
+  },
+  {
+    "cond": "تتضمن خطة Starter المجانية 10 دقائق من المعالجة في قائمة Relaxed Queue. لا يذكر الموقع الرسمي تجديدًا شهريًا أو تاريخ انتهاء. يمكنك شراء دقائق Fast لمعالجة أسرع.",
+    "expires": null,
+    "src": "https://www.lalal.ai/pricing/",
+    "title": "LALAL.AI Starter · وصول مجاني",
+    "tool": "lalal"
+  },
+  {
+    "cond": "تعرض صفحة الأسعار 100 رصيد يتجدد يوميًا. تحقق في حسابك من النماذج والعروض المشمولة.",
+    "expires": null,
+    "src": "https://www.lovart.ai/pricing",
+    "title": "Lovart · وصول مجاني",
+    "tool": "lovart"
+  },
+  {
+    "cond": "مستمر؛ حتى 10 مهام في قائمة الانتظار؛ الأصول عامة بموجب CC BY 4.0 (يتطلب الاستخدام التجاري نسب العمل إلى Meshy)",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy Free · أرصدة شهرية مجانية",
+    "tool": "meshy"
+  },
+  {
+    "cond": "للمشتركين الجدد في فئة Pro (السعر العادي 20$/شهر)؛ يشمل 1,000 رصيد شهريًا وملكية تجارية كاملة",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy Pro · عرض بسعر مخفّض",
+    "tool": "meshy"
+  },
+  {
+    "cond": "تجربة مجانية مستمرة",
+    "expires": null,
+    "src": "https://murf.ai/pricing",
+    "title": "Murf API · وصول مجاني",
+    "tool": "murf"
+  },
+  {
+    "cond": "تمنح الخطة الرسمية بسعر 0 دولار 5 دقائق لمرة واحدة، مع علامة مائية صغيرة ومن دون بطاقة ائتمان. يشترك التطبيق وواجهة API وDemoMaker في الرصيد. هذه خطة مستمرة بلا تاريخ انتهاء معلن. تحقّق بصورة منفصلة من شروط الاستخدام التجاري للمحتوى المولّد.",
+    "expires": null,
+    "src": "https://narrateai.app/",
+    "title": "NarrateAI Free · وصول مجاني",
+    "tool": "narrateai"
+  },
+  {
+    "cond": "يذكر المنشور الرسمي خصم 40% على السنة الأولى أو 30% على الشهر الأول من Business حتى 2026-12-14 الساعة 23:59 بتوقيت المحيط الهادئ. يتشارك حتى 60 عضوًا الرصيد بلا رسوم لكل مقعد، مع ميزانيات للأعضاء والمشاريع وصلاحيات حسب الأدوار وترخيص تجاري. تحقّق عند الدفع من السعر النهائي بالدولار والأهلية والضرائب والتجديد وأي رمز خصم. لعرض الجمعة السوداء للحسابات الشخصية المنتهي في 30 نوفمبر شروط مستقلة.",
+    "expires": "2026-12-14",
+    "src": "https://x.com/openart_ai/status/2125357248654520825",
+    "title": "OpenArt Business Cyber Monday · عرض بسعر مخفّض",
+    "tool": "openart"
+  },
+  {
+    "cond": "تتضمن Free ‏60 رصيدًا شهريًا. يمكن للمستخدمين الجدد تجربة Pro مدة 7 أيام دون بطاقة، ثم اختيار خطة مدفوعة أو البقاء على Free. يحمل التصدير المجاني علامة مائية. يحدد الجدول 3 أيام لتصدير MP4 ودقة تصل إلى 1080p للمقاطع. لا يوجد موعد انتهاء عام معلن.",
+    "expires": null,
+    "src": "https://www.opus.pro/",
+    "title": "OpusClip Free · تجربة مجانية",
+    "tool": "opusclip"
+  },
+  {
+    "cond": "تتوفر أرصدة مجانية. تختلف الحصص اليومية بين الصفحات الرسمية. تحقق من الرصيد وحقوق الاستخدام في حسابك.",
+    "expires": null,
+    "src": "https://www.recraft.ai/pricing",
+    "title": "Recraft · وصول مجاني",
+    "tool": "recraft"
+  },
+  {
+    "cond": "يُمنح الرصيد البالغ 125 مرة واحدة. تحمل مقاطع الخطة المجانية علامة مائية.",
+    "expires": null,
+    "src": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+    "title": "Runway Free · أرصدة ومزايا إضافية",
+    "tool": "runway"
+  },
+  {
+    "cond": "مستمر؛ للاستخدام الشخصي والتقييم فقط؛ يتجدد الرصيد يوميًا ولا يُرحّل",
+    "expires": null,
+    "src": "https://www.scenario.com/pricing",
+    "title": "Scenario Free · أرصدة يومية مجانية",
+    "tool": "scenario"
+  },
+  {
+    "cond": "تعرض صفحة الأسعار الرسمية خصمًا إضافيًا 30% على الخطط السنوية بمؤقت تنازلي دون تاريخ تقويمي ثابت. الخطة المجانية تتضمن v6-mini والمدفوعة v6 وv6-wild، وتختلف الحقوق التجارية حسب الباقة.",
+    "expires": null,
+    "src": "https://suno.com/pricing",
+    "title": "Suno · عرض بسعر مخفّض",
+    "tool": "suno"
+  },
+  {
+    "cond": "يتجدد 50 رصيدًا يوميًا. أغاني الخطة المجانية للاستخدام الشخصي غير التجاري.",
+    "expires": null,
+    "src": "https://help.suno.com/en/articles/9601601",
+    "title": "Suno Free · أرصدة يومية مجانية",
+    "tool": "suno"
+  },
+  {
+    "cond": "200 رصيد شهريًا في Studio دون بطاقة دفع. لاستخدام الواجهة البرمجية شروط منفصلة.",
+    "expires": null,
+    "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
+    "title": "Tripo Studio · وصول مجاني",
+    "tool": "tripo3d"
+  },
+  {
+    "cond": "توضح الوثائق الرسمية أن الرمز BLACKFRIDAY2026 يمنح خصم 60% على Lifetime Premium حتى 2026-12-15 (بسعر 79.20$ وقت الفحص). ينطبق على Lifetime Premium فقط، وتُحتسب واجهات API والتخزين السحابي بشكل منفصل.",
+    "expires": "2026-12-15",
+    "src": "https://typingmind.com/buy",
+    "title": "TypingMind Lifetime Premium · عرض وصول مدى الحياة",
+    "tool": "typingmind"
+  },
+  {
+    "cond": "10 أرصدة يوميًا، ثم حصة منفصلة قدرها 100 شهريًا. لا تُرحّل الأرصدة. الحد للمقاطع الطويلة ثلاثة يوميًا.",
+    "expires": null,
+    "src": "https://help.udio.com/en/articles/10739134-credits-and-credit-limits",
+    "title": "Udio · وصول مجاني",
+    "tool": "udio"
+  },
+  {
+    "cond": "لمستخدمي Unity Personal (الإصدار 6.0+)؛ تتطلب وسيلة دفع؛ تتجدد تلقائيًا بسعر 10$/شهر ما لم يتم الإلغاء",
+    "expires": null,
+    "src": "https://unity.com/products/ai",
+    "title": "Unity Personal AI · تجربة مجانية",
+    "tool": "unity-ai-tools"
+  },
+  {
+    "cond": "تتوفر أرصدة تجريبية للحسابات الجديدة ومكافآت دخول يومية. راجع حسابك لمعرفة الرصيد وشروط الأهلية.",
+    "expires": null,
+    "src": "https://www.vidu.com/pricing",
+    "title": "Vidu · وصول مجاني",
+    "tool": "vidu"
+  }
+]

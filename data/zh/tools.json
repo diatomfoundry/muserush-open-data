@@ -1,0 +1,3330 @@
+[
+  {
+    "checked": "2026-11-25",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Ableton Live 12",
+    "plans": [
+      {
+        "name": "Live 12 Intro",
+        "price": "US$79 during the current offer; regular US$99"
+      },
+      {
+        "name": "Live 12 Standard",
+        "price": "US$279 during the current offer; regular US$349"
+      },
+      {
+        "name": "Live 12 Suite",
+        "price": "US$599 during the current offer; regular US$749"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.ableton.com/en/shop/live/"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "请核对素材许可及所用功能的条款。",
+    "free": "有免费档，另有高级版试用及教育版",
+    "name": "Adobe Express",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按作品及素材类型核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.adobe.com/express/pricing"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "请按方案和素材核对官方条款。",
+    "free": "每日可有限免费生成。适用范围和限制因模型、媒体类型和地区而异。",
+    "name": "Adobe Firefly",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.adobe.com/products/firefly/plans.html"
+  },
+  {
+    "checked": "2026-10-31",
+    "commercial": "Free：非商用+须署名（版权归 AIVA）。Standard：版权归 AIVA（卡面未明文商用）。Pro：版权归你——可无限制变现。使用前请核实。",
+    "free": "Free Forever €0 — 非商用；须给 AIVA 署名；每月 3 次下载；约最长 3 分钟；MP3 & MIDI",
+    "name": "AIVA",
+    "plans": [
+      {
+        "name": "Free Forever",
+        "price": "€0"
+      },
+      {
+        "name": "Standard (Annual)",
+        "price": "€11/month +VAT"
+      },
+      {
+        "name": "Pro (Annual)",
+        "price": "€33/month +VAT"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "platform",
+        "summary": "Free Forever：非商用；须给 AIVA 署名；版权归 AIVA；每月 3 次下载。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "conditional",
+        "ownership": "platform",
+        "summary": "Standard 年付 €11/月+VAT：版权归 AIVA；每月 15 次下载。卡面未明文商用——conditional，待核 ToS。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "Pro 年付 €33/月+VAT：版权归你；可无限制变现；每月 300 次下载；全格式。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.aiva.ai/pricing"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "公开价卡明确面向 Anything World for Unity；不能推断适用于处理 API。条款称通过 REST 或 Python 使用处理 API 须取得服务商授权；产品集成或再分发处理模型须显著披露，除非获书面豁免。使用前核实适用商用及输出权利。",
+    "free": "Individual $0/月 — 学生与个人免费；机构近12月收入/融资<$100K；1 seat；无限 3D 模型与动画",
+    "name": "Anything World (Everything Universe)",
+    "plans": [
+      {
+        "name": "Individual",
+        "price": "$0/month"
+      },
+      {
+        "name": "Micro",
+        "price": "$50/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$250/month"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "2026-11-02 已在 anything.world/pricing 核验收入门槛美元档。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://anything.world/pricing"
+  },
+  {
+    "checked": "2026-10-29",
+    "commercial": "官方定价页已核对（标价不含增值税）；商用与权属条款请以官方条款为准。",
+    "free": "Free 2 小时处理音频/月（含 Auphonic jingle；免费额度不累积）",
+    "name": "Auphonic",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Recurring S",
+        "price": "USD13/mo (EUR12); yearly equiv USD11/mo"
+      },
+      {
+        "name": "Recurring M",
+        "price": "USD30/mo (EUR28); yearly equiv USD25/mo"
+      },
+      {
+        "name": "Recurring L",
+        "price": "USD64/mo (EUR58); yearly equiv USD52/mo"
+      },
+      {
+        "name": "Recurring XL",
+        "price": "USD136/mo (EUR117); yearly equiv USD113/mo"
+      },
+      {
+        "name": "Recurring XXL",
+        "price": "USD290/mo (EUR250); yearly equiv USD245/mo"
+      },
+      {
+        "name": "One-Time Credits",
+        "price": "from USD12 / 5h (do not expire)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方 Auphonic USD/EUR 档取自 auphonic.com/pricing。Free 2h；Recurring S–XXL USD13–290；One-Time 5h/$12 起。标价不含 VAT。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://auphonic.com/pricing"
+  },
+  {
+    "checked": "2026-10-30",
+    "commercial": "PRO 档包含 API 与 SDK（官方文档说明 API 仅面向付费方案）；商用与权属细则请以官方条款为准。",
+    "free": "官方公开页面未完整展开免费及低档方案，请以官网最新说明为准。",
+    "name": "Avaturn",
+    "plans": [
+      {
+        "name": "PRO",
+        "price": "$800/month"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方 PRO 档为 $800/月（含最多 1,000 个形象/月，超额 $0.15/个）并包含 API 与 SDK；商用与权属细则请以官方条款为准。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://avaturn.me/pricing"
+  },
+  {
+    "checked": "2026-10-27",
+    "commercial": "价格信息来自官网首页公开数据，未见独立定价页；商用与服务条款请以官方说明为准。",
+    "free": "Free 免费档（$0）— 5 次免费生成（据官网首页公开数据）。",
+    "name": "Beatoven",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Creator",
+        "price": "$6"
+      },
+      {
+        "name": "Visionary",
+        "price": "$10"
+      },
+      {
+        "name": "60 minutes",
+        "price": "$20"
+      },
+      {
+        "name": "Buy Minutes",
+        "price": "$3"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "价格取自官网首页公开方案信息（未见独立定价页）；页面另说明支持按曲付费或订阅下载时长，商用前请核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.beatoven.ai/"
+  },
+  {
+    "checked": "2026-11-12",
+    "commercial": "年付 Starter、Pro、Premium 卡片均列商用许可；较高两档写不限量商用许可。",
+    "free": "未列免费订阅；定价页有每日签到，每 7 天最多 33 积分，未说明账号资格。",
+    "name": "Bimg AI",
+    "plans": [
+      {
+        "name": "Starter annual",
+        "price": "$10.49/month, billed $126.00/year; page shows 30% off $14.99/month"
+      },
+      {
+        "name": "Pro annual",
+        "price": "$19.99/month, billed $239.94/year; page shows 50% off $39.99/month"
+      },
+      {
+        "name": "Premium annual",
+        "price": "$59.50/month, billed $714.00/year; page shows 50% off $119/month"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.bimg.ai/pricing"
+  },
+  {
+    "checked": "2026-10-25",
+    "commercial": "Open Weights 自托管档有域名/用户上限；以线上许可表为准。",
+    "free": "按量付费（文档未见席位订阅）",
+    "name": "Black Forest Labs (FLUX)",
+    "plans": [
+      {
+        "name": "Pay as you go",
+        "price": "1 credit = $0.01 USD"
+      },
+      {
+        "name": "Open Weights Builder",
+        "price": null
+      },
+      {
+        "name": "Open Weights Platform",
+        "price": null
+      },
+      {
+        "name": "Open Weights Professional",
+        "price": null
+      },
+      {
+        "name": "Enterprise / Synthetic Data",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "英文定价与 docs 已核；采购前应再对 Open Weights 表。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://bfl.ai/pricing"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "可商用：Blender 按 GNU GPL 可免费用于任何用途，自制产出归创作者所有；第三方插件和导入素材请按各自许可核对。",
+    "free": "按 GNU GPL 免费开源",
+    "name": "Blender",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "GNU GPL 仅约束 Blender 软件源码；你自制的渲染图、模型与 .blend 文件归个人所有，第三方素材与插件请单独核对许可。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.blender.org/about/license/"
+  },
+  {
+    "checked": "2026-11-16",
+    "commercial": "定价页提供创作者和团队视频工作流，但已读 EULA 只规定应用许可，没有明确编辑产出的所有权或商用条款。",
+    "free": "未列长期免费套餐。美国区年付方案提供 3 天试用，之后为 $69.99/年；80 个 AI 积分随首次付款到账，试用期内不发放。",
+    "name": "BlitzCut",
+    "plans": [
+      {
+        "name": "Weekly",
+        "price": "Regular US price $6.99/week including tax; $4.89/week with FRIENDS30 during the November campaign"
+      },
+      {
+        "name": "Monthly",
+        "price": "Regular US price $16.99/month including tax; $11.89/month with FRIENDS30 during the November campaign"
+      },
+      {
+        "name": "Yearly",
+        "price": "Regular US price $69.99/year including tax; $48.99/year with FRIENDS30 during the November campaign"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://blitzcutai.com/pricing"
+  },
+  {
+    "checked": "2026-10-26",
+    "commercial": "会员/API 价已核；折扣截止日未公布；完整许可需读 ToS。",
+    "free": "免费 $0 — 创建/编辑；基础剪辑；25 首保存",
+    "name": "Boomy",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0.00/mo"
+      },
+      {
+        "name": "Creator",
+        "price": "$9.99/mo (list $14.99, ~33% off)"
+      },
+      {
+        "name": "Pro",
+        "price": "$29.99/mo (list $39.99, ~25% off)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "价格取自官方 /api/membership_plans；折扣截止未标。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://boomy.com/pricing"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "请核对素材许可及所用功能的条款。",
+    "free": "符合条件的中小学教师和学生可免费使用教育版",
+    "name": "Canva",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按作品及素材类型核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.canva.com/help/about-canva-for-education/"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "适用 Canva 套餐商用条款；Craft 的专项许可以官方条款为准。",
+    "free": "经 Dream Lab 向 Canva 用户提供；官方说明其侧重设计工作流与人工制作的模板素材。",
+    "name": "Canva Craft",
+    "plans": [
+      {
+        "name": "Dream Lab (Craft)",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "发布报道确认可用；商用条款未再次核对。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.canva.com/newsroom/"
+  },
+  {
+    "checked": "2026-10-25",
+    "commercial": "免费非商用；Indie 有收入上限；Pro/Teams 商用（以套餐页为准）。",
+    "free": "免费 $0；仅 .casc 导出；非商用",
+    "name": "Cascadeur",
+    "plans": [
+      {
+        "name": "Indie",
+        "price": "$19/mo or $8/mo yearly ($96/yr FAQ)"
+      },
+      {
+        "name": "Pro",
+        "price": "$49/mo or $33/mo yearly ($396/yr)"
+      },
+      {
+        "name": "Teams",
+        "price": "$49/user/mo or $33/user/mo yearly ($396/user/yr)"
+      },
+      {
+        "name": "Educational",
+        "price": "$49"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "免费档仅非商用 .casc。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "付费档按套餐卡开放更广导出/商用。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://cascadeur.com/plans"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "定价页没有展开商用细则。",
+    "free": "定价页未写免费档",
+    "name": "Charisma.ai",
+    "plans": [
+      {
+        "name": "PRO",
+        "price": "Pay as you go $5 per 50,000 credits (~200 experience minutes)"
+      },
+      {
+        "name": "ENTERPRISE",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "按量与 Enterprise 定价已在官方页核验。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.charisma.ai/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Civitai Training Studio",
+    "plans": [
+      {
+        "name": "MiniMax H3 Image LoRA",
+        "price": "About 1,450 Buzz per default run"
+      }
+    ],
+    "rights": [],
+    "src": "https://civitai.com/articles/38808"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "计算器没有写商用细则；以 convai.com/pricing 与 ToS 为准。",
+    "free": "免费 $0 / 1,000 credits（Interaction Cost Calculator）",
+    "name": "Convai",
+    "plans": [
+      {
+        "name": "Indie Dev",
+        "price": "$29/mo"
+      },
+      {
+        "name": "Professional",
+        "price": "$99/mo"
+      },
+      {
+        "name": "Scale",
+        "price": "$499/mo"
+      },
+      {
+        "name": "Business",
+        "price": "$1,199/mo"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "套餐价来自官方积分计算器嵌入（声明以 convai.com/pricing 为准）。主定价页的表格未能读取。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://credit-calculator.convai.com/"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Coursebox",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$71.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "商用许可仅覆盖与年付付款或新购Creator、Studio、Label积分包关联的合格曲目；月付、旧积分包及免费类积分均不包含，产品另有明确说明除外。许可也只覆盖Creatune有权许可的部分。",
+    "free": "注册赠送15积分。定价页FAQ称免费作品在14天保存期内可完整播放；服务条款第9节却写，仅使用免费、促销、赠送或补偿积分制作的曲目，在后续付款前约只能试听前半段。两处说法冲突，因此并列保留。",
+    "name": "Creatune AI",
+    "plans": [
+      {
+        "name": "Basic yearly",
+        "price": "US$118.80 upfront (displayed as US$9.90/month)"
+      },
+      {
+        "name": "Pro yearly",
+        "price": "US$238.80 upfront (displayed as US$19.90/month)"
+      },
+      {
+        "name": "Max yearly",
+        "price": "US$478.80 upfront for the default 84,000-credit option (displayed as US$39.90/month)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Creatune仅在双方关系中不主张账号合格结果的所有权，这不等于无条件判定所有权归属。证书不清理上传内容或第三方素材；退款、拒付及特定违约可撤销许可。所读材料没有说明水印行为。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://creatune.ai/pricing"
+  },
+  {
+    "checked": "2026-11-01",
+    "commercial": "服务已停用，原产品官网已无法访问。据 Gunderson Dettmer 公开客户新闻（2026-01-27），Common Sense Machines 已被 Google 收购，目前无现网商用条款或价格表。",
+    "free": "",
+    "name": "CSM.ai / Cube (Common Sense Machines)",
+    "plans": [],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "n/a",
+        "summary": "原产品域名已无法访问；Gunderson Dettmer 客户新闻确认公司已被 Google 收购，目前无现网商用条款或价格表。",
+        "watermark": "n/a"
+      }
+    ],
+    "src": "https://www.gunder.com/en/news-insights/client-news/gunderson-dettmer-represents-common-sense-machines-in-acquisition-by-google"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "请按所用套餐及代码素材核对 Cursor 服务条款与第三方模型条款。",
+    "free": "Free 免费档（$0/月）提供有限的 Cursor 模型 Agent 与对话请求额度。",
+    "name": "Cursor",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Plus / Premium / Super / Ultra",
+        "price": "$8/mo / $30/mo / $100/mo / $200/mo"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "当前 cursor.com/pricing 列出 Free（$0）、Plus（$8/月）、Premium（$30/月）、Super（$100/月）与 Ultra（$200/月），存量用户可保留旧版 Pro（$20/月）。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://cursor.com/pricing"
+  },
+  {
+    "checked": "2026-10-26",
+    "commercial": "Freemium 仅限个人非商用；付费套餐均包含商用许可。",
+    "free": "Freemium 免费 — 25 credits/月；个人非商用（FAQ 约 60 秒/月）",
+    "name": "DeepMotion Animate 3D",
+    "plans": [
+      {
+        "name": "Freemium",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$9/mo paid annually (list $15/mo)"
+      },
+      {
+        "name": "Innovator",
+        "price": "$17/mo paid annually (list $48/mo)"
+      },
+      {
+        "name": "Professional",
+        "price": "$39/mo paid annually (list $117/mo)"
+      },
+      {
+        "name": "Studio",
+        "price": "$83/mo paid annually (list $300/mo)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "Freemium 仅限个人非商用（据官方 FAQ 与套餐说明）。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "付费套餐包含商用许可（官网定价页以年付折合月价展示）。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.deepmotion.com/pricing-animate3d"
+  },
+  {
+    "checked": "2026-11-17",
+    "commercial": "官方帮助页要求按地区和功能核对适用协议，公开资料未确认具体商用套餐。",
+    "free": "2026-11-16 官方公告提及非订阅用户可免费试用Motion Studio 1个月，但未写统一截止日、适用地区或详细套餐条件。较早官方公告另提及最高可免费生成500条Dreamina Seedance 2.5视频；资格、分档及叠加规则仍不清楚。",
+    "name": "Dreamina",
+    "plans": [],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "user",
+        "summary": "美国条款确认在用户与协议所列服务方之间、遵守条款前提下的归属。免费档商用许可与水印待遇仍需确认。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "美国条款中的归属表述以遵守协议为前提。商用取决于各地区、功能和内容条款。各地区的付费档及其水印待遇请查账户页面。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://dreamina.capcut.com/ai-tool/home/"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "Custom/企业商用范围未在公开 Free 卡完整复述——核 ToS/定制报价。",
+    "free": "Free：每月 10 credits；15 格式；单文件 25MB；1GB 存储；基础转换/压缩；Basic API；邮件+Slack；API 100 次；带宽 250MB；无自动 PAYG",
+    "name": "echo3D",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Custom",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "公开自助档仅 Free+Custom（无中间美元订阅档）。SDK Unity/Unreal/Mobile/Web 对比表标 Yes。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.echo3d.com/pricing"
+  },
+  {
+    "checked": "2026-11-21",
+    "commercial": "资产使用受各商品许可及Fab适用条款约束；促销公告不改变既有授权。",
+    "free": "资产价格与免费内容因发布者而异，无统一免费档。",
+    "name": "Fab",
+    "plans": [
+      {
+        "name": "Marketplace assets",
+        "price": null
+      },
+      {
+        "name": "Fab Friday Mega Sale",
+        "price": "Up to 70% off selected products"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.fab.com/o/news/fab-friday-mega-sale-the-biggest-fab-sale-of-the-year-is-here"
+  },
+  {
+    "checked": "2026-11-27",
+    "commercial": "fal条款允许个人及企业内部业务使用服务，并要求合法、不侵权地使用AI功能与产出；条款未明确把产出权属赋予客户，第三方模型与素材限制仍适用。",
+    "free": "官网价格页未列无条件免费档。",
+    "name": "fal",
+    "plans": [
+      {
+        "name": "Model APIs",
+        "price": null
+      },
+      {
+        "name": "fal Agent Photoshop plugin",
+        "price": null
+      },
+      {
+        "name": "Microsoft MAI Image 2.7",
+        "price": "$5 per million text input tokens, $8 per million image input tokens and $34 per million image output tokens"
+      }
+    ],
+    "rights": [],
+    "src": "https://fal.ai/pricing"
+  },
+  {
+    "checked": "2026-11-13",
+    "commercial": "官方定价 FAQ 称 Figma Weave 平台提供完整商用权且不拿用户作品训练；不同模型仍有各自条款，应按所用模型查其 Trust Center。",
+    "free": "免费档 $0/月，每月 150 积分，可建最多 5 个工作流，含多数 AI 图像模型、专业编辑工具和商用许可。视频模型、导入模型、工作流分享、自定义字体、工具发布及历史记录需付费档；免费积分不结转，也不能加购。",
+    "name": "Figma Weave (formerly Weavy)",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$24/month, billed annually as $202"
+      },
+      {
+        "name": "Professional",
+        "price": "$45/month, billed annually as $378"
+      },
+      {
+        "name": "Max",
+        "price": "$100/month, billed annually as $840"
+      },
+      {
+        "name": "Team",
+        "price": "$42/user/month, billed annually as $504 per user"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://www.weavy.ai/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "FlexiFunnels",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$44.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-11-22",
+    "commercial": "FLORA官方数据与知识产权文档称，账号用户拥有生成输出，商用限制不因套餐而异；用户仍需确保输入权利，并遵守上游模型条款。文档还写明，上传资产、提示词及相关元数据不会被FLORA或其基础设施/模型伙伴用于训练。",
+    "free": "Free为0美元、单席位、3个进行中的项目，含文本/图像模型、画布编辑、Techniques与导出；按Nano Banana 2均价估算最多17次生成，总用量上限2.50美元。视频模型及API/MCP从Starter起提供。",
+    "name": "FLORA",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$18 per seat/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$50 per seat/month"
+      },
+      {
+        "name": "Max",
+        "price": "$200 per seat/month"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "官方知识产权页将输出权利归给账号用户，不按订阅档位区分商用权限；这不等于替输入素材清权，也不替代所选模型自身条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://flora.ai/pricing"
+  },
+  {
+    "checked": "2026-10-26",
+    "commercial": "原 Wonder Studio；商用范围以 Autodesk Flow Studio / Autodesk 条款为准——博客价表未完整复述。",
+    "free": "Free $0 / 300 credits/月；Education 合格免费 / 2,100 credits",
+    "name": "Autodesk Flow Studio",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Lite",
+        "price": "$10/mo or $7/mo yearly"
+      },
+      {
+        "name": "Standard",
+        "price": "$45/mo or $30/mo yearly"
+      },
+      {
+        "name": "Pro",
+        "price": "$95/mo or $64/mo yearly"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      },
+      {
+        "name": "Education",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "美元价取自 Autodesk M&E 博客定价指南 2026-09-28；Compare/Buy 页的美元价未再解析。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://blogs.autodesk.com/media-and-entertainment/2026/09/28/autodesk-flow-studio-pricing-and-subscription-guide/"
+  },
+  {
+    "checked": "2026-10-25",
+    "commercial": "定价卡没有完整写明商用——查 Flow Music / Google 条款。",
+    "free": "免费 $0；每日补给；2 路并发",
+    "name": "Google Flow Music",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$6/mo"
+      },
+      {
+        "name": "Plus",
+        "price": "$18/mo"
+      },
+      {
+        "name": "Member",
+        "price": "$48/mo"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "2026-10-25 观察到 riffusion→producer.ai→flowmusic 跳转；价格取自 flowmusic.app/pricing。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.flowmusic.app/pricing"
+  },
+  {
+    "checked": "2026-11-10",
+    "commercial": "Premium、Plus、Pro 均列有 AI 商用许可；Plus 与 Pro 还列音乐权。输入素材与第三方权利仍需创作者自行确认。",
+    "free": "当前定价页未列免费套餐。",
+    "name": "Freepik AI",
+    "plans": [
+      {
+        "name": "Premium",
+        "price": "$16/month monthly; $11/month equivalent billed annually"
+      },
+      {
+        "name": "Plus",
+        "price": "$37/month monthly; $27.50/month equivalent billed annually"
+      },
+      {
+        "name": "Pro",
+        "price": "$90/month monthly; $66.92/month equivalent billed annually"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "定价页列出三档付费套餐的 AI 商用许可，Plus 与 Pro 另含音乐权。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.freepik.com/pricing"
+  },
+  {
+    "checked": "2026-11-26",
+    "commercial": "付费套餐中的合格歌曲可商用。免费版的播放与公开分享不含商用许可；歌曲是否符合条件还取决于套餐和创作时间。",
+    "free": "注册送 10 积分，可提交一次生成并得到两个歌曲版本，无需绑卡。符合地区条件的账号还可每天领取一次 2 积分。免费歌曲公开；下载、私密歌曲和商用许可需付费。",
+    "name": "GenSong",
+    "plans": [
+      {
+        "name": "Max",
+        "price": "Monthly: US$29.90. Ordinary annual term: US$178.80. Initial annual term during the sale: US$124.80, ending 4 December 2026 at 23:59 PST."
+      },
+      {
+        "name": "Ultra",
+        "price": "Monthly: US$49.90. Ordinary annual term: US$298.80. Initial annual term during the sale: US$208.80, ending 4 December 2026 at 23:59 PST."
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "商用许可只覆盖付费套餐中的合格歌曲；公开材料没有承诺生成音乐一定受版权保护或归用户独占。",
+        "watermark": "n/a"
+      }
+    ],
+    "src": "https://gensong.ai/black-friday"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "API 开发者商用条款未完整核对。",
+    "free": "Freemium 3.65 亿 token / 12 个月",
+    "name": "GigaChat API",
+    "plans": [
+      {
+        "name": "Lite",
+        "price": "1 300 ₽ / 1 month (incl. VAT)"
+      },
+      {
+        "name": "Pro",
+        "price": "1 500 ₽ / 1 month (incl. VAT)"
+      },
+      {
+        "name": "Max",
+        "price": "1 950 ₽ / 1 month (incl. VAT)"
+      },
+      {
+        "name": "Embeddings",
+        "price": "700 ₽ / 1 month (incl. VAT)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "俄文官方文档：Freemium + ₽ 月包。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "用户拥有导出内容，但平台不负责第三方影像/音乐素材的版权清关，发布或变现前须自行确认授权（见服务条款第 4–5 条）；营销语中的可安全变现不代表素材已获授权。",
+    "free": "公开价卡未列出 Free 档（试用额度未核—）",
+    "name": "GoMotion",
+    "plans": [
+      {
+        "name": "Creator",
+        "price": "$27/mo"
+      },
+      {
+        "name": "Studio",
+        "price": "$59/mo"
+      },
+      {
+        "name": "Agency",
+        "price": "$107/mo"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "用户拥有导出视频，但仍受第三方 footage/music 权利约束。Service 不做权利清关；发布或变现前须自行取得许可（Legal §4–5）。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://gomotionai.com/"
+  },
+  {
+    "checked": "2026-11-13",
+    "commercial": "该公告未说明商用条款；商业使用前须查阅现行 Flow 与 Google AI 条款。",
+    "free": "价格未核。11月12日的五项新工具公告未说明定价或免费额度。",
+    "name": "Google Flow",
+    "plans": [],
+    "rights": [],
+    "src": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "中国版公开用户协议与付费服务协议未明确公布可商用的产出套餐。",
+    "free": "订阅页没有写明免费档",
+    "name": "海螺视频",
+    "plans": [
+      {
+        "name": "基础",
+        "price": "¥105/月（限时¥55）"
+      },
+      {
+        "name": "标准",
+        "price": "¥385/月（限时¥196）"
+      },
+      {
+        "name": "大师",
+        "price": "¥799/月（限时¥463）"
+      },
+      {
+        "name": "至臻",
+        "price": "¥899/月"
+      },
+      {
+        "name": "尊享",
+        "price": "¥1399/月"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "发布产出须显著标识 AI。未经书面许可不得移除平台所加水印或标识。免费档商用和统一的产出归属未明确。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "付费协议要求合规使用并限制竞争性使用，发布仍须标识 AI。公开订阅页未确定分档商用许可、统一产出归属或各档水印待遇。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://hailuoai.com/subscribe"
+  },
+  {
+    "checked": "2026-11-27",
+    "commercial": "国际站付费协议明确涵盖订阅有效期内生成并下载的合资格内容。",
+    "free": "新用户一次性试用积分；下载的视频带水印。",
+    "name": "Hailuo AI Video (international)",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "USD 0"
+      },
+      {
+        "name": "Standard",
+        "price": "USD 8.40/mo billed annually at USD 100.80"
+      },
+      {
+        "name": "Pro",
+        "price": "USD 30.40/mo billed annually at USD 364.80"
+      },
+      {
+        "name": "Master",
+        "price": "USD 71.20/mo billed annually at USD 854.40"
+      },
+      {
+        "name": "Max",
+        "price": "USD 184/mo billed annually at USD 2,208"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "免费下载带水印。协议第 8 节明确涵盖付费订阅期间生成并下载的内容。",
+        "watermark": "yes"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "须在付费订阅有效期内生成并下载。Standard 及以上支持无品牌水印视频下载。平台保留非独家运营与推广许可，专用模型和第三方权利需另核。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://hailuoai.video/zh-Intl/subscribe"
+  },
+  {
+    "checked": "2026-11-18",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Higgsfield",
+    "plans": [
+      {
+        "name": "Short Drama Studio",
+        "price": null
+      },
+      {
+        "name": "Black Friday premium plans",
+        "price": "Discount reaches 65%; individual plan prices and renewal prices unverified"
+      }
+    ],
+    "rights": [],
+    "src": "https://higgsfield.ai/short-drama-intro"
+  },
+  {
+    "checked": "2026-11-21",
+    "commercial": "请以官方条款为准：产出、第三方软件和LoRA的权利须按各自协议确认。",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Higgsfield GPU",
+    "plans": [
+      {
+        "name": "On-demand GPU",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://higgsfield.ai/gpu"
+  },
+  {
+    "checked": "2026-11-13",
+    "commercial": "公开产品页与发布帖未写该功能专属商用或产出权属条款。",
+    "free": "",
+    "name": "Higgsfield Seedance 2.5 Flash",
+    "plans": [
+      {
+        "name": "Plus monthly",
+        "price": "20% off; base price and offer end date not stated"
+      },
+      {
+        "name": "Ultra monthly",
+        "price": "Up to 45% off; base price and offer end date not stated"
+      },
+      {
+        "name": "Plus annual",
+        "price": "41% off; base price and offer end date not stated"
+      },
+      {
+        "name": "Ultra annual",
+        "price": "Up to 60% off; base price and offer end date not stated"
+      }
+    ],
+    "rights": [],
+    "src": "https://higgsfield.ai/ai/video?model=seedance_2_5_flash"
+  },
+  {
+    "checked": "2026-11-15",
+    "commercial": "Hostinger 表示，AI 生成的网站可以编辑、变现或出售，不会仅因使用 AI 生成而受到专门限制；网站内容和商业素材的责任仍由创作者承担。",
+    "free": "未列免费套餐；付费套餐提供 30 天退款保证",
+    "name": "Hostinger AI Builder",
+    "plans": [
+      {
+        "name": "Premium",
+        "price": "$1.99/month on a 48-month Black Friday term ($95.52 upfront); later renewal costs $10.99/month on another 48-month cycle"
+      },
+      {
+        "name": "Unlimited",
+        "price": "$2.79/month on a 48-month Black Friday term ($133.92 upfront); later renewal costs $16.99/month on another 48-month cycle"
+      },
+      {
+        "name": "Cloud Startup",
+        "price": "$7.99/month on a 48-month Black Friday term ($383.52 upfront); later renewal costs $25.99/month on another 48-month cycle"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "官方 FAQ 明确列出广告、电商、联盟营销和订阅等 AI 建站变现方式，并说明已发布网站可以出售。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.hostinger.com/ai-website-builder"
+  },
+  {
+    "checked": "2026-11-01",
+    "commercial": "Business 档含 ChatAvatar 商用许可（据定价 FAQ）；Creator/Free 完整权属请以官方条款为准；API 需 Business 及以上。",
+    "free": "Free $0；直购积分 $1.5/credit",
+    "name": "Hyper3D Rodin",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Creator",
+        "price": "$30/$60/$120/$180/$240/mo (~30–240 credits/mo, $1/credit); yearly mo-equiv $24/$48/$96/$144/$192 (~$0.8/credit)"
+      },
+      {
+        "name": "Business",
+        "price": "$120/$240/$480/$720/$1,200/mo (~208–2,080 credits/mo, $0.58/credit); yearly mo-equiv $96/$192/$384/$576/$960"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方套餐价格已核对；Free/Creator 完整商用权属请核对官方条款。Creator 档不含完整 API。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "conditional",
+        "ownership": "unverified",
+        "summary": "Business：Full API + ChatAvatar 商用许可（定价 FAQ）；网格权属/转售以 ToS 为准。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://hyper3d.ai/pricing"
+  },
+  {
+    "checked": "2026-11-27",
+    "commercial": "付费档产出可用于广告、客户项目和销售内容，免费档仅限个人用途。Audio One 在所有套餐均仅限个人使用；付费档的 Lyria 2 与 Eleven Music 产出可用于影片和社媒，但不能单独作为音轨发行。用户拥有上传内容与产出，Hyperdream 不将其用于训练。",
+    "free": "新账户可一次性领取 20 积分，无需绑卡。额度可能调整、暂停，繁忙时也可能用尽。免费档产出仅限个人项目；付费套餐不提供试用。",
+    "name": "Hyperdream",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$29 monthly, or $23.20/month equivalent for year one at $278.40 upfront; later annual renewal $348"
+      },
+      {
+        "name": "Creator",
+        "price": "$49 monthly, or $39.20/month equivalent for year one at $470.40 upfront; later annual renewal $588"
+      },
+      {
+        "name": "Pro",
+        "price": "$99 monthly, or $79.20/month equivalent for year one at $950.40 upfront; later annual renewal $1,188"
+      },
+      {
+        "name": "Business",
+        "price": "$199 monthly, or $159.20/month equivalent for year one at $1,910.40 upfront; later annual renewal $2,388"
+      },
+      {
+        "name": "Credit packs",
+        "price": "150 credits $9; 500 $30; 1,350 $79; 3,500 $199"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "普通付费档产出可商用，但仍以各模型的用途标签为准。Audio One 音乐不在此范围；Lyria 2 或 Eleven Music 的音乐不得单独作为歌曲发行。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "no",
+        "ownership": "user",
+        "summary": "免费产出仅可用于个人项目。若要商用，须在付费档重新生成，不能仅靠事后升级改变原文件用途。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.hyperdream.co/pricing"
+  },
+  {
+    "checked": "2026-10-16",
+    "commercial": "Ideogram 允许生成图片商用；这不授予第三方素材的权利。",
+    "free": "符合条件的 Google、Apple 或 Microsoft 登录账户可获每周积分，额度可能变化。",
+    "name": "Ideogram",
+    "plans": [
+      {
+        "name": "Plus",
+        "price": "$20/month; annual billing $180/year ($15/month equivalent), before tax"
+      },
+      {
+        "name": "Pro",
+        "price": "$60/month; annual billing $504/year ($42/month equivalent), before tax"
+      },
+      {
+        "name": "Team",
+        "price": "$30/user/month; annual billing $240/user/year ($20/user/month equivalent), before tax"
+      },
+      {
+        "name": "Pay as you go",
+        "price": "1¢/credit"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Ideogram 允许将生成图片商用。订阅优先积分到期失效，未用完的加购积分可留到下期；第三方权利须另行处理。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://ideogram.ai/pricing"
+  },
+  {
+    "checked": "2026-11-28",
+    "commercial": "既有产出的使用权请核对生成时所用 Google 产品的条款。",
+    "free": "",
+    "name": "Imagen",
+    "plans": [],
+    "rights": [],
+    "src": "https://aistudio.google.com/docs/imagen"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "公开协议未明确列出允许商用的套餐。",
+    "free": "以会员价为准；免费额度未完整列出",
+    "name": "即梦AI",
+    "plans": [
+      {
+        "name": "基础会员",
+        "price": "¥79/月（不自动续费）或首年¥393/年（续费¥659）"
+      },
+      {
+        "name": "标准会员",
+        "price": "¥239/月或首年¥1099/年（续费¥1899）"
+      },
+      {
+        "name": "高级会员",
+        "price": "¥649/月；年/季付多档（如年付¥2599 起、季付活动价可见）"
+      },
+      {
+        "name": "超级会员",
+        "price": "季付/年付活动价可见（如季付活动¥4999、年付活动¥19656 等）"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "公开协议未明确授予免费档商用权，也未明确免费档产出归属与导出水印待遇。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "会员页列出可去品牌水印的权益。用户协议未明确各会员档产出的归属或商用许可。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://jimeng.jianying.com/"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Jupitrr AI",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$53.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "目前仅提供企业与定制方案，商用范围请以合同与官方条款为准。",
+    "free": "暂无免费试用或免费积分（据官方 FAQ）；现成自助套餐暂时关闭。",
+    "name": "Kaedim",
+    "plans": [
+      {
+        "name": "Enterprise / Custom",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方文档目前仅说明企业/定制方案与积分倍率，未公开自助订阅价格页。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://docs.kaedim3d.com/welcome/get-started"
+  },
+  {
+    "checked": "2026-11-27",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "Free 为 0 美元，含 10 积分；带水印导出最长 4 分钟、720p，每月导出上限 30 分钟，5 GB 存储。免费项目保留 3 天。",
+    "name": "Kapwing",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Pro",
+        "price": "$16 displayed on the public card; monthly and annual billing options are offered, with annual saving advertised as 33%"
+      },
+      {
+        "name": "Business",
+        "price": "$50 displayed on the public card; monthly and annual billing options are offered"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://www.kapwing.com/pricing"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "使用权利取决于所选方案和原始素材。",
+    "free": "",
+    "name": "Kavel",
+    "plans": [
+      {
+        "name": "Creator / Pro / Studio",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按所用素材及方案核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.kavel.ai/blog/ai-black-friday-deals"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "所列付费订阅和永久许可支持商业项目，但许可层级取决于组织规模。订阅素材只能在订阅有效时用于新项目，已完成项目不受影响；不得单独转售或分发素材，也不得用于训练模型。",
+    "free": "注册账户可获取免费素材与免费Kit；须加入包含实质新增内容的较大作品，可个人或商用",
+    "name": "KitBash3D / Cargo",
+    "plans": [
+      {
+        "name": "KitBash3D Individual annual",
+        "price": "Sale display US$36/month, US$425 billed yearly; regular US$119/month or US$708 yearly"
+      },
+      {
+        "name": "Everything Bundle Individual annual",
+        "price": "Sale display US$48/month, US$569 billed yearly; regular US$159/month or US$948 yearly"
+      },
+      {
+        "name": "Cargo Teams annual",
+        "price": "US$569 per seat for the first annual term; regular US$948 per seat"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "vendor",
+        "summary": "免费素材须并入含实质新增内容的较大作品，不等于可转交或再分发源素材。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "vendor",
+        "summary": "许可须覆盖整个使用组织而非仅下载者；不得分发源文件、在订阅到期后开新项目使用订阅素材，或用这些素材训练AI系统。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://kitbash3d.com/pages/pricing"
+  },
+  {
+    "checked": "2026-11-03",
+    "commercial": "已确认指定付费会员档可商用。免费档和 API 另有条款。",
+    "free": "基础档免费，无月度积分。免费档产出仅限非商用。",
+    "name": "Kling AI",
+    "plans": [
+      {
+        "name": "Standard (membership renew)",
+        "price": "first $6.99 → renew $8.80 (list $10)/mo; annual $79.20"
+      },
+      {
+        "name": "Pro (membership renew)",
+        "price": "first $25.99 → renew $32.56 (list $37)/mo; annual $293.04"
+      },
+      {
+        "name": "Premier (membership renew)",
+        "price": "first $64.99 → renew $80.96 (list $92)/mo; annual $728.64"
+      },
+      {
+        "name": "Ultra (membership renew)",
+        "price": "first $127.99 → renew $159.99 (list $180)/mo; annual $1,429.99"
+      },
+      {
+        "name": "API Kling-V3 (no audio)",
+        "price": "$0.084/s std · $0.112/s pro · $0.42/s 4K"
+      },
+      {
+        "name": "Top-up credits",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "国际站基础档为非商用。服务条款要求商用另获书面许可。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "适用于国际站或应用内会员订阅有效时生成的产出。不得用于开发或提供竞品。品牌水印能否移除以具体会员权益为准，第三方权利另行核对。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "user",
+        "summary": "API 适用独立条款。商用前请核对所用端点和模型的合同。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide?tab=all"
+  },
+  {
+    "checked": "2026-10-16",
+    "commercial": "Krea 的商用套餐包括 Basic、Pro、Max、Business 与 Enterprise。",
+    "free": "每天 100 计算单位",
+    "name": "Krea",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$9/month on monthly billing"
+      },
+      {
+        "name": "Pro",
+        "price": "$35/mo ($21/mo yearly)"
+      },
+      {
+        "name": "Max",
+        "price": "$105/mo ($63/mo yearly)"
+      },
+      {
+        "name": "Business",
+        "price": "$200/mo ($160/mo yearly)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "商用 FAQ 列出付费套餐，不能据此断言 Free 被禁止商用；免费产出用于客户项目前须确认适用条款。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Basic 也在许可套餐之列；该许可不代替上传素材本身所需的授权。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.krea.ai/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "免费工作区在完成注册及 Discord 步骤后共列 110 积分；另含每日 15 条 Kiryu Lite 消息、每月 5 张 Seedream 4.5 图片和 5 次带标记的 1080p 编辑器导出。官方活动指南称无需绑卡。",
+    "name": "KreatorFlow",
+    "plans": [
+      {
+        "name": "Creator",
+        "price": "First 30 days: $12; later months: $25"
+      },
+      {
+        "name": "Pro",
+        "price": "First 30 days: $24; later months: $49"
+      },
+      {
+        "name": "Max",
+        "price": "30-day introductory charge: $49; renewal: $99/month"
+      },
+      {
+        "name": "Business",
+        "price": "First month (two seats): $108; subsequent months: $217"
+      },
+      {
+        "name": "48-hour trial",
+        "price": "$3 once per workspace"
+      }
+    ],
+    "rights": [],
+    "src": "https://kreatorflow.ai/pricing"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "使用权利取决于所选方案和原始素材。",
+    "free": "",
+    "name": "Kuca",
+    "plans": [
+      {
+        "name": "Starter / Standard / Premium",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按所用素材及方案核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://kuca.ai/early-black-friday"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "人声与分轨套餐价格已经核实；公开定价页未完整说明商用权利，服务条款的适用范围仍未确认。",
+    "free": "Starter 永久免费 — Relaxed Queue 10 分钟",
+    "name": "LALAL.AI",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$0 (Always free)"
+      },
+      {
+        "name": "Lite",
+        "price": "US$90 billed annually (US$7.50/month equivalent)"
+      },
+      {
+        "name": "Pro",
+        "price": "US$180 billed annually (US$15/month equivalent)"
+      },
+      {
+        "name": "Master (one-time Fast minutes)",
+        "price": "US$50"
+      },
+      {
+        "name": "Premium (one-time)",
+        "price": "US$190"
+      },
+      {
+        "name": "Enterprise (one-time)",
+        "price": "US$300"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方美元参考价为 Lite 90美元/年（折合7.50美元/月），Pro 180美元/年（折合15美元/月）；商用权利仍未核。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.lalal.ai/pricing/"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Leadpages",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$89.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-10-31",
+    "commercial": "FAQ：付费订阅者保留生成图版权；Free 层 Leonardo 持有权利、用户获非独占商用许可。使用前请核实。",
+    "free": "Free — 每日 150 Fast Tokens；仅 Auto；公开创作",
+    "name": "Leonardo.Ai",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Essential",
+        "price": "$12/month"
+      },
+      {
+        "name": "Premium",
+        "price": "$30/month"
+      },
+      {
+        "name": "Ultimate",
+        "price": "$60/month"
+      },
+      {
+        "name": "Team Starter",
+        "price": "$72/month"
+      },
+      {
+        "name": "Team Growth",
+        "price": "$144/month"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "platform",
+        "summary": "FAQ：Free 档 Leonardo 持有权利；用户获非独占商用许可。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "FAQ：付费订阅者保留生成图完整所有权/版权。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://leonardo.ai/pricing"
+  },
+  {
+    "checked": "2026-11-14",
+    "commercial": "有条件可用。代码按Apache-2.0可商用。LivLiv自制精选角色（除Kujira、Kujira Q、Pen外）：个人创作者的直播和视频即使通过广告分成、打赏或会员收入获利，仍算非商业使用；用于其他商业场景须另获许可；这些角色禁止用于训练或微调AI，也禁止用于生成其他角色。Kujira与Kujira Q不适用上述收入例外和AI额外禁令，只按CC BY-NC-SA 4.0判断。Pen明确不授予任何权利。用户自备VRM、PNGTuber、LivLiv素材仍遵守各自条款。",
+    "free": "播放器代码采用Apache-2.0。仓库另含25个精选角色，但不随Apache-2.0授权。LivLiv自制精选角色（除Kujira、Kujira Q、Pen外）：个人创作者的直播和视频即使有广告分成、打赏或会员收入，仍算非商业使用；这些角色禁止用于训练或微调AI，也禁止用于生成其他角色；可在非商用范围内使用（含个人直播和视频、演示、学习、测试、研究、开源项目）并须署名。Kujira与Kujira Q不适用精选角色许可，只按CC BY-NC-SA 4.0判断。Pen明确不授予任何权利。",
+    "name": "LivLiv Player",
+    "plans": [
+      {
+        "name": "Player code",
+        "price": "No software fee stated; Apache-2.0"
+      },
+      {
+        "name": "Featured characters",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://github.com/livliv-dev/player"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "Free 非商用；Personal/Pro 在对应 License 范围内商用。Loudly 保留 copyright 并按套餐授商用；Distro 100% 流媒体分成。",
+    "free": "有限非商用；每天 1 次下载；Basic MP3；Basic License（1 个社媒频道）",
+    "name": "Loudly",
+    "plans": [
+      {
+        "name": "Personal",
+        "price": "$8/mo billed annually ($96/year)"
+      },
+      {
+        "name": "Pro",
+        "price": "$24/mo billed annually ($288/year)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "vendor",
+        "summary": "Free：有限非商用；每天 1 次下载；Basic License（1 个社媒频道）。不可商用变现。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "vendor",
+        "summary": "Personal/Pro：在对应 License 范围内商用。Loudly 保留 copyright 并按套餐授商用；Distro 可 100% 流媒体分成。Personal 与 Pro 范围不同。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.loudly.com/music/pricing"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "付费方案（Starter、Basic、Pro、Ultimate）在定价页明确包含商用许可，服务条款 §5.2(b) 约定生成内容所有权归用户；免费档商用前请核对官方条款。",
+    "free": "每日刷新 100 积分（$0），可在 Lovart 网页画布与 Arti 设计智能体中使用。",
+    "name": "Lovart",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$19/mo ($16/mo billed annually)"
+      },
+      {
+        "name": "Basic",
+        "price": "$32/mo ($27/mo billed annually)"
+      },
+      {
+        "name": "Pro",
+        "price": "$90/mo ($72 first-month promo; $39/mo yr 1 billed annually, renews at $74/mo)"
+      },
+      {
+        "name": "Ultimate",
+        "price": "$199/mo ($159 first-month promo; $79/mo yr 1 billed annually, renews at $166/mo)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "服务条款 §5.2(b) 约定产出所有权归用户，但定价表自 Starter（$19/月）起明确标注“Commercial license”；免费档商用参赛前请再核对条款。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "Starter、Basic、Pro、Ultimate 在官方定价页明确含商用许可，且条款 §5.2(b) 将产出权利转让给用户；Basic 及以上还含指定模型 365 Unlimited 零积分慢速生成。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.lovart.ai/pricing"
+  },
+  {
+    "checked": "2026-11-14",
+    "commercial": "Free 与 Lite 仅限个人项目；Standard、Pro、Enterprise 可用于商业、赞助或付费内容。输入素材及第三方模型条款仍需分别确认。",
+    "free": "免费档永久 $0，含一次性 800 积分、图像与视频生成及节点式 Flows；仅限个人非商业项目。",
+    "name": "LTX Studio",
+    "plans": [
+      {
+        "name": "Lite",
+        "price": "$15/month, or $12/month equivalent billed annually at $144"
+      },
+      {
+        "name": "Standard",
+        "price": "$35/month, or $28/month equivalent billed annually at $336"
+      },
+      {
+        "name": "Pro",
+        "price": "$125/month, or $100/month equivalent billed annually at $1,200"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://ltx.studio/pricing"
+  },
+  {
+    "checked": "2026-10-21",
+    "commercial": "使用权见 Gemini API 条款。",
+    "free": "免费层不可用",
+    "name": "Google Lyria (Gemini API)",
+    "plans": [
+      {
+        "name": "Lyria 3.5 (full song)",
+        "price": "$0.08 / song"
+      },
+      {
+        "name": "Lyria 3 Clip Preview (30s)",
+        "price": "$0.04 / song"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "Gemini API 条款：Google 不主张生成内容所有权。预览产品另有条款。Lyria 音频带不可见 SynthID 水印。",
+        "watermark": "invisible"
+      }
+    ],
+    "src": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "页面所列付费套餐含商用AI许可，Plus与Pro另列音乐权利；具体素材、模型与产出仍受各自条款约束。",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Magnific",
+    "plans": [
+      {
+        "name": "Premium annual",
+        "price": "SGD regional snapshot: SGD 9/month equivalent billed annually; SGD 108 first year, then SGD 216/year"
+      },
+      {
+        "name": "Plus annual",
+        "price": "SGD regional snapshot: SGD 40.50/month equivalent billed annually"
+      },
+      {
+        "name": "Pro annual",
+        "price": "SGD regional snapshot: SGD 99/month equivalent billed annually"
+      }
+    ],
+    "rights": [],
+    "src": "https://magnific.com/pricing"
+  },
+  {
+    "checked": "2026-10-27",
+    "commercial": "官方价格页描述浏览器内文本生成3D，可用于概念与原型探索；注册优惠为250积分，活动可能变化。使用前请核实输出所有权、再分发和商用条款及结算页面。 Quest 应用商店价格未核。",
+    "free": "Special Launch Offer：注册即送 250 Credits 免费",
+    "name": "Masterpiece X",
+    "plans": [
+      {
+        "name": "750 credits",
+        "price": "$10.99/month (was $15.00)"
+      },
+      {
+        "name": "1500 credits",
+        "price": "$19.99/month (was $30.00)"
+      },
+      {
+        "name": "3000 credits",
+        "price": "$36.99/month (was $60.00)"
+      },
+      {
+        "name": "One-time 750",
+        "price": "$15.00 one-time"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Flexible Credit Packs + Launch 250 免费取自 masterpiecex.com/pricing。API 仅 early access 报名——无公开 API 价。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://masterpiecex.com/pricing"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "Pro 与 Max 包含商用许可；Starter 仅限个人项目。",
+    "free": "价格页未列免费套餐；Starter 为 9 美元/月起。",
+    "name": "Mélies",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$9/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$49/month"
+      },
+      {
+        "name": "Max",
+        "price": "$99/month"
+      }
+    ],
+    "rights": [],
+    "src": "https://melies.co/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "付费档：私有且归用户（FAQ 可转售）。免费档：CC BY 4.0（商用须署名 Meshy）。",
+    "free": "Free $0 / 每月 100 credits；CC BY 4.0 公开；无需绑卡",
+    "name": "Meshy",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Pro",
+        "price": "$20/mo or Yearly Offer $240/yr"
+      },
+      {
+        "name": "Premium",
+        "price": "$40/mo"
+      },
+      {
+        "name": "Ultra",
+        "price": "$100/mo"
+      },
+      {
+        "name": "Studio",
+        "price": "$70/mo or Yearly Offer $840/yr"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "免费档 3D 资产公开并采用 CC BY 4.0，商用须署名 Meshy。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "付费订阅用户私有并拥有生成的 3D 资产；FAQ 允许转售。API 需付费档。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.meshy.ai/pricing"
+  },
+  {
+    "checked": "2026-11-13",
+    "commercial": "有条件可用。社区许可排除欧盟、英国、韩国和美国；托管服务或年化收入超过100万美元须另行书面授权。商业产品须显著标示MiniMax-H3-Image。MiniMax不主张产出权利，但使用限制仍适用。",
+    "free": "权重按MiniMax-H3-Image社区许可发布；API与fal按量付费，官方未公布无条件托管免费档。",
+    "name": "MiniMax H3-Image",
+    "plans": [
+      {
+        "name": "Local weights",
+        "price": null
+      },
+      {
+        "name": "MiniMax API / MiniMax Code / Hailuo",
+        "price": null
+      },
+      {
+        "name": "fal",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "unverified",
+        "summary": "部署前须读社区许可；地区、托管服务、收入、署名和可接受使用限制均适用，不是Apache/MIT式宽松发布。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+  },
+  {
+    "checked": "2026-10-29",
+    "commercial": "符合资格的个人 Adobe ID 可按 Adobe 官方发布条款将角色与动画用于商业项目。",
+    "free": "符合资格的个人 Adobe ID 可免费使用（企业 ID、联合 ID 及中国国家代码账户除外）。",
+    "name": "Mixamo",
+    "plans": [
+      {
+        "name": "Adobe ID (personal)",
+        "price": "$0"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "unverified",
+        "summary": "仅限符合资格的个人 Adobe ID，企业 ID、联合 ID 及中国国家代码账户不支持；按官方发布条款可商用。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Mootion",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$71.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.mootion.com/"
+  },
+  {
+    "checked": "2026-11-10",
+    "commercial": "付费套餐对比表列有商用；免费页定位为体验，未显示同等商用标记。",
+    "free": "Free $0：最多 20 积分、1 位用户、部分模型与 Workflows。",
+    "name": "Morphic",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Basic",
+        "price": "$19/month billed as $228/year"
+      },
+      {
+        "name": "Standard",
+        "price": "$24/month billed as $288/year"
+      },
+      {
+        "name": "Pro",
+        "price": "$45/month billed as $540/year"
+      },
+      {
+        "name": "Max",
+        "price": "$170/month billed as $2,040/year"
+      },
+      {
+        "name": "Education",
+        "price": "$4/month"
+      },
+      {
+        "name": "Credit packs",
+        "price": "Growth $25 / 2,500 credits; Pro $100 / 11,110; Plus $250 / 29,400; Ultra $500 / 62,500"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "官方定价页的付费套餐对比中列有商用。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://morphic.com/pricing"
+  },
+  {
+    "checked": "2026-10-28",
+    "commercial": "Move One 定价取自官方知识库；商用与权属细则请以官方条款为准。",
+    "free": "Free — 一次性 30 credits（不逾期）；录制最长 30s",
+    "name": "Move.ai",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$18/month + VAT"
+      },
+      {
+        "name": "Standard",
+        "price": "$48/month + VAT"
+      },
+      {
+        "name": "Plus",
+        "price": "$225/month + VAT"
+      },
+      {
+        "name": "Advanced",
+        "price": "$490/month + VAT"
+      },
+      {
+        "name": "Genesis",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Move One 公开美元价格取自官方帮助文档（$18/$48/$225/$490，不含税）；App Store 内购价格另有标价，Genesis 无公开软件定价。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://docs.move.ai/knowledge/move-one-pricing"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "Creator 非商用；Pro/Ultra 商用，但页内禁止作为独立曲目上架 DSP、登记 Content ID、进入素材库。",
+    "free": "Ambassador Free 非商用（约 25 次生成/月、5 次下载/月等）",
+    "name": "Mubert",
+    "plans": [
+      {
+        "name": "Creator",
+        "price": "$14/mo (~$11.69/mo annual, −29%)"
+      },
+      {
+        "name": "Pro",
+        "price": "$39/mo (~$32.49/mo annual, −29%)"
+      },
+      {
+        "name": "Ultra",
+        "price": "$89/mo (~$62.50/mo annual) — Apps & Agency top tier as seen"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "Free/Creator 定价页标非商用。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Pro+ 商用但禁止独立上架 DSP/Content ID/素材库。顶档是 Ultra $89，不是 Business $199。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://mubert.com/pricing"
+  },
+  {
+    "checked": "2026-10-23",
+    "commercial": "API 定价页未说明。",
+    "free": "API 免费 10 美元额度，无需绑卡",
+    "name": "Murf AI (API)",
+    "plans": [
+      {
+        "name": "Falcon 2.1 TTS",
+        "price": "$0.01 / 1,000 chars"
+      },
+      {
+        "name": "Studio-quality TTS",
+        "price": "$0.03 / 1,000 chars"
+      },
+      {
+        "name": "Speech to Text (Beta)",
+        "price": "$0.24 / hour"
+      },
+      {
+        "name": "Voice Changer",
+        "price": "$0.10 / min"
+      },
+      {
+        "name": "Translation",
+        "price": "$0.02 / 1,000 chars"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "Murf API 使用协议（2026-09-15 生效）：授权生成、访问和分发音频，但许可可撤销，协议终止时所有许可立即终止。该协议适用于签署了 Murf 服务订单的客户。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://murf.ai/pricing"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "商用与产出权属条款尚未重新核实，不新增权利主张。",
+    "free": "一次性5分钟，带小水印，无需信用卡。",
+    "name": "NarrateAI",
+    "plans": [
+      {
+        "name": "Pay as you go",
+        "price": "US$0.33 per minute, starting from US$5"
+      },
+      {
+        "name": "Growth",
+        "price": "US$11.99/month or US$119.99/year during the displayed CyberWeek offer"
+      },
+      {
+        "name": "Pro",
+        "price": "US$23.99/month or US$239.99/year during the displayed CyberWeek offer"
+      },
+      {
+        "name": "AppSumo lifetime",
+        "price": "US$44.10 once through 2026-12-01 according to the vendor homepage"
+      }
+    ],
+    "rights": [],
+    "src": "https://narrateai.app/"
+  },
+  {
+    "checked": "2026-11-22",
+    "commercial": "官方定价FAQ称，创作者拥有完成的视频，可发布、变现、分发或用于客户项目，Neural Frames不主张这些成片的权利；用户仍须自行拥有所上传音乐、图片和视频素材等材料的权利。",
+    "free": "当前官方定价页未列免费套餐；生成失败不扣积分。",
+    "name": "Neural Frames",
+    "plans": [
+      {
+        "name": "Neural Knight",
+        "price": "$39 monthly, or $26/month with $312 billed yearly"
+      },
+      {
+        "name": "Neural Ninja",
+        "price": "$99 monthly, or $66/month with $792 billed yearly"
+      },
+      {
+        "name": "Neural Nirvana",
+        "price": "$299 monthly, or $199/month with $2,388 billed yearly"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "定价FAQ明确输出所有权与商用使用；这并不补齐歌曲或其他上传材料的授权。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.neuralframes.com/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Nexter",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$53.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "OakGen AI",
+    "plans": [
+      {
+        "name": "Basic annual",
+        "price": "US$9/month, billed US$108 annually"
+      },
+      {
+        "name": "Pro annual",
+        "price": "US$19/month, billed US$228 annually"
+      },
+      {
+        "name": "Lifetime Black Friday",
+        "price": "US$499 once; displayed list price US$1,999"
+      }
+    ],
+    "rights": [],
+    "src": "https://oakgen.ai/pricing?plan=lifetime&source=lifetime_banner"
+  },
+  {
+    "checked": "2026-11-16",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "OpenAI 称 Images 2.6 已在桌面、移动和网页端的 ChatGPT 与 Codex 各订阅档提供；免费额度与 API 计费细节以官方定价页为准。",
+    "name": "OpenAI Images 2.6",
+    "plans": [
+      {
+        "name": "ChatGPT / Codex",
+        "price": null
+      },
+      {
+        "name": "API",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://openai.com/index/introducing-images-2-6/"
+  },
+  {
+    "checked": "2026-11-26",
+    "commercial": "第4.1节允许各档使用自己生成的结果作非商业用途，Plus及以上可商用，仍须遵守条款与法律；OpenArt不主张这些结果的所有权或版权。第5.4节另允许把输入及生成结果分享给AI技术合作方，但目的仅限第5.3节所列的服务运行，以及内容标注、分类和审核，并非笼统授权对方改进服务。",
+    "free": "新账号无需绑定银行卡可得40积分；免费档产出可能带水印，商用权从Plus档开始。",
+    "name": "OpenArt",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "US$126 for one seat, first year, annual billing; regular list US$14/month equivalent with annual billing"
+      },
+      {
+        "name": "Plus",
+        "price": "US$286 for one seat, first year, annual billing; regular list US$34/month equivalent with annual billing"
+      },
+      {
+        "name": "Pro",
+        "price": "US$437 for one seat, first year, annual billing; regular list US$56/month equivalent with annual billing"
+      },
+      {
+        "name": "Wonder",
+        "price": "US$1,728 for one seat, first year, annual billing; regular list US$240/month equivalent with annual billing"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Plus及以上档位可商用，仍须遵守条款与法律。免费档产出可能带可见水印；付费档标为无水印。",
+        "watermark": "free_only"
+      }
+    ],
+    "src": "https://openart.ai/pricing"
+  },
+  {
+    "checked": "2026-11-11",
+    "commercial": "定价页列出套餐与导出功能，但未清楚授予商用权。",
+    "free": "Free $0：每月 60 积分，最高 1080p 渲染、自动改画幅、带表情和关键词高亮的 AI 字幕；含水印，不含编辑。",
+    "name": "OpusClip",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$15/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$29/month, or $14.50/month billed as $174 annually"
+      },
+      {
+        "name": "Business",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://www.opus.pro/pricing"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "Basic不含商用权；Lite为有限许可，Standard为完整商用许可，Pro另含扩展权，Elite标为商业级许可。其他用户公开创作不因此获得授权，输入素材的合法使用仍由创作者负责。",
+    "free": "免费账户可探索工作室并获得新客欢迎额度；当前定价页没有写明固定赠送数量。",
+    "name": "PicLumen",
+    "plans": [
+      {
+        "name": "Lite annual",
+        "price": "US$6.09/month, charged annually before tax"
+      },
+      {
+        "name": "Standard annual",
+        "price": "US$19.99/month, charged annually before tax"
+      },
+      {
+        "name": "Pro annual",
+        "price": "US$37.49/month, charged annually before tax"
+      },
+      {
+        "name": "Elite annual",
+        "price": "US$269.99/month, charged annually before tax for the displayed 60K option"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "许可范围随档位变化：Lite有限、Standard完整、Pro含扩展、Elite为商业级。其他用户的公开作品只能参考，不等于已获商用授权。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.piclumen.com/pricing"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "商用与产出权属条款尚未重新核实，不新增权利主张。",
+    "free": "公开功能对照可供查阅，是否包含无条件免费生成额度请以官方定价页为准。",
+    "name": "Picsart",
+    "plans": [
+      {
+        "name": "Ultra annual",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://picsart.com/pricing"
+  },
+  {
+    "checked": "2026-11-03",
+    "commercial": "Starter、Creator、Fancy 包含商用许可，Free 不包含。",
+    "free": "Free $0 — 按量/积分包；无月度积分；无商用许可",
+    "name": "Pika",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$10/mo (JSON-LD); 900 credits"
+      },
+      {
+        "name": "Creator",
+        "price": "$35/mo; 3,150 credits"
+      },
+      {
+        "name": "Fancy",
+        "price": "$95/mo+; 8,550+ credits"
+      },
+      {
+        "name": "Credit top-up",
+        "price": "from $25 (~60 credits per $1)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "Free 导出无水印，但套餐不提供商用许可。",
+        "watermark": "no"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "列出的付费套餐提供商用许可，导出无水印。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://pika.art/pricing"
+  },
+  {
+    "checked": "2026-11-27",
+    "commercial": "见 PixAI 条款；商用细则未再次核对。",
+    "free": "见 pixai.art 套餐（定价未再次核对）",
+    "name": "PixAI",
+    "plans": [],
+    "rights": [],
+    "src": "https://pixai.art/"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "公开定价页未说明商用权。",
+    "free": "官方定价页未列免费套餐；四档均为付费。Starter 的生成公开，每日免费生成从 Hobby 起提供。",
+    "name": "Pixara",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$10/month"
+      },
+      {
+        "name": "Hobby",
+        "price": "$18/month, shown as 28% off $25"
+      },
+      {
+        "name": "Pro",
+        "price": "$36/month, shown as 40% off $60"
+      },
+      {
+        "name": "Ultimate",
+        "price": "$150/month, shown as 40% off $250"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.pixara.ai/pricing"
+  },
+  {
+    "checked": "2026-11-16",
+    "commercial": "合法取得的布局与组件可用于个人和客户网站。用户保留原创内容权利；生成内容和第三方素材仍受适用法律及服务商条款约束。",
+    "free": "免费版永久 0 美元，无需账号或许可证；含受支持的 WordPress 与核心 Gutenberg 工作流。另列 7 天 Pro 试用，不需绑卡，也不会自动扣费。",
+    "name": "Pixflow Design",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0 forever"
+      },
+      {
+        "name": "Pro Annual",
+        "price": "$79.20 for the first year during the Black Friday offer; regular renewal $99/year"
+      },
+      {
+        "name": "Pro Team Annual",
+        "price": "$183.20 for the first year during the Black Friday offer; regular renewal $229/year"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "在购买账号席位和站点额度内明确支持客户项目。付费访问结束后，已保存的网站内容和已纳入的素材继续渲染；新的 Pro 操作和下载需要有效权益。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://pixflow.dev/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "PixVerse",
+    "plans": [],
+    "rights": [],
+    "src": "https://pixverse.ai/"
+  },
+  {
+    "checked": "2026-11-14",
+    "commercial": "可在所选许可内商用。下载素材可用于并修改于个人或商业项目。免费网格可选CC BY 4.0（须署名）或Polyfork许可（免署名但限制再分发）；ES模块与HD版本仅适用Polyfork许可。",
+    "free": "当前官方目录列出3293个免费低模和32个主题套件。免费网格与ES模块可免账号、免API Key从CDN加载；网格下载免账号，源码模块、ZIP与整套下载需免费账号。",
+    "name": "Polyfork",
+    "plans": [
+      {
+        "name": "Free low-poly models and kits",
+        "price": null
+      },
+      {
+        "name": "Pro / HD",
+        "price": null
+      },
+      {
+        "name": "Platform licence",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://github.com/lucas-martinic/polyfork-catalog"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "使用权利取决于所选方案和原始素材。",
+    "free": "",
+    "name": "PostNitro",
+    "plans": [
+      {
+        "name": "Creator+ / Team+",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按所用素材及方案核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://postnitro.ai/black-friday-deals"
+  },
+  {
+    "checked": "2026-11-19",
+    "commercial": "使用权利取决于所选方案和原始素材。",
+    "free": "免费档的每项行文编辑报告每日可使用两次，每次最多 500 个词。改写和 Sparks 另有每日额度。",
+    "name": "ProWritingAid",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "€0"
+      },
+      {
+        "name": "Premium",
+        "price": "€30/month (monthly billing; observed EUR pricing)"
+      },
+      {
+        "name": "Premium Pro",
+        "price": "€36/month (monthly billing; observed EUR pricing)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "请按所用素材及方案核对官方条款。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://prowritingaid.com/black-friday-deals-for-writers"
+  },
+  {
+    "checked": "2026-10-28",
+    "commercial": "服务已于 2026 年 1 月 31 日停用。",
+    "free": "",
+    "name": "Ready Player Me",
+    "plans": [],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "n/a",
+        "summary": "据网页归档记录（readyplayer.me 2026-03-17 快照），Ready Player Me 服务已于 2026 年 1 月 31 日停止，原官网与社区页面均已失效。",
+        "watermark": "n/a"
+      }
+    ],
+    "src": "https://web.archive.org/web/20260317120214/https://readyplayer.me/"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "reap",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$71.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://appsumo.com/black-friday/"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "官方文档说明付费套餐包含私有图与商用权，细则请以官方服务条款为准。",
+    "free": "提供免费额度。当前额度与使用权以账户和条款为准。",
+    "name": "Recraft",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$12/mo or $10/mo yearly ($120/yr)"
+      },
+      {
+        "name": "Pro",
+        "price": "2k $20/$16; 4k $40/$32; 8k $80/$64; 16k $160/$128 (mo/yr monthly-equiv)"
+      },
+      {
+        "name": "Teams",
+        "price": "2k $22/$18; 4k $44/$35; 8k $70/mo or $88/yr (docs as written); 16k $176/$141"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "套餐美元价格以 Recraft 官方付费文档为准（含 Teams 年付/月付标价）；商用与权属细则请以官方条款为准。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.recraft.ai/docs/plans-and-billing/paid-plans"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "所有已列套餐均含完整商用许可，可用于付费客户项目与营销。Rendair 称文件和视觉内容保持私密，不用它们训练自己的模型。",
+    "free": "无免费订阅，但提供20积分免费试用，无需信用卡或插件；付费档文字生图不限量且不耗积分。",
+    "name": "Rendair AI",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$19/month or $190 billed yearly; USD excluding tax"
+      },
+      {
+        "name": "Pro",
+        "price": "$49/month or $490 billed yearly normally; Black Friday annual $245 with code BF50 through 2026-11-27, USD excluding tax"
+      },
+      {
+        "name": "Studio Pro",
+        "price": "$199/month or $1,990 billed yearly normally; Black Friday annual $995 with code BF50 through 2026-11-27, USD excluding tax"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://rendair.ai/pricing"
+  },
+  {
+    "checked": "2026-11-21",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Replit Missions",
+    "plans": [
+      {
+        "name": "Mission",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://replit.com/missions"
+  },
+  {
+    "checked": "2026-10-27",
+    "commercial": "官方价格页称 Motion Library 动画可用于商业项目，但不代表 Studio 全部输出、第三方素材均可商用。Starter 支持 FBX 导出及有限 Vision AI；Enterprise 标价为起价而非确定固定费用。",
+    "free": "Starter 永久免费 — 录制导出动捕；清理滤镜；导出 .FBX；Vision AI 30秒/月；Text-to-motion 无限；Studio 导入 5次/月；云存储 1 个月",
+    "name": "Rokoko Studio",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$0 (free forever)"
+      },
+      {
+        "name": "Basic",
+        "price": "$10/mo billed annually or $12/mo monthly"
+      },
+      {
+        "name": "Plus",
+        "price": "$20/mo billed annually or $28/mo monthly"
+      },
+      {
+        "name": "Pro",
+        "price": "$50/mo billed annually or $70/mo monthly"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方 Studio 定价（年付 -30% / 月付）已核 rokoko.com/pricing。硬件套装未计入本条。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.rokoko.com/pricing"
+  },
+  {
+    "checked": "2026-11-28",
+    "commercial": "各会员档位的商用授权范围仍待确认。请查看 RunningHub 条款及所用工作流、模型和输入素材的授权。",
+    "free": "",
+    "name": "RunningHub",
+    "plans": [],
+    "rights": [],
+    "src": "https://www.runninghub.ai/"
+  },
+  {
+    "checked": "2026-11-03",
+    "commercial": "Runway 允许将生成内容用于商业项目和电影节投稿；输入素材仍须具备所需授权。",
+    "free": "免费 — 一次性 125 积分（不过期）",
+    "name": "Runway",
+    "plans": [
+      {
+        "name": "Standard",
+        "price": "$15/month; $12/month equivalent billed annually; 625 credits/month; 7,500 credits/year"
+      },
+      {
+        "name": "Pro",
+        "price": "$28/mo yearly display (list $35); 2,250 credits/mo · 27,000/yr"
+      },
+      {
+        "name": "Max",
+        "price": "$76/mo yearly display (list $95); 9,500 credits/mo · 114,000/yr"
+      },
+      {
+        "name": "Credit top-up",
+        "price": "min 1,000 credits"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "所有套餐（含免费版）产出归你；Runway 明确把电影节投稿列为允许用途。免费版图片带水印，Runway 模型产出都带 C2PA 凭证。Runway 保留用输入/产出训练模型的许可。",
+        "watermark": "free_only"
+      }
+    ],
+    "src": "https://runway.com/pricing"
+  },
+  {
+    "checked": "2026-10-31",
+    "commercial": "所有付费套餐均含完整商用授权且归用户所有；免费套餐输出仅限个人与评估用途。",
+    "free": "每天 50 免费积分，无需绑卡（个人/评估）",
+    "name": "Scenario",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Starter",
+        "price": "$15/mo"
+      },
+      {
+        "name": "Pro",
+        "price": "$45/mo"
+      },
+      {
+        "name": "Max",
+        "price": "$75/mo"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "platform",
+        "summary": "免费档仅限个人与评估用途。每日 50 免费积分。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "付费订阅含商用授权且资产归用户。年付省 33%。Credits 不滚动。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.scenario.com/pricing"
+  },
+  {
+    "checked": "2026-10-24",
+    "commercial": "目前仅面向受邀企业客户开放，暂未对个人创作者全面开放；API 开放时间待公布。",
+    "free": "",
+    "name": "Seedance 2.5 4K (BytePlus)",
+    "plans": [
+      {
+        "name": "Selected enterprise (invite)",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "产品页介绍 30 秒模型，企业限定句以 BytePlus 官方 X 为准。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://seed.bytedance.com/en/seedance2_5"
+  },
+  {
+    "checked": "2026-11-12",
+    "commercial": "已读公开定价信息未说明商用权。",
+    "free": "所读公开定价未说明免费档；Lite价格已核。",
+    "name": "Seedeo",
+    "plans": [
+      {
+        "name": "Lite annual",
+        "price": "$79 first year (displayed as $6.58/month); renews at $120/year"
+      }
+    ],
+    "rights": [],
+    "src": "https://seedeo.ai/pricing"
+  },
+  {
+    "checked": "2026-11-03",
+    "commercial": "Plus：商用不可转售；Pro：商用可转售；Guest：个人。",
+    "free": "Guest $0/月 — 每日 1 次 AI 3D；社区模型下载；个人许可；GLB/OBJ",
+    "name": "Sloyd",
+    "plans": [
+      {
+        "name": "Plus",
+        "price": "$15/mo or $12.50/mo yearly ($150/yr)"
+      },
+      {
+        "name": "Pro",
+        "price": "$50/mo or $41.67/mo yearly ($500/yr)"
+      },
+      {
+        "name": "API (separate prepaid)",
+        "price": "USD1=75 credits; trial from $12=900 credits"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Guest 个人；Plus 商用不可转售；Pro 含转售（定价卡）。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.sloyd.ai/pricing"
+  },
+  {
+    "checked": "2026-10-27",
+    "commercial": "Soundful Studio 已停止向公众开放。",
+    "free": "",
+    "name": "Soundful",
+    "plans": [],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "Free：Personal License；FAQ 称商用需有效付费档。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "FAQ 称商用需有效付费会员；具体许可范围、套餐权益及价格仍待核实。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://soundful.com/"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "定价页声称付费档可商用/分发变现，请以官方条款为准。",
+    "free": "定价页未见独立 Free 卡——以线上为准",
+    "name": "SOUNDRAW",
+    "plans": [
+      {
+        "name": "Creator",
+        "price": "$16.99/mo (~$11.04/mo annual)"
+      },
+      {
+        "name": "Artist Starter",
+        "price": "$29.99/mo (~$19.49/mo annual)"
+      },
+      {
+        "name": "Artist Pro",
+        "price": "$35.99/mo (~$23.39/mo annual)"
+      },
+      {
+        "name": "Artist Unlimited",
+        "price": "$50/mo (~$32.50/mo annual)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "2026-11-02 复采：公开 USD 档相对 10-25 无价变。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://soundraw.io/pricing"
+  },
+  {
+    "checked": "2026-11-03",
+    "commercial": "2026-11-03 定价/帮助：Pro 与 Premier 含商用权；Free 无。",
+    "free": "Free $0 — 每天 50 积分；v6-mini；无商用权（帮助中心）",
+    "name": "Suno",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "$10/mo or $96/yr (~$8/mo UI; Saves $24 yearly)"
+      },
+      {
+        "name": "Premier",
+        "price": "$30/mo or $288/yr (~$24/mo UI)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "vendor",
+        "summary": "免费版歌曲仅限个人非商用、不可变现；之后升级不追溯授权。",
+        "watermark": "no"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "Pro/Premier 期间生成的歌曲：Suno 把其权利转让给你；商用权在退订后仍保留。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://suno.com/pricing"
+  },
+  {
+    "checked": "2026-11-24",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Supergrow",
+    "plans": [
+      {
+        "name": "AppSumo lifetime",
+        "price": "$80.10 one-time on AppSumo"
+      }
+    ],
+    "rights": [],
+    "src": "https://www.supergrow.ai/"
+  },
+  {
+    "checked": "2026-10-21",
+    "commercial": "定价页未说明；免费视频带水印。",
+    "free": "每月 10 分钟视频 + 500 积分，带水印",
+    "name": "Synthesia",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$29/mo ($18/mo yearly)"
+      },
+      {
+        "name": "Pro",
+        "price": "$89/mo ($64/mo yearly)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "Basic（免费）套餐：无法下载视频——用它做的视频没法作为参赛文件提交；免费视频还带 Synthesia 水印。使用库存数字人的视频不得用于任何付费推广。",
+        "watermark": "yes"
+      },
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "客户条款：你拥有创作的视频；Synthesia 自有数字人/声音按有限条款授权——商用前请阅读。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.synthesia.io/pricing"
+  },
+  {
+    "checked": "2026-10-25",
+    "commercial": "以阿里云百炼/企业条款为准；消费者端定价页未能读到会员价。",
+    "free": "云计费——阿里云试用额度另查",
+    "name": "通义万相（阿里云百炼）",
+    "plans": [
+      {
+        "name": "wanx-v1 (Beijing)",
+        "price": "0.16 CNY/image"
+      },
+      {
+        "name": "Enterprise inference",
+        "price": "0.2 CNY/image"
+      },
+      {
+        "name": "LoRA train",
+        "price": "0.3 CNY per training input image"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "中文帮助页计费数字已核；非 C 端订阅价表。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://help.aliyun.com/zh/model-studio/wanx-v1"
+  },
+  {
+    "checked": "2026-11-21",
+    "commercial": "代码与模型采用MIT；nvdiffrast、nvdiffrec等依赖另有许可，输入图片和下游资产权利另行判断。",
+    "free": "代码及TRELLIS.2-4B预训练权重以MIT发布；用户自备Linux/CUDA硬件与依赖。",
+    "name": "Microsoft TRELLIS.2",
+    "plans": [
+      {
+        "name": "TRELLIS.2-4B",
+        "price": null
+      },
+      {
+        "name": "Hardware requirement",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "n/a",
+        "summary": "MIT允许商用，但须保留版权与许可声明；这不替代依赖、输入图或第三方资产的条款。",
+        "watermark": "n/a"
+      }
+    ],
+    "src": "https://github.com/microsoft/TRELLIS.2"
+  },
+  {
+    "checked": "2026-11-01",
+    "commercial": "免费档非商用；Pro/Max/Team 商用（Private）。月付原价未核对。",
+    "free": "Free $0 / 每月 200 credits；公开·非商用",
+    "name": "Tripo AI",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Pro",
+        "price": "$20.00/mo (billed annually $240.00/yr)"
+      },
+      {
+        "name": "Max",
+        "price": "$90.00/mo (billed annually $1080.00/yr)"
+      },
+      {
+        "name": "Team",
+        "price": "$110.00/mo/seat or ~$55.00/Mo/seat billed annually ($1980.00/yr example pack)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "免费档：公开·非商用。",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "付费 Studio 档标注 Private · Commercial。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.tripo3d.ai/pricing"
+  },
+  {
+    "checked": "2026-11-25",
+    "commercial": "请以官方协议为准；模型与生成内容的商用条件还取决于所接服务商和素材权利。",
+    "free": "基础网页应用可免费使用有限功能，不保存聊天历史并会定期弹窗；需另备模型API Key并承担调用费。",
+    "name": "TypingMind",
+    "plans": [
+      {
+        "name": "Standard lifetime",
+        "price": "US$39 once is shown in the current comparison table"
+      },
+      {
+        "name": "Premium lifetime Black Friday",
+        "price": "Official deal documentation says about US$79 once with code BLACKFRIDAY2026; displayed list price US$198"
+      }
+    ],
+    "rights": [],
+    "src": "https://typingmind.com/buy"
+  },
+  {
+    "checked": "2026-11-15",
+    "commercial": "完成的页面会成为客户自己 WordPress 站点里的原生可编辑内容。官方说明支持交付给客户，取消后已发布页面仍可渲染；输入素材和所接 AI 账号仍受各自条款约束。",
+    "free": "免费版 0 美元，无需绑卡；官方 11 月活动文章写每月 1,000 共享积分",
+    "name": "UiChemy",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0/month"
+      },
+      {
+        "name": "Designer",
+        "price": "$8/month on the annual plan, billed $87 yearly; the seasonal discount covers only the first payment and the renewal price is not listed"
+      },
+      {
+        "name": "Studio",
+        "price": "$26/month on the annual plan, billed $281 yearly; the seasonal discount covers only the first payment and the renewal price is not listed"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "导出的网站以普通 WordPress 内容保存，不依赖 UiChemy 服务器实时渲染。取消后付费 Composer 功能和新转换可能停止，但已发布页面仍可继续使用。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://uichemy.com/pricing/"
+  },
+  {
+    "checked": "2026-11-02",
+    "commercial": "「Unity AI」品牌名正在退役，改称编辑器内助手 / AI gateway / MCP / CLI（Unity Muse 已弃用），需 Unity 6.0+；定价页没有列出 AI 生成物商用细则（待核）。",
+    "free": "MCP、CLI 与官方插件免费（无并发上限；MCP 不耗 Unity AI credits）；Personal 可试用后转付费",
+    "name": "Unity AI (Assistant / Gateway / MCP / CLI)",
+    "plans": [
+      {
+        "name": "Personal AI subscription",
+        "price": "$10/mo after free trial"
+      },
+      {
+        "name": "Bundled with Unity Pro/Enterprise/Industry",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "产品与定价页没有列出 AI 生成物商用细则（待核）。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://unity.com/features/ai"
+  },
+  {
+    "checked": "2026-10-21",
+    "commercial": "付费层内容不用于改进谷歌产品；使用权见 Gemini API 条款。",
+    "free": "免费层不可用",
+    "name": "Google Veo 3.1 (Gemini API)",
+    "plans": [
+      {
+        "name": "Veo 3.1 Standard",
+        "price": "$0.40/s (720p/1080p) · $0.60/s 4K"
+      },
+      {
+        "name": "Veo 3.1 Fast",
+        "price": "$0.10/s 720p · $0.12/s 1080p · $0.30/s 4K"
+      },
+      {
+        "name": "Veo 3.1 Lite",
+        "price": "$0.05/s 720p · $0.08/s 1080p"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "conditional",
+        "ownership": "user",
+        "summary": "Gemini API 条款：Google 不主张生成内容的所有权，使用责任在你。预览版模型另有限制。Veo 视频带不可见的 SynthID 水印。",
+        "watermark": "invisible"
+      }
+    ],
+    "src": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+    "checked": "2026-11-26",
+    "commercial": "Pro 订阅含商用使用权且不带水印。长期有效积分包是一次性购买，不代表无限生成或终身套餐。",
+    "free": "活动页未列常态免费套餐，展示的是付费积分包和两种 Pro 计费方式。",
+    "name": "VidFlux",
+    "plans": [
+      {
+        "name": "Credit bundle (13,300)",
+        "price": "US$49.90 once during the sale (regular US$79.80); offer cutoff: 2026-12-02T23:59:00Z."
+      },
+      {
+        "name": "Pro yearly",
+        "price": "Year one: US$169. Subsequent annual renewal: US$290."
+      },
+      {
+        "name": "Pro monthly",
+        "price": "Month one: US$17.40. Subsequent monthly renewal: US$29."
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "公开活动条款支持付费方案商用并去除水印，但没有据此保证生成画面的独占所有权。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://vidflux.ai/black-friday"
+  },
+  {
+    "checked": "2026-11-18",
+    "commercial": "商用条款请以官方协议为准",
+    "free": "官方页暂未公布免费额度，请以官网定价页为准",
+    "name": "Vidu",
+    "plans": [],
+    "rights": [],
+    "src": "https://www.vidu.com/mcp"
+  },
+  {
+    "checked": "2026-11-10",
+    "commercial": "功能公告未写商业使用条款；发布作品前须查 VOCALOID 与各声库许可。",
+    "free": "",
+    "name": "VOCALOID7",
+    "plans": [
+      {
+        "name": "VOCALOID7 Editor",
+        "price": "USD 129 before tax; scheduled release 2026-11-11 JST"
+      },
+      {
+        "name": "VOCALOID7 Editor Upgrade",
+        "price": "USD 69 before tax; special USD 39 from 2026-11-11 through 2026-12-20"
+      },
+      {
+        "name": "VOCALOID7 Editor Lite",
+        "price": null
+      },
+      {
+        "name": "New VOCALOID7 voicebanks",
+        "price": "USD 90-92 before tax; AI Megpoid USD 92; scheduled release 2026-11-11 JST"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "官方功能与价格公告未写产出权属、商用许可、署名或水印规则。",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.vocaloid.com/en/news/news_49"
+  },
+  {
+    "checked": "2026-11-23",
+    "commercial": "活动FAQ允许将付费套餐或购买积分生成的媒体用于商业项目。条款要求具体使用仍受所选套餐、适用法律和第三方权利约束；在这些条件下，用户保留输入及生成结果。",
+    "free": "新注册账户获得20积分，30天后失效。页面另列每日签到额度，但没有写明具体数量。",
+    "name": "Vogoo AI",
+    "plans": [
+      {
+        "name": "Lite annual",
+        "price": "US$228 charged annually (US$19 monthly equivalent)"
+      },
+      {
+        "name": "Pro annual",
+        "price": "US$420 charged annually (US$35 monthly equivalent)"
+      },
+      {
+        "name": "Ultra annual",
+        "price": "US$780 charged annually for the default 3,000-credit option (US$65 monthly equivalent)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "付费年付卡承诺无可见水印导出；所有权和许可仍受法律、所选套餐及他人权利约束。",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://vogoo.ai/pricing"
+  }
+]

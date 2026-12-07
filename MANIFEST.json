@@ -1,0 +1,462 @@
+{
+  "datasets": {
+    "agent_tools": {
+      "ar": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "en": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "es": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "fr": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "ru": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "zh": {
+        "current_total": 224,
+        "exported": 214,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 2,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      }
+    },
+    "deals": {
+      "ar": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      },
+      "en": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      },
+      "es": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      },
+      "fr": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      },
+      "ru": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      },
+      "zh": {
+        "current_total": 49,
+        "exported": 45,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 3,
+        "held_revised_within_7d": 1,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 34
+      }
+    },
+    "jury": {
+      "ar": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "en": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "es": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "fr": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "ru": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "zh": {
+        "current_total": 1,
+        "exported": 1,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      }
+    },
+    "opportunities": {
+      "ar": {
+        "current_total": 188,
+        "exported": 166,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 18,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "en": {
+        "current_total": 188,
+        "exported": 164,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 20,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "es": {
+        "current_total": 188,
+        "exported": 165,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 19,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "fr": {
+        "current_total": 188,
+        "exported": 166,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 18,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "ru": {
+        "current_total": 188,
+        "exported": 167,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 17,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "zh": {
+        "current_total": 188,
+        "exported": 165,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 4,
+        "held_revised_within_7d": 19,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      }
+    },
+    "tools": {
+      "ar": {
+        "current_total": 160,
+        "exported": 124,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 28,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "en": {
+        "current_total": 160,
+        "exported": 124,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 28,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "es": {
+        "current_total": 160,
+        "exported": 124,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 28,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "fr": {
+        "current_total": 160,
+        "exported": 124,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 28,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "ru": {
+        "current_total": 160,
+        "exported": 124,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 28,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "zh": {
+        "current_total": 160,
+        "exported": 122,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 8,
+        "held_revised_within_7d": 30,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      }
+    },
+    "usecases": {
+      "ar": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "en": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "es": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "fr": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "ru": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      },
+      "zh": {
+        "current_total": 90,
+        "exported": 90,
+        "held_no_anchor": 0,
+        "held_not_in_anchor": 0,
+        "held_revised_within_7d": 0,
+        "held_timestamp_within_7d": 0,
+        "held_unknown_timestamp": 0,
+        "omitted_withdrawn_from_anchor": 0
+      }
+    }
+  },
+  "delay_cutoff_utc": "2026-11-30T09:04:23Z",
+  "delay_hours": 168,
+  "excluded_unmapped_datasets": {
+    "addons": "Not registered in data/field_rights.json (`addons.json`); excluded fail-closed until registered.",
+    "cases": "Not registered in data/field_rights.json (`workflows.json`); excluded fail-closed until registered.",
+    "daily": "Not registered in data/field_rights.json (`daily.editions`); excluded fail-closed until registered."
+  },
+  "exported_at_utc": "2026-12-07T09:04:23Z",
+  "exported_rights_fields_count": 74,
+  "files": {
+    "DATA_RIGHTS.md": "5358b91b84e8438ad40157075d1da140d6ddd7b9480ebc0408ea86346c99709b",
+    "LICENSE": "a2a1fb8b0dea6c729078849e5292a99a34d13063dac9dbed67e4b3f25306024b",
+    "README.md": "fbe81cabccb4fbc4323e5d074b9d683aa4f57739cb53cbc36807ce35bf9f1b47",
+    "data/ar/agent_tools.json": "22a528f90c0bd08b02e981b5c6ae0af586179d494255cc878b88e3153c04c00e",
+    "data/ar/deals.json": "a647ab2e9b9a7e62c88551ddb6b08ce4e4478d22ad8b9d01bd5149fbc95a672c",
+    "data/ar/opportunities.json": "da298af06175eae60da9bfd89a8237d618f232dafaaaea80b652a4f327b2cbe7",
+    "data/ar/tools.json": "b087a3801b8483948c4f0e49daf4735199c15b2c4e98f3e3dfb1ed32c43651bf",
+    "data/ar/usecases.json": "12350276aeaaa70e776e132d347e7a4c2a7d9cb98d88effb6ce5068e122b4592",
+    "data/en/agent_tools.json": "4848bc77d139b2971b70c9a55719c2a47be6acaabef09ae312357dd8f541e01f",
+    "data/en/deals.json": "3678a2c4d60176762a478cba117c57a553444f8ebf858a0789bd671ea75e347f",
+    "data/en/opportunities.json": "565e07b6d719307f0b248372f7420380533a6a4a7aab2ab34bf02e5ccbe2f5b6",
+    "data/en/tools.json": "7b1fcb96ea9663410d5c87896ef49ca6374634ec9c630f3d596ddf95bd98e0e8",
+    "data/en/usecases.json": "58033262e6ff2c7b0e36b84282f9f91e62525121b0da4f8239c3ea8d786eec7d",
+    "data/es/agent_tools.json": "1e4c9d720d596fd9e51a06432bbc937cbf839ae013bc7e6fd1815b3f4c825a51",
+    "data/es/deals.json": "2d1ef85997a54fb3e0b755100dfd97c0548a49b7706bd1c84a07b88805901e52",
+    "data/es/opportunities.json": "e8bf37b2c920077568c79e468b6dc71ac14955e9cab0de78ad278b490d598187",
+    "data/es/tools.json": "24e3cccdc0dd7ea25e5fe8b6318d197f624bdf65f8fe543d8a7a742949caa530",
+    "data/es/usecases.json": "f064a37a5e995f745f965f2a6bd93d9d5f8fd445eb4fb24cd5d4b2db3c95459c",
+    "data/fr/agent_tools.json": "dc7537b32e2a7a46f85f4f0883fba017ec9ed655832f3f9be2ec8fb1af1c1c82",
+    "data/fr/deals.json": "d86b475573e7d8082fa28ef61e8c22185d82fc35223d32170f4a1890c38bec21",
+    "data/fr/opportunities.json": "99bc7dc85f333614bdc30f59025590725ae74e32bbad13b25b6d70cbd0bc917b",
+    "data/fr/tools.json": "fb96cd3c87032e44facd85146e9f3f9aa0d6941bec52cfea7ad5bf57de3ad628",
+    "data/fr/usecases.json": "153ab6882ccf99acbae3baeeb18f695c63909ebb16f07599ce73656c85235e9c",
+    "data/jury/default-video.json": "3846baac21a5d2508f7dcab64edaf0253b6b436dda13ab852555578ddc0a18ab",
+    "data/ru/agent_tools.json": "3ebb4805b397173e9920d04cd777dddca4f942219e52f47e49bc6888dc840e61",
+    "data/ru/deals.json": "5c71d13db6c395c3908e45512e1f0db19a7eabbf8b9e2f6fcc7a9db8bf2c0811",
+    "data/ru/opportunities.json": "5a548a5be8b197e7cae00d6ee5ccf848e9d60fe821eb38a84f47af47f501f59b",
+    "data/ru/tools.json": "a2f9dc41c4a8646b4d0bbef39c3abe826d1212f8abd1a97db4327658e79bb20a",
+    "data/ru/usecases.json": "18110c74b805fb66e44faf5168933c2816cec51582d4d19e0515b636ce26190d",
+    "data/zh/agent_tools.json": "42e5191da200d308546b434d123fc4fcce218eb7261aff88ce25c0cbd271cccd",
+    "data/zh/deals.json": "277cd69e0db4db41e0afb4e691816730b506aeeb069f5078c4bb1ed0878338e0",
+    "data/zh/opportunities.json": "fee7211f8135d92c860e10db89eb3d093d758fb3b581a44b5bbc577aad0deadd",
+    "data/zh/tools.json": "4c8ebb93581e8b4778a351f9537913493b808f68eda26e640b013ec5a4e53982",
+    "data/zh/usecases.json": "8c12973873ccda7d49130527d72b4ce40853efdb8859fc6c32f908a11d2df727"
+  },
+  "history": {
+    "anchor_snapshot_id": "git:a598b8bca28d",
+    "anchor_snapshot_utc": "2026-11-30T08:52:38Z",
+    "stability_mode": "genesis_catalog_stability",
+    "window_snapshot_count": 19,
+    "window_snapshot_ids": [
+      "git:a598b8bca28d",
+      "git:8a63e502277e",
+      "git:e844ca830a56",
+      "git:83ff1da5d471",
+      "git:137f31aa5b99",
+      "git:20752e1ed06c",
+      "git:dd756b9b6d44",
+      "git:4d39eb7199b9",
+      "git:31357494629c",
+      "git:796ffe1d2648",
+      "git:c942dba200d5",
+      "git:16a41b9c8d71",
+      "git:d90f9c923904",
+      "git:a244d0f5dd65",
+      "git:c3553e3bb904",
+      "git:3c77321a3f2f",
+      "git:bdea2dc1628c",
+      "git:8a074ffdccd1",
+      "live:2026-12-07:c29f3b03c8f8"
+    ]
+  },
+  "license_scope": {
+    "excluded": "ALL internal_only fields (rule_checked, rule_coverage, jury.personas, red_flags, skills_and_code), ALL third_party_text verbatim quotes/images, affiliate /go/ links, unmapped datasets",
+    "fact": "Not copyrightable; cite primary official source + MuseRush verification date",
+    "our_original_analysis": "CC BY 4.0 (only fields marked our_original_analysis / cc_by_4_0 in DATA_RIGHTS.md)"
+  },
+  "public_launch_at_utc": "2026-12-07T07:05:33Z",
+  "public_launch_deployment_id": "dphmxnknn96x",
+  "public_visibility_enforced_from_utc": "2026-12-14T07:06:00Z",
+  "repo": "diatomfoundry/muserush-open-data",
+  "schema": "muserush-open-data-manifest-v3",
+  "source_content_version": "c29f3b03c8f811c639a99291c0a9b87d81ae555bbf54d7b0b3c928d748d0ea4f",
+  "source_edition_date": "2026-12-07",
+  "stability_disclosure": "Genesis snapshot verified for >= 7x24h unrevised catalog version stability in private pre-launch repository (does NOT claim prior 168h anonymous public web visibility; site opened publicly at 2026-12-07T07:05:33Z). Owner explicitly approved Option A on 2026-12-07T09:01:29Z; incremental syncs from 2026-12-14T07:06:00Z onward enforce public_visibility >= 168h.",
+  "stability_mode": "genesis_catalog_stability"
+}

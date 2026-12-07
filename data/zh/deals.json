@@ -1,0 +1,317 @@
+[
+  {
+    "cond": "Live 12许可与升级等活动自2026-11-10开始，减20%（8折），符合条件的版本送同等级Live 13升级；活动到2027年初Live 13发布为止，未给固定日期。EDU与分期拥有方案只含升级、不重复打折。Move、Push 3和Upgrade kit另于2026-11-30结束，且不能与教育或多许可折扣叠加。",
+    "expires": null,
+    "src": "https://www.ableton.com/en/shop/live/",
+    "title": "Ableton Live 12减20%（8折）并送同等级Live 13升级",
+    "tool": "ableton-live"
+  },
+  {
+    "cond": "Adobe 为中小学、教师和学生提供免费教育版，通过教育计划开通。",
+    "expires": null,
+    "src": "https://www.adobe.com/education/express/",
+    "title": "Adobe Express 教育版 · 中小学免费资格",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "Adobe 美国方案页提供 30 天试用。试用到期后开始计费，订阅会自动续期。可在试用结束前取消。",
+    "expires": null,
+    "src": "https://www.adobe.com/express/pricing",
+    "title": "Adobe Express Premium · 30 天试用",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "每日可有限免费生成。适用范围和限制因模型、媒体类型和地区而异。",
+    "expires": null,
+    "src": "https://www.adobe.com/products/firefly/plans.html",
+    "title": "Adobe Firefly · 免费权益",
+    "tool": "adobe-firefly"
+  },
+  {
+    "cond": "每月可免费处理 2 小时音频，免费版成品带 Auphonic 短音标；未用完的时间不会累积。价格页未标活动截止日。",
+    "expires": null,
+    "src": "https://auphonic.com/pricing",
+    "title": "Auphonic 免费档：每月 2 小时音频处理",
+    "tool": "auphonic"
+  },
+  {
+    "cond": "Blender 按 GNU GPL 免费提供，无需订阅。第三方素材和插件各有许可，使用前请核对。",
+    "expires": null,
+    "src": "https://github.com/blender/blender/blob/main/COPYING",
+    "title": "Blender · 开源 3D 创作套件",
+    "tool": "blender"
+  },
+  {
+    "cond": "符合条件的中小学教师和学生可免费使用。学生由教师邀请加入。",
+    "expires": null,
+    "src": "https://www.canva.com/help/about-canva-for-education/",
+    "title": "Canva 教育版 · 中小学免费资格",
+    "tool": "canva"
+  },
+  {
+    "cond": "基础设计功能可免费使用。各项 AI 功能有独立用量限制。",
+    "expires": null,
+    "src": "https://www.canva.com/pricing/",
+    "title": "Canva · 免费权益",
+    "tool": "canva"
+  },
+  {
+    "cond": "Hobby 免费档提供有限的 Agent 功能用量。",
+    "expires": null,
+    "src": "https://cursor.com/pricing",
+    "title": "Cursor · 免费权益",
+    "tool": "cursor"
+  },
+  {
+    "cond": "通过验证的学生有机会领取一年 Pro。资格以学校和地区验证结果为准。",
+    "expires": null,
+    "src": "https://www.cursor.com/en/students",
+    "title": "Cursor · 学生 Pro",
+    "tool": "cursor"
+  },
+  {
+    "cond": "可免费使用受限的编辑功能，具体额度见官方方案对比。",
+    "expires": null,
+    "src": "https://www.descript.com/pricing",
+    "title": "Descript · 免费权益",
+    "tool": "descript"
+  },
+  {
+    "cond": "Creator 方案首月 11 美元，之后每月 22 美元。官方定价页未列活动截止日期。",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Creator 首月 5 折（11 美元）",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "官网免费档为0美元，每月10000积分，列有语音合成、语音转写、音效、声音设计、音乐、图像和3个Studio项目。它是持续套餐而非限时赠送；免费额度不代表包含付费档商用许可，发布前仍需核对工具条款。",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs 免费档：每月10000积分",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "ElevenCreative 免费档每月含 10,000 积分。发布前在官方方案对照表核对商用许可。",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs 免费档 · 语音与音频积分",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "官方学生计划含 ElevenCreative、ElevenAgents、ElevenAPI 免费3个月，以及 ElevenReader Ultra 免费1年；面向美国、加拿大、EU27、澳大利亚和英国的18岁及以上大学生。未公布统一申请截止日，开通资格以官方学生通道为准；与黑五订阅折扣是两回事。",
+    "expires": null,
+    "src": "https://elevenlabs.io/blog/introducing-elevenlabs-for-students",
+    "title": "ElevenLabs 学生计划：3个月免费，另含1年 ElevenReader Ultra",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "官方模型页提供2K文生图或单参考图编辑入口；免费次数随当前活动和账户资格变化，生成前会显示剩余额度（如有恢复时间亦会标示）。官方未确认统一张数或11月23日截止，因此不写成人人可得的固定额度；免费次数不可用时按fal积分与API价格计费。",
+    "expires": null,
+    "src": "https://fal.ai/minimax-h3-image",
+    "title": "fal 版 MiniMax H3 Image：符合资格的账户可在生成器中查看免费次数",
+    "tool": "fal"
+  },
+  {
+    "cond": "近7日新建的fal账号登录后可获2次免费Seedance 2.5网页生成；开户7日内添加支付方式完成验证再获3次，共5次且不补发。每次10秒、480p，仅限Seedance 2.5 playground、fal sandbox与fal Agent；Workflows和API照常计费。官网未公布统一截止日。",
+    "expires": null,
+    "src": "https://fal.ai/seedance-2.5",
+    "title": "fal Seedance 2.5：近7日新账号网页端最多5次免费生成",
+    "tool": "fal"
+  },
+  {
+    "cond": "注册无需绑卡，10 积分可提交一次生成并拿到两个歌曲版本。符合地区条件的账号每天还能领取一次 2 积分。免费曲目公开，可在线播放和分享公开页；音频下载、私密模式、V6、V6 Wild 及商用许可需付费。该公开福利已核验有效，未填固定结束日。",
+    "expires": null,
+    "src": "https://gensong.ai/",
+    "title": "GenSong 免费版：注册 10 积分，符合地区条件者每天可领 2 积分",
+    "tool": "gensong"
+  },
+  {
+    "cond": "Higgsfield MCP 目前提供 72 小时试用，价格为 0 美元，顶级视频、图像和音频模型不限量使用。72 小时从每位用户各自开始试用时计时，没有统一的日历截止日。可随时取消，试用结束前会收到邮件提醒。若未取消，72 小时后账户会自动转为 Higgsfield Ultra，首月优惠 40%（即六折）。原帖未写明 Ultra 的原价及后续续费价格。",
+    "expires": null,
+    "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
+    "title": "Higgsfield MCP：72小时试用0美元，顶级视频/图像/音频模型不限量",
+    "tool": "higgsfield-mcp"
+  },
+  {
+    "cond": "活动时间为 2026 年 10 月 19 日至 12 月 14 日，完整黑五价格自 11 月 9 日开始。Premium 选择 48 个月周期时折合每月 1.99 美元（预付 95.52 美元），之后按同周期每月 10.99 美元续费；Unlimited 折合每月 2.79 美元（预付 133.92 美元），之后按每月 16.99 美元续费。活动期间的 AI 积分额度分别由常规的 250 和 500 提高至 500 和 1,000。无需优惠码。结算时请确认适用周期和续费价格；页面未注明截止时刻或时区。",
+    "expires": "2026-12-14",
+    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
+    "title": "Hostinger AI Builder 黑五：48 个月套餐低至 1.5 折，AI 积分加倍",
+    "tool": "hostinger-ai-builder"
+  },
+  {
+    "cond": "新账户可一次性领取 20 积分，无需绑卡。官方可能调整或停止额度，繁忙时也可能暂时用尽；没有统一截止日。免费档产出仅限个人项目，事后升级不会把既有产出转为可商用。",
+    "expires": null,
+    "src": "https://www.hyperdream.co/terms",
+    "title": "Hyperdream：新账户 20 初始积分，无需绑卡",
+    "tool": "hyperdream"
+  },
+  {
+    "cond": "使用 Google、Apple 或 Microsoft 登录且符合条件的免费账号可获每周积分，额度可能变化。",
+    "expires": null,
+    "src": "https://ideogram.ai/pricing/",
+    "title": "Ideogram · 免费权益",
+    "tool": "ideogram"
+  },
+  {
+    "cond": "免费档含 10 积分，支持最长 4 分钟的 720p 带水印导出，每月导出上限 30 分钟，提供 5 GB 存储；免费项目文件保留 3 天。付费套餐无试用，本免费档没有公布统一结束日。",
+    "expires": null,
+    "src": "https://www.kapwing.com/pricing",
+    "title": "Kapwing 免费档：10 积分及带水印编辑导出",
+    "tool": "kapwing"
+  },
+  {
+    "cond": "活动为2026-11-17 09:00至2026-12-10 09:00（PT，UTC-08:00）。单个Kit及符合条件的年付首年减40%（6折），自动应用、无需优惠码；续费恢复原价，既有购买不追溯调价。新订、无有效订阅的回归用户及符合条件的升级用户可参加，Teams首年为每席569美元。",
+    "expires": "2026-12-10",
+    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
+    "title": "KitBash3D Cyber Month：Kit与符合条件的年付首年减40%（6折）",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "官方帮助页列出 Cargo 免费素材和网站免费套件；完整套件及 FBX/OBJ 下载需注册并走免费结算。素材并入包含大量新增内容的更大作品时可个人或商用，不可把免费素材当作独立成品转售；官方可调整或终止免费提供，页面未给固定截止日。",
+    "expires": null,
+    "src": "https://help.kitbash3d.com/en/articles/6449598-do-you-offer-free-assets",
+    "title": "KitBash3D 免费套件与 Cargo 素材：可并入更大作品使用",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "长期有效",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea 免费版每天 100 计算单位",
+    "tool": "krea"
+  },
+  {
+    "cond": "仅限符合条件的 Pro 或 Max 年付购买；截止时间没有写明，以活动页为准。权益有效期 14 天，并非无条件免费试用。",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea：购买 Pro 或 Max 年付，送 14 天 Krea 3 无限快速生成",
+    "tool": "krea"
+  },
+  {
+    "cond": "Starter 免费档含 10 分钟 Relaxed Queue 处理额度；官网未把它写成每月重置，也未标活动截止日。需要更快处理时可另购 Fast 分钟。",
+    "expires": null,
+    "src": "https://www.lalal.ai/pricing/",
+    "title": "LALAL.AI Starter：10 分钟非优先队列处理",
+    "tool": "lalal"
+  },
+  {
+    "cond": "定价页列出每日刷新 100 积分。模型和活动资格以账号显示为准。",
+    "expires": null,
+    "src": "https://www.lovart.ai/pricing",
+    "title": "Lovart · 免费权益",
+    "tool": "lovart"
+  },
+  {
+    "cond": "长期有效；队列最多 10 个任务；生成资产按 CC BY 4.0 公开（商用需署名 Meshy）",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy 免费档：每月 100 积分，无需绑卡（CC BY 4.0）",
+    "tool": "meshy"
+  },
+  {
+    "cond": "限 Pro 档新订户（原价 $20/月）；含每月 1,000 积分与完整商业所有权",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy Pro 新客优惠：首月 5 折（$9.99）或首年 8 折（$192/年）",
+    "tool": "meshy"
+  },
+  {
+    "cond": "长期免费试用",
+    "expires": null,
+    "src": "https://murf.ai/pricing",
+    "title": "Murf API 免费 10 美元额度，无需绑卡",
+    "tool": "murf"
+  },
+  {
+    "cond": "官网免费档为0美元，一次性5分钟，带小水印且无需信用卡。应用、API与DemoMaker共用分钟池。这是持续套餐而非限时赠送，未公布统一截止日；生成内容商用条件需另核。",
+    "expires": null,
+    "src": "https://narrateai.app/",
+    "title": "NarrateAI 免费档：一次性5分钟，无需信用卡",
+    "tool": "narrateai"
+  },
+  {
+    "cond": "官方帖列出Business团队档：年付首年减40%，或月付首月减30%，至2026-12-14 23:59（太平洋时间）。最多60人共享积分池且不按席位收费，另有成员/项目预算控制、角色权限与商用许可。美元实价、结账资格、税费、续费及是否需优惠码未核；与个人账号11月30日结束的黑五活动分开，不混用条款。",
+    "expires": "2026-12-14",
+    "src": "https://x.com/openart_ai/status/2125357248654520825",
+    "title": "OpenArt Business 团队档：年付首期减40%或月付首月减30%，至12-14",
+    "tool": "openart"
+  },
+  {
+    "cond": "Free 免费档每月提供 60 积分。新用户可免绑卡试用 Pro 7 天，之后可选择付费或保留免费档。免费导出带水印，价格表列出 MP4 导出限 3 天，成片最高 1080p。每月免费额度未公布统一截止日。",
+    "expires": null,
+    "src": "https://www.opus.pro/",
+    "title": "OpusClip 免费版：每月60积分，新用户另有Pro试用",
+    "tool": "opusclip"
+  },
+  {
+    "cond": "提供免费积分。官方资料的每日额度有不同说法，请查看账号内余额及使用权利。",
+    "expires": null,
+    "src": "https://www.recraft.ai/pricing",
+    "title": "Recraft · 免费权益",
+    "tool": "recraft"
+  },
+  {
+    "cond": "125 积分只发放一次，免费档生成的视频带水印。",
+    "expires": null,
+    "src": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+    "title": "Runway 免费档 · 125 初始积分",
+    "tool": "runway"
+  },
+  {
+    "cond": "长期有效；仅限个人与评估用途；积分每日刷新、不结转",
+    "expires": null,
+    "src": "https://www.scenario.com/pricing",
+    "title": "Scenario 免费版：每天 50 免费积分，无需绑卡",
+    "tool": "scenario"
+  },
+  {
+    "cond": "官方定价页显示年付套餐额外减30%（额外7折）。核验时页面倒计时约剩1天10小时，但未提供固定日历日期和时区，因此不据此编造截止日。当前免费版列v6-mini，付费版列v6与v6-wild；商用权按套餐和条款区分。",
+    "expires": null,
+    "src": "https://suno.com/pricing",
+    "title": "Suno 黑五：年付套餐额外减30%（额外7折）",
+    "tool": "suno"
+  },
+  {
+    "cond": "每天刷新 50 歌曲积分。免费档生成的歌曲限个人非商用。",
+    "expires": null,
+    "src": "https://help.suno.com/en/articles/9601601",
+    "title": "Suno 免费档 · 每日歌曲积分",
+    "tool": "suno"
+  },
+  {
+    "cond": "Studio 每月 200 积分，无需绑卡。API 适用单独的条款。",
+    "expires": null,
+    "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
+    "title": "Tripo Studio · 免费权益",
+    "tool": "tripo3d"
+  },
+  {
+    "cond": "官方文档明确：优惠码BLACKFRIDAY2026可将终身Premium减60%（4折），有效至2026-12-15；购买页快照显示60%与79.20美元。该码仅适用于Lifetime Premium，未公布截止时刻或时区。模型API与可选云存储另收费，实际结账价以页面为准。",
+    "expires": "2026-12-15",
+    "src": "https://typingmind.com/buy",
+    "title": "TypingMind终身Premium减60%（4折），码BLACKFRIDAY2026至12-15",
+    "tool": "typingmind"
+  },
+  {
+    "cond": "每日先用 10 积分，再从独立的每月 100 积分额度扣除。积分不结转，较长歌曲另限每日 3 首。",
+    "expires": null,
+    "src": "https://help.udio.com/en/articles/10739134-credits-and-credit-limits",
+    "title": "Udio · 免费权益",
+    "tool": "udio"
+  },
+  {
+    "cond": "面向 Unity Personal 用户（需 Unity 6.0+）；需绑定支付方式，未取消则按 $10/月自动续费",
+    "expires": null,
+    "src": "https://unity.com/products/ai",
+    "title": "Unity Personal AI：14 天免费试用（含 1,000 AI 积分）",
+    "tool": "unity-ai-tools"
+  },
+  {
+    "cond": "新账号可获试用点数，另有每日登录奖励。额度和资格以账号显示为准。",
+    "expires": null,
+    "src": "https://www.vidu.com/pricing",
+    "title": "Vidu · 免费权益",
+    "tool": "vidu"
+  }
+]

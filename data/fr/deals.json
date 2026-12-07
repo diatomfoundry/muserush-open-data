@@ -1,0 +1,317 @@
+[
+  {
+    "cond": "Licences et mises à niveau Live 12 à -20 % depuis le 10/11/2026, avec mise à niveau Live 13 équivalente incluse jusqu’à la sortie de Live 13 début 2027. EDU et location-achat incluent la mise à niveau sans cumul de remise. Move, Push 3 et Upgrade kit se terminent le 30/11/2026.",
+    "expires": null,
+    "src": "https://www.ableton.com/en/shop/live/",
+    "title": "Ableton Live 12 · Offre à prix réduit",
+    "tool": "ableton-live"
+  },
+  {
+    "cond": "Adobe propose une édition gratuite aux écoles, enseignants et élèves du primaire et du secondaire. L’accès passe par le programme éducatif.",
+    "expires": null,
+    "src": "https://www.adobe.com/education/express/",
+    "title": "Adobe Express for Education · Accès pour les établissements scolaires",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "L’offre américaine d’Adobe prévoit un essai de 30 jours. La facturation démarre à la fin de l’essai, sauf résiliation préalable. L’abonnement se renouvelle jusqu’à résiliation.",
+    "expires": null,
+    "src": "https://www.adobe.com/express/pricing",
+    "title": "Adobe Express Premium · Essai gratuit",
+    "tool": "adobe-express"
+  },
+  {
+    "cond": "Générations gratuites en nombre limité chaque jour selon le modèle, le type de média et la région.",
+    "expires": null,
+    "src": "https://www.adobe.com/products/firefly/plans.html",
+    "title": "Adobe Firefly · Accès gratuit",
+    "tool": "adobe-firefly"
+  },
+  {
+    "cond": "Traitez gratuitement 2 heures d’audio par mois. Les fichiers gratuits comportent une courte signature sonore Auphonic. Le temps non utilisé ne se reporte pas. La page tarifaire n’indique aucune date de fin.",
+    "expires": null,
+    "src": "https://auphonic.com/pricing",
+    "title": "Auphonic Free · Accès gratuit",
+    "tool": "auphonic"
+  },
+  {
+    "cond": "Blender est disponible sans abonnement sous GNU GPL. Vérifiez séparément les licences des ressources et extensions tierces.",
+    "expires": null,
+    "src": "https://github.com/blender/blender/blob/main/COPYING",
+    "title": "Blender · Suite 3D libre",
+    "tool": "blender"
+  },
+  {
+    "cond": "Gratuit pour le personnel enseignant et les élèves du primaire et du secondaire éligibles. Les élèves rejoignent sur invitation de leur professeur.",
+    "expires": null,
+    "src": "https://www.canva.com/help/about-canva-for-education/",
+    "title": "Canva Education · Accès pour les établissements scolaires",
+    "tool": "canva"
+  },
+  {
+    "cond": "Les fonctions de création de base sont gratuites. Chaque fonction d’IA a son propre quota.",
+    "expires": null,
+    "src": "https://www.canva.com/pricing/",
+    "title": "Canva · Accès gratuit",
+    "tool": "canva"
+  },
+  {
+    "cond": "L’offre Hobby donne un accès limité aux fonctions de l’agent.",
+    "expires": null,
+    "src": "https://cursor.com/pricing",
+    "title": "Cursor · Accès gratuit",
+    "tool": "cursor"
+  },
+  {
+    "cond": "Les étudiants vérifiés peuvent être éligibles à un an de Pro selon leur établissement et leur région.",
+    "expires": null,
+    "src": "https://www.cursor.com/en/students",
+    "title": "Cursor · Offre Pro pour les étudiants",
+    "tool": "cursor"
+  },
+  {
+    "cond": "Montage gratuit avec limites d’usage. Les quotas par fonction figurent dans le comparatif.",
+    "expires": null,
+    "src": "https://www.descript.com/pricing",
+    "title": "Descript · Accès gratuit",
+    "tool": "descript"
+  },
+  {
+    "cond": "L’offre Creator coûte 11 $ le premier mois, puis 22 $ par mois. La page officielle ne précise pas de date de fin.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Creator · Offre à prix réduit",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "Forfait gratuit permanent à 0 $ incluant 10 000 crédits/mois (voix, transcription, effets sonores, musique, image et 3 projets Studio). Ce n’est pas une promo temporaire ; les crédits gratuits n’incluent pas la licence commerciale des offres payantes.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Free · Crédits mensuels gratuits",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "ElevenCreative Free comprend 10 000 crédits par mois. Vérifiez la licence commerciale dans le comparatif avant publication.",
+    "expires": null,
+    "src": "https://elevenlabs.io/pricing",
+    "title": "ElevenLabs Free · Accès gratuit",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "L’offre étudiante officielle inclut 3 mois gratuits d’ElevenCreative, ElevenAgents et ElevenAPI, ainsi que 1 an gratuit d’ElevenReader Ultra. Elle vise les étudiants universitaires de 18 ans ou plus aux États-Unis, au Canada, dans l’UE à 27, en Australie et au Royaume-Uni. Aucune date limite commune n’est publiée. Le programme étudiant officiel détermine l’admissibilité. La remise Black Friday sur les abonnements relève d’une autre offre.",
+    "expires": null,
+    "src": "https://elevenlabs.io/blog/introducing-elevenlabs-for-students",
+    "title": "ElevenLabs for Students · Accès gratuit",
+    "tool": "elevenlabs"
+  },
+  {
+    "cond": "La page officielle du modèle propose la génération 2K texte-image ou l’édition par image de référence ; les essais gratuits dépendent de la campagne et de l’admissibilité du compte et s’affichent avant génération. Hors essais gratuits, facturation au tarif crédits/API fal.",
+    "expires": null,
+    "src": "https://fal.ai/minimax-h3-image",
+    "title": "MiniMax H3 Image on fal · Accès gratuit",
+    "tool": "fal"
+  },
+  {
+    "cond": "Connectez-vous à un compte fal créé dans les 7 derniers jours pour obtenir 2 générations web Seedance 2.5 gratuites. Vérifiez un moyen de paiement dans les 7 jours suivant la création pour en obtenir 3 de plus, soit 5 au total, sans attribution rétroactive. Chaque génération dure 10 secondes en 480p. L’offre couvre Seedance 2.5 playground, fal sandbox et fal Agent. Workflows et appels API restent facturés. Le site officiel ne publie aucune date de fin commune.",
+    "expires": null,
+    "src": "https://fal.ai/seedance-2.5",
+    "title": "fal Seedance 2.5 · Accès gratuit",
+    "tool": "fal"
+  },
+  {
+    "cond": "Aucune carte à l’inscription. Une génération coûte 10 crédits et produit deux versions du morceau. Selon la région, les comptes admissibles peuvent réclamer 2 crédits de plus une fois par jour. Les morceaux gratuits sont publics, écoutables en ligne et partageables via leur page. Téléchargement, mode privé, V6, V6 Wild et licence commerciale sont payants. Aucune date de fin fixe n’est indiquée.",
+    "expires": null,
+    "src": "https://gensong.ai/",
+    "title": "GenSong Free · Crédits quotidiens gratuits",
+    "tool": "gensong"
+  },
+  {
+    "cond": "Higgsfield MCP propose actuellement un essai de 72 h à 0 $, avec un accès illimité aux meilleurs modèles vidéo, image et audio. Les 72 h commencent au moment où chaque utilisateur lance son essai ; il n’existe pas de date d’expiration calendaire commune. Vous pouvez annuler à tout moment et un e-mail de rappel est envoyé avant la fin de l’essai. Sans annulation, le compte passe automatiquement à Higgsfield Ultra au bout de 72 h, avec 40 % de réduction sur le premier mois. La publication ne précise ni le tarif de base d’Ultra ni son prix de renouvellement ultérieur.",
+    "expires": null,
+    "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
+    "title": "Higgsfield MCP · Essai gratuit",
+    "tool": "higgsfield-mcp"
+  },
+  {
+    "cond": "L’offre est valable du 19 octobre au 14 décembre 2026, les tarifs complets du Black Friday prenant effet le 9 novembre. Avec un engagement de 48 mois, Premium revient à 1,99 $/mois (95,52 $ payés d’avance), puis se renouvelle à 10,99 $/mois pour la même durée. Unlimited revient à 2,79 $/mois (133,92 $ payés d’avance), puis se renouvelle à 16,99 $/mois. Les allocations promotionnelles de crédits IA passent respectivement de 250 et 500 à 500 et 1 000. Aucun code n’est nécessaire. Vérifiez la durée admissible et le tarif de renouvellement au règlement ; ni l’heure de clôture ni le fuseau horaire ne sont précisés.",
+    "expires": "2026-12-14",
+    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
+    "title": "Hostinger AI Builder · Offre à prix réduit",
+    "tool": "hostinger-ai-builder"
+  },
+  {
+    "cond": "Les nouveaux comptes peuvent réclamer 20 crédits une fois, sans carte. Le fournisseur peut modifier ou retirer ce crédit, qui peut s’épuiser temporairement en période de forte demande. Aucune date de fin commune n’est indiquée. Les créations gratuites sont réservées aux projets personnels. Une mise à niveau ne confère pas de droits commerciaux sur les créations antérieures.",
+    "expires": null,
+    "src": "https://www.hyperdream.co/terms",
+    "title": "Hyperdream · Accès gratuit",
+    "tool": "hyperdream"
+  },
+  {
+    "cond": "Les comptes gratuits éligibles connectés via Google, Apple ou Microsoft peuvent recevoir des crédits hebdomadaires. Le montant peut varier.",
+    "expires": null,
+    "src": "https://ideogram.ai/pricing/",
+    "title": "Ideogram · Accès gratuit",
+    "tool": "ideogram"
+  },
+  {
+    "cond": "L’offre gratuite comprend 10 crédits, des exports 720p avec filigrane de 4 minutes maximum chacun, 30 minutes d’export par mois et 5 Go de stockage. Les fichiers des projets gratuits sont conservés 3 jours. Les formules payantes n’offrent pas d’essai et aucune date de fin de la formule gratuite n’est publiée.",
+    "expires": null,
+    "src": "https://www.kapwing.com/pricing",
+    "title": "Kapwing Free · Accès gratuit",
+    "tool": "kapwing"
+  },
+  {
+    "cond": "Du 17/11/2026 à 9 h 00 au 10/12/2026 à 9 h 00 PT (UTC-08:00). -40 % automatiques sans code sur les Kits et la 1re année des abonnements annuels éligibles ; renouvellement au tarif normal. Teams : 569 $/siège la 1re année.",
+    "expires": "2026-12-10",
+    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
+    "title": "KitBash3D Cyber Month · Offre à prix réduit",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "L’aide officielle recense les ressources Cargo gratuites et les kits gratuits du site. Les kits complets et fichiers FBX/OBJ nécessitent un compte et une commande gratuite. L’usage personnel ou commercial est permis dans une œuvre plus vaste contenant une part substantielle de contenu nouveau. La revente des ressources seules est interdite. Le fournisseur peut modifier ou arrêter l’accès gratuit sans date de fin fixe annoncée.",
+    "expires": null,
+    "src": "https://help.kitbash3d.com/en/articles/6449598-do-you-offer-free-assets",
+    "title": "KitBash3D free Kits and Cargo assets for use within a larger work · Accès gratuit",
+    "tool": "kitbash3d"
+  },
+  {
+    "cond": "En cours",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea Free · Crédits quotidiens gratuits",
+    "tool": "krea"
+  },
+  {
+    "cond": "Achat annuel Pro ou Max éligible uniquement. Date de fin non indiquée ; voir la page de l'offre. L'avantage dure 14 jours ; ce n'est pas un essai gratuit sans condition.",
+    "expires": null,
+    "src": "https://www.krea.ai/pricing",
+    "title": "Krea · Crédits et avantages supplémentaires",
+    "tool": "krea"
+  },
+  {
+    "cond": "L’offre Starter gratuite comprend 10 minutes de traitement dans la file Relaxed Queue. Le site officiel ne mentionne ni renouvellement mensuel ni date de fin. Des minutes Fast sont disponibles à l’achat pour un traitement plus rapide.",
+    "expires": null,
+    "src": "https://www.lalal.ai/pricing/",
+    "title": "LALAL.AI Starter · Accès gratuit",
+    "tool": "lalal"
+  },
+  {
+    "cond": "La page tarifaire indique 100 crédits renouvelés chaque jour. Consultez votre compte pour les modèles et les offres éligibles.",
+    "expires": null,
+    "src": "https://www.lovart.ai/pricing",
+    "title": "Lovart · Accès gratuit",
+    "tool": "lovart"
+  },
+  {
+    "cond": "Permanent ; jusqu'à 10 tâches en file ; les actifs sont publics sous licence CC BY 4.0 (usage commercial avec attribution à Meshy)",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy Free · Crédits mensuels gratuits",
+    "tool": "meshy"
+  },
+  {
+    "cond": "Nouveaux abonnés Pro (20 $/mois hors promo) ; inclut 1 000 crédits mensuels et la pleine propriété commerciale",
+    "expires": null,
+    "src": "https://www.meshy.ai/pricing",
+    "title": "Meshy Pro · Offre à prix réduit",
+    "tool": "meshy"
+  },
+  {
+    "cond": "Essai gratuit permanent",
+    "expires": null,
+    "src": "https://murf.ai/pricing",
+    "title": "Murf API · Accès gratuit",
+    "tool": "murf"
+  },
+  {
+    "cond": "L’offre officielle à 0 $ comprend un crédit unique de 5 minutes, avec un petit filigrane et sans carte bancaire. L’application, l’API et DemoMaker partagent ce crédit. L’offre est permanente, sans date de fin publiée. Vérifiez séparément les conditions d’usage commercial des contenus générés.",
+    "expires": null,
+    "src": "https://narrateai.app/",
+    "title": "NarrateAI Free · Accès gratuit",
+    "tool": "narrateai"
+  },
+  {
+    "cond": "La publication officielle indique 40 % de remise la première année ou 30 % le premier mois de Business jusqu’au 2026-12-14 à 23:59, heure du Pacifique. Jusqu’à 60 membres partagent les crédits sans frais par siège, avec budgets par membre et projet, droits par rôle et licence commerciale. Vérifiez au paiement le prix final en USD, l’admissibilité, les taxes, le renouvellement et tout code promo. L’offre Black Friday des comptes individuels, jusqu’au 30 novembre, suit des conditions distinctes.",
+    "expires": "2026-12-14",
+    "src": "https://x.com/openart_ai/status/2125357248654520825",
+    "title": "OpenArt Business Cyber Monday · Offre à prix réduit",
+    "tool": "openart"
+  },
+  {
+    "cond": "L’offre Free comprend 60 crédits par mois. Les nouveaux utilisateurs peuvent essayer Pro 7 jours sans carte, puis choisir une offre payante ou rester sur Free. Les exports gratuits portent un filigrane. Le tableau tarifaire indique une limite de 3 jours pour l’export MP4 et des clips jusqu’à 1080p. Aucune date de fin commune n’est publiée.",
+    "expires": null,
+    "src": "https://www.opus.pro/",
+    "title": "OpusClip Free · Essai gratuit",
+    "tool": "opusclip"
+  },
+  {
+    "cond": "Des crédits gratuits sont proposés. Les plafonds quotidiens diffèrent selon les pages officielles. Vérifiez le solde et les droits dans votre compte.",
+    "expires": null,
+    "src": "https://www.recraft.ai/pricing",
+    "title": "Recraft · Accès gratuit",
+    "tool": "recraft"
+  },
+  {
+    "cond": "Les 125 crédits sont attribués une seule fois. Les vidéos de l’offre gratuite portent un filigrane.",
+    "expires": null,
+    "src": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+    "title": "Runway Free · Crédits et avantages supplémentaires",
+    "tool": "runway"
+  },
+  {
+    "cond": "Permanent ; usage personnel et d'évaluation uniquement ; les crédits sont renouvelés chaque jour sans report",
+    "expires": null,
+    "src": "https://www.scenario.com/pricing",
+    "title": "Scenario Free · Crédits quotidiens gratuits",
+    "tool": "scenario"
+  },
+  {
+    "cond": "La page tarifaire officielle affiche -30 % supplémentaires sur les plans annuels, avec un compte à rebours sans date calendaire ni fuseau horaire fixes. Le plan gratuit liste v6-mini et les plans payants v6 et v6-wild ; droits commerciaux selon le forfait.",
+    "expires": null,
+    "src": "https://suno.com/pricing",
+    "title": "Suno · Offre à prix réduit",
+    "tool": "suno"
+  },
+  {
+    "cond": "Suno renouvelle 50 crédits par jour. Les titres créés avec l’offre gratuite sont réservés à un usage personnel non commercial.",
+    "expires": null,
+    "src": "https://help.suno.com/en/articles/9601601",
+    "title": "Suno Free · Crédits quotidiens gratuits",
+    "tool": "suno"
+  },
+  {
+    "cond": "200 crédits par mois dans Studio, sans carte bancaire. Les conditions de l’API sont distinctes.",
+    "expires": null,
+    "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
+    "title": "Tripo Studio · Accès gratuit",
+    "tool": "tripo3d"
+  },
+  {
+    "cond": "Selon la doc officielle, le code BLACKFRIDAY2026 donne -60 % sur Lifetime Premium jusqu’au 15/12/2026 (79,20 $ au relevé). Valable uniquement sur Lifetime Premium ; API modèles et stockage cloud facturés séparément.",
+    "expires": "2026-12-15",
+    "src": "https://typingmind.com/buy",
+    "title": "TypingMind Lifetime Premium · Offre avec accès à vie",
+    "tool": "typingmind"
+  },
+  {
+    "cond": "10 crédits par jour, puis un quota distinct de 100 par mois. Aucun report. Les morceaux longs sont limités à trois par jour.",
+    "expires": null,
+    "src": "https://help.udio.com/en/articles/10739134-credits-and-credit-limits",
+    "title": "Udio · Accès gratuit",
+    "tool": "udio"
+  },
+  {
+    "cond": "Utilisateurs Unity Personal (Unity 6.0+) ; moyen de paiement requis ; renouvellement automatique à 10 $/mois sauf annulation",
+    "expires": null,
+    "src": "https://unity.com/products/ai",
+    "title": "Unity Personal AI · Essai gratuit",
+    "tool": "unity-ai-tools"
+  },
+  {
+    "cond": "Crédits d’essai pour les nouveaux comptes et récompenses de connexion quotidiennes. Consultez votre compte pour les montants et conditions.",
+    "expires": null,
+    "src": "https://www.vidu.com/pricing",
+    "title": "Vidu · Accès gratuit",
+    "tool": "vidu"
+  }
+]

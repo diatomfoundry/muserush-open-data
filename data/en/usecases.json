@@ -1,0 +1,2966 @@
+[
+  {
+    "agents": [
+      "Claude Code (Workflows)",
+      "Claude Sonnet sub-agents"
+    ],
+    "author": "Pawel Jozefiak",
+    "cat": "illustration",
+    "caution": "A spending cap on the API account saved this run: set one. Illustration contests are the strictest on AI: Writers of the Future bans it outright and Communication Arts rejects text-to-image, so this method suits webcomics, not those calls. Disclose AI use when you publish.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-255-agent-comics",
+    "outcome": "Three comics, published on the author's site. Round 1 used 3.4M tokens; round 2 images cost about $0.14 a page (about $9); the OpenRouter spending cap was hit at $100.02. The author's conclusion: critique and editing passes made the difference.",
+    "src": "https://thoughts.jock.pl/p/ai-slop-comic-experiment-2026",
+    "src_date": "2026-07-13",
+    "src_type": "blog",
+    "title": "255 agents, three comics: where slop ends and good begins",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Nano Banana Pro via OpenRouter",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "SVG drawing (round 1)",
+        "tool": null
+      }
+    ],
+    "what": "Pawel Jozefiak ran three rounds with Claude Code Workflows: 50 Sonnet agents drawing in SVG, then Nano Banana Pro pages with a critic agent, then a 65-page comic with two critique passes and editor agents."
+  },
+  {
+    "agents": [
+      "Claude Code (Opus 4.5)"
+    ],
+    "author": "John Hurliman",
+    "cat": "music",
+    "caution": "Rights risk: a mashup of two commercial recordings needs licences from both rights holders; it cannot be released or entered as your own work. The agent work (tooling and analysis) is the reusable part, so apply it to your own stems or licensed samples.",
+    "checked": "2026-10-17",
+    "contests": [
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-ableton-mashup",
+    "outcome": "A finished mashup after about 2 days, revised and re-uploaded twice. The write-up reached 102 points on Hacker News.",
+    "src": "https://jhurliman.org/post/804323197731373056/experiments-with-ableton-mcp-dec-2025",
+    "src_date": "2025-12-29",
+    "src_type": "blog",
+    "title": "Extending Ableton MCP to 70+ tools to make a mashup",
+    "tools": [
+      {
+        "agent_tool": "ableton-mcp",
+        "id": "ableton-mcp",
+        "name": "Ableton MCP (extended to 70+ tools)",
+        "tool": null
+      },
+      {
+        "agent_tool": "replicate-mcp",
+        "id": "replicate-mcp",
+        "name": "Replicate endpoints (audio analysis)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Max for Live recorder",
+        "tool": null
+      }
+    ],
+    "what": "John Hurliman had Claude Code (Opus 4.5) extend ableton-mcp with 70+ tools, plus Replicate-hosted endpoints for audio analysis, then build a mashup of two commercial tracks in Ableton."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Siddharth Ahuja",
+    "cat": "music",
+    "caution": "A demo by the tool's author, so the best case. The MIDI is generated, but sounds come from your own Ableton library, so their licences apply. Two prompts is close to “prompt-only”, which the AI Song Contest disqualifies; document your own creative input.",
+    "checked": "2026-10-17",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-song-contest-2027"
+    ],
+    "id": "uc-ableton-synthwave",
+    "outcome": "An 80s-style synthwave track from two prompts, shown in a demo video.",
+    "src": "https://x.com/sidahuj/status/1902719460278198658",
+    "src_date": "2025-03-20",
+    "src_type": "x",
+    "title": "Ableton MCP: an 80s synthwave track from two prompts",
+    "tools": [
+      {
+        "agent_tool": "ableton-mcp",
+        "id": "ableton-mcp",
+        "name": "Ableton MCP",
+        "tool": null
+      }
+    ],
+    "what": "Siddharth Ahuja, who wrote the Ableton MCP server, demoed Claude creating tracks, instruments and MIDI clips in Ableton Live from chat."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Thunderstorm Studio",
+    "cat": "video",
+    "caution": "Tutorial reel includes a Higgsfield Black Friday promo CTA. Locking one shared colour sentence before a 16-panel board stops two different video models from drifting visually.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "nexmuse-ai-music-video-2027"
+    ],
+    "id": "uc-above-the-rain-higgsfield",
+    "outcome": "Published a full six-step animated motorcycle-scene breakdown with dialogue lip-sync and beat-matched sound design.",
+    "src": "https://www.instagram.com/reel/DgAf82LTa-C/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "“Above the Rain”: 6-step animation linking Claude MCP, Higgsfield, Kling, and Seedance",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield MCP",
+        "tool": "higgsfield"
+      },
+      {
+        "agent_tool": null,
+        "id": "kling",
+        "name": "Kling 4.0",
+        "tool": "kling"
+      },
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance 2.0",
+        "tool": "seedance-2-5-4k"
+      }
+    ],
+    "what": "Thunderstorm Studio paired Claude with Higgsfield MCP to lock character sheets and a colour mood board, render a 16-panel storyboard, animate keyframes in Kling 4.0, and run dialogue lip-sync in Seedance 2.0."
+  },
+  {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor"
+    ],
+    "author": "ACE Studio",
+    "cat": "music",
+    "caution": "Official ACE Studio tutorial (2026-09-18) and External Agent Access docs. Runs locally over `stdio` with the desktop app open (web-only chat interfaces cannot attach directly); verify singer voicebank commercial terms before release.",
+    "checked": "2026-11-23",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-song-contest-2027"
+    ],
+    "id": "uc-ace-studio-cli-mcp",
+    "outcome": "Keeps notes, lyrics, vocal parameters (breath, tension), and effect chains editable inside a live local ACE Studio session while automating repetitive arrangement steps.",
+    "src": "https://www.youtube.com/watch?v=5-e-72xajrQ",
+    "src_date": "2026-09-18",
+    "src_type": "page",
+    "title": "ACE Studio CLI & MCP: controlling vocal synthesis, harmonies, and DAW routing from coding agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "ace-studio",
+        "name": "ACE Studio CLI",
+        "tool": "ace-studio"
+      }
+    ],
+    "what": "ACE Studio's built-in local `stdio` MCP server (`ace-mcp-server`) and CLI connect desktop coding agents (demonstrated with Codex in ACE Studio's 2026-09-18 tutorial, with official setup docs for Claude Code and Cursor) to build vocal effect chains, generate backing and choir harmonies from MIDI vocals, add synth layers, and organize tracks."
+  },
+  {
+    "agents": [
+      "Adobe Firefly AI Assistant"
+    ],
+    "author": "Adobe",
+    "cat": "video",
+    "caution": "Official Adobe blog post (2026-11-10). Commercial indemnification rules apply to Adobe Firefly models; partner models inside Boards follow their own provider terms.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-adobe-firefly-premiere-boards",
+    "outcome": "Connects browser-based ideation boards and audio/video generation directly to mobile NLE timelines.",
+    "src": "https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories",
+    "src_date": "2026-11-10",
+    "src_type": "blog",
+    "title": "Adobe Firefly Boards & Premiere mobile: storyboarding, soundtrack, and multi-model video",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "adobe-firefly",
+        "name": "Adobe Firefly",
+        "tool": "adobe-firefly"
+      }
+    ],
+    "what": "Adobe detailed workflows pairing Firefly Boards and the Firefly AI Assistant for moodboarding and multi-model clip generation with Premiere mobile for timeline editing and custom soundtrack matching."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Morten Brudvik",
+    "cat": "video",
+    "caution": "The best-documented case in this list: copy its budget stops. Midjourney's terms restrict automated access, so check them before driving it with a browser agent. Song and images carry the Suno and Midjourney plan terms; check per-plan commercial rights on our tools pages. Length fits Runway AIF's 3–15 min rule.",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-always-allow",
+    "outcome": "A 4:37 video from 119 shots and 31 Seedance clips; about 3,700 tool calls and 1.1B tokens; $76.60 of API spend plus a Midjourney subscription. The MIT repo publishes the log and the budget stops ($150 pause, $400 hard stop).",
+    "src": "https://github.com/mortenbrudvik/always-allow",
+    "src_date": "2026-10-12",
+    "src_type": "github",
+    "title": "“Always Allow”: a 4:37 music video produced by Claude Code",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "midjourney",
+        "name": "Midjourney v8.2 (via Claude in Chrome)",
+        "tool": "midjourney"
+      },
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance 2.5 via OpenRouter",
+        "tool": null
+      },
+      {
+        "agent_tool": "fal-mcp",
+        "id": "fal-mcp",
+        "name": "sync-2-pro via fal",
+        "tool": null
+      },
+      {
+        "agent_tool": "remotion-skills",
+        "id": "remotion-skills",
+        "name": "Remotion",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "suno",
+        "name": "Suno (song)",
+        "tool": "suno"
+      }
+    ],
+    "what": "Morten Brudvik had Claude Code run the production over 6 sessions (28–30 Sep 2026): Midjourney v8.2 stills through Claude in Chrome, Seedance 2.5 clips via OpenRouter, lip-sync with sync-2-pro on fal, and the edit in Remotion. The song came from Suno."
+  },
+  {
+    "agents": [
+      "Astra 6.2"
+    ],
+    "author": "Daniel Zambrini",
+    "cat": "video",
+    "caution": "Creator post on X (2026-11-19). Pair open-weight LTX-Video workflows with LTX Studio when you need timeline storyboarding and multi-shot audio sync.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "ai-slop-film-festival-season-2-2027"
+    ],
+    "id": "uc-astria-ltx-video-2b",
+    "outcome": "Demonstrated driving lightweight LTX-Video generation from an agentic prompt-sequencing loop.",
+    "src": "https://x.com/DanielZambrini/status/2123047210182955440",
+    "src_date": "2026-11-19",
+    "src_type": "x",
+    "title": "Astra 6.2 × LTX-Video 2B: agent-directed first-person squirrel short film",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "ltx-studio",
+        "name": "LTX Studio",
+        "tool": "ltx-studio"
+      }
+    ],
+    "what": "Creator Daniel Zambrini used coding/reasoning agent Astra 6.2 to plan prompts and orchestrate LTX-Video 2B shots into a first-person squirrel short film."
+  },
+  {
+    "agents": [
+      "n8n Workflow"
+    ],
+    "author": "Philip Daniel & Georg Holzmann",
+    "cat": "music",
+    "caution": "Official Auphonic blog post (2026-09-25). While n8n can be self-hosted for free, audio processing runs on Auphonic's cloud service and consumes Auphonic production hours/credits (`n8n-MCP` is a separate community MCP helper for authoring n8n flows).",
+    "checked": "2026-11-23",
+    "contests": [
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-auphonic-n8n-podcast",
+    "outcome": "Lets podcasters keep workflow orchestration and routing inside self-hosted n8n while delegating leveling, denoising, and encoding to their Auphonic account.",
+    "src": "https://auphonic.com/blog/2026/09/25/auphonic-n8n-integration/",
+    "src_date": "2026-09-25",
+    "src_type": "blog",
+    "title": "Auphonic × n8n: self-hostable n8n workflows connected to the Auphonic audio service",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "auphonic",
+        "name": "Auphonic",
+        "tool": "auphonic"
+      },
+      {
+        "agent_tool": "n8n-mcp",
+        "id": "n8n-mcp",
+        "name": "n8n-MCP",
+        "tool": null
+      }
+    ],
+    "what": "Auphonic released a verified community node for n8n (announced 2026-09-25 by Philip Daniel and Georg Holzmann): n8n itself can be self-hosted or run in the cloud, connecting to the Auphonic service API to start preset-based audio productions from URLs or binary files, trigger workflows on completion, and route output MP3s, videos, or transcripts."
+  },
+  {
+    "agents": [
+      "GPT-6 Astra"
+    ],
+    "author": "blueemi99",
+    "cat": "3d",
+    "caution": "References the agent finds online are other people's photos: modelling from them can copy protected designs, and using a real brand needs permission. Ask the agent to log every reference URL. Which Blender MCP was used is not stated (flagged).",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-blender-ad",
+    "outcome": "A finished ad after a few hours, per the post; no cost given.",
+    "src": "https://x.com/blueemi99/status/2097031518715547819",
+    "src_date": "2026-09-07",
+    "src_type": "x",
+    "title": "An ad with a 3D product model the agent built in Blender",
+    "tools": [
+      {
+        "agent_tool": "blender-mcp",
+        "id": "blender-mcp",
+        "name": "Blender MCP",
+        "tool": null
+      }
+    ],
+    "what": "blueemi99 asked GPT-6 Astra for an ad for a product in a well-known brand's style: it found photo references, built the 3D model in Blender over Blender MCP, made the audio and cut the ad."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Siddharth Ahuja",
+    "cat": "3d",
+    "caution": "Poly Haven assets are CC0, so scenes built from them are clean for commercial use; check the source of any other asset the agent pulls in. Blender MCP can run arbitrary Python in Blender: save your file first.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-blender-beach",
+    "outcome": "A complete beach scene in a short demo video; no time or cost figures.",
+    "src": "https://x.com/sidahuj/status/1901632110395265452",
+    "src_date": "2025-03-17",
+    "src_type": "x",
+    "title": "Blender MCP: a beach scene built from words",
+    "tools": [
+      {
+        "agent_tool": "blender-mcp",
+        "id": "blender-mcp",
+        "name": "Blender MCP",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Poly Haven assets",
+        "tool": null
+      }
+    ],
+    "what": "The Blender MCP author showed Claude building a 3D beach scene in Blender, pulling models and textures from Poly Haven."
+  },
+  {
+    "agents": [
+      "Claude Code (Opus 4.1)"
+    ],
+    "author": "cloudstreet-dev (David)",
+    "cat": "writing",
+    "caution": "Releasing under CC0 suits text that may carry no copyright anyway: in many places mostly machine-written text is not protected, so you may not be able to stop others reusing it. Fiction contests such as Writers of the Future ban AI-written work outright. Disclose AI authorship on publishing platforms.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-business-novel",
+    "outcome": "A complete 33-chapter novel, released under CC0.",
+    "src": "https://github.com/cloudstreet-dev/Soft-Skills-the-Hard-Way",
+    "src_date": "2025-08-14",
+    "src_type": "github",
+    "title": "A 33-chapter business novel written in one session",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Markdown in a git repo",
+        "tool": null
+      }
+    ],
+    "what": "“Soft Skills the Hard Way”, a business novel in the style of The Phoenix Project, was outlined and then written chapter by chapter with Claude in a single session on 14 Aug 2025, and published as Markdown."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "canva-sdks",
+    "cat": "illustration",
+    "caution": "Apache-2.0 skill package; check Canva Brand Kit & Connector plan permissions on your workspace before running bulk template exports.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-canva-agent-skills",
+    "outcome": "Shared plugin distribution across Claude, Cursor, and Codex entrypoints with 168 GitHub stars as of 2026-11-20.",
+    "src": "https://github.com/canva-sdks/canva-skills",
+    "src_date": "2026-11-20",
+    "src_type": "github",
+    "title": "Canva Agent Skills: automating brand templates and resizing from Claude, Cursor, or Codex",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "canva",
+        "name": "Canva",
+        "tool": "canva"
+      },
+      {
+        "agent_tool": "canva-connector",
+        "id": "canva-connector",
+        "name": "Canva AI Connector",
+        "tool": null
+      }
+    ],
+    "what": "Canva released an official Apache-2.0 skills plugin package so Claude, Cursor, and Codex can drive Canva Connector workflows such as brand-template autofill, social resizing, and bulk layout updates."
+  },
+  {
+    "agents": [
+      "Cascadeur AutoPhysics"
+    ],
+    "author": "nemethar",
+    "cat": "3d",
+    "caution": "GPL-3.0 addon. Keep manual keyframe checks on stylized character rigs where physics auto-interpolation can snap extreme poses.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ggj-2027",
+      "github-game-off-2026"
+    ],
+    "id": "uc-cascadeur-blender-bridge",
+    "outcome": "Maintained through 2026-11-13 on GitHub (33 stars), eliminating repetitive manual FBX export/import steps.",
+    "src": "https://github.com/nemethar/cascadeur-bridge",
+    "src_date": "2026-11-13",
+    "src_type": "github",
+    "title": "Cascadeur Bridge for Blender: round-tripping rigged characters for AI AutoPhysics",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "cascadeur",
+        "name": "Cascadeur",
+        "tool": "cascadeur"
+      },
+      {
+        "agent_tool": null,
+        "id": "blender",
+        "name": "Blender",
+        "tool": "blender"
+      }
+    ],
+    "what": "Developer nemethar built a GPL-3.0 Blender addon bridging rigged characters and scenes between Blender and Cascadeur so animators can apply AI AutoPosing and AutoPhysics without manual FBX re-import cleanup."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Josh",
+    "cat": "music",
+    "caution": "Code-synthesised audio avoids sample licences, which is rare and useful. Check macOS voice terms before any commercial release, and the image tool's terms for the cover. One-shot prompts are risky for contests that disqualify prompt-only work.",
+    "checked": "2026-10-17",
+    "contests": [
+      "ai-song-contest-2027"
+    ],
+    "id": "uc-claude-composer",
+    "outcome": "A 5-song LP with cover art. The author found vocals the hardest part and noticed the model kept drifting to “neon” imagery.",
+    "src": "https://josh.ing/blog/claude-composer",
+    "src_date": "2026-02-04",
+    "src_type": "blog",
+    "title": "Claude Composer: songs synthesised from scratch in Python",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Python synthesis (no DAW)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "macOS say (vocals)",
+        "tool": null
+      },
+      {
+        "agent_tool": "ffmpeg",
+        "id": "ffmpeg",
+        "name": "ffmpeg (visualizers)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Nano Banana (cover art)",
+        "tool": null
+      }
+    ],
+    "what": "Josh asked Claude Code for whole songs from one-shot prompts; it wrote Python that synthesised every sound, used macOS `say` for rock vocals and ffmpeg for visualizers, and made cover art with Nano Banana for a 5-song LP."
+  },
+  {
+    "agents": [
+      "LTX Studio (AI filmmaking platform)"
+    ],
+    "author": "Clutch / LTX Studio",
+    "cat": "contest",
+    "caution": "Official LTX Studio case study (2026-04-28) showcasing LTX Studio's end-to-end AI production platform workflow rather than an autonomous external agent.",
+    "checked": "2026-11-23",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "akool-ai-film-challenge-2026"
+    ],
+    "id": "uc-clutch-nyfai-ltx",
+    "outcome": "Earned a Silver (Silver Tower Award) win in the inaugural NYFAi competition launched by the New York Festivals Advertising Awards and LTX Studio (30-to-60-second spec commercial brief).",
+    "src": "https://ltx.io/case-studies/how-clutch-used-ltx-studio-to-deliver-award-winning-results-at-nyfai",
+    "src_date": "2026-04-28",
+    "src_type": "blog",
+    "title": "Clutch at NYFAi: Silver-winning commercial “Expansive Pad” directed in LTX Studio",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "ltx-studio",
+        "name": "LTX Studio",
+        "tool": "ltx-studio"
+      }
+    ],
+    "what": "Creative Lead Kiko Mattoso and agency Clutch used LTX Studio's AI storytelling platform—covering world-building, character consistency, storyboarding, and shot generation—to create the spec commercial “Expansive Pad” for the nonprofit Helping Women Period."
+  },
+  {
+    "agents": [
+      "Codex"
+    ],
+    "author": "Mark Nefedov",
+    "cat": "3d",
+    "caution": "The author supplies source geometry, the one-view and six-view inputs, and both reconstruction outputs. The comparison uses renders plus scene counts, rather than a controlled claim that more views always help. A useful study sequence is to compare silhouette, proportions and object/vertex counts on the same object, then inspect the saved scene. The nine-object scope limits generalization. Inspect the .blend you intend to use, and confirm permissions for both the reference and generated assets.",
+    "checked": "2026-10-29",
+    "contests": [],
+    "id": "uc-codex-blender-bench",
+    "outcome": "The author’s scorecard prefers one-view reconstruction for four objects and six-view reconstruction for five. Downloads expose the generated scenes as well as the rendered comparisons; the ratings reflect the author’s qualitative judgments on these nine objects.",
+    "src": "https://marknefedov.github.io/codex-blender-bench/",
+    "src_date": "2026-05-31",
+    "src_type": "page",
+    "title": "A small benchmark: Codex rebuilding 9 objects in Blender",
+    "tools": [
+      {
+        "agent_tool": "blender-mcp",
+        "id": "blender-mcp",
+        "name": "Blender MCP + computer use",
+        "tool": null
+      }
+    ],
+    "what": "Mark Nefedov had Codex model 9 everyday objects in Blender through MCP and computer use, comparing a one-shot attempt with reconstruction from six reference views."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "author": "artokun",
+    "cat": "illustration",
+    "caution": "MIT-licensed MCP bridge. Verify custom node licenses and model weights locally before commercial client runs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026",
+      "ai-x-gaudi-2026"
+    ],
+    "id": "uc-comfyui-mcp-control",
+    "outcome": "946 GitHub stars (active through 2026-11-19), enabling dynamic node-graph debugging by coding agents.",
+    "src": "https://github.com/artokun/comfyui-mcp",
+    "src_date": "2026-11-19",
+    "src_type": "github",
+    "title": "artokun/comfyui-mcp: agent-native control plane authoring and running ComfyUI node graphs",
+    "tools": [
+      {
+        "agent_tool": "comfyui-mcp-artokun",
+        "id": "comfyui-mcp-artokun",
+        "name": "comfyui-mcp (artokun)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "artokun open-sourced an MIT-licensed MCP server and sidebar agent that creates, modifies, and executes live ComfyUI workflows from natural language instead of static exported JSON templates."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Erathul",
+    "cat": "music",
+    "caution": "First-hand disclosure in Erathul's “Behind the Pass: how AI made this” on `erathul.itch.io/torched`. Combining human ear-selection with automated Scribe transcript checks catches TTS mispronunciations before shipping.",
+    "checked": "2026-11-23",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027",
+      "gaimva-2027"
+    ],
+    "id": "uc-elevenlabs-music-sfx-jam",
+    "outcome": "Shipped the playable HTML5/PixiJS browser game “Torched!” on itch.io with full “Behind the Pass” per-asset AI tool and prompt logs.",
+    "src": "https://erathul.itch.io/torched",
+    "src_date": "2026-10-30",
+    "src_type": "page",
+    "title": "“Torched!”: Eleven v4 voices, SFX v2, Eleven Music v2.5, and Scribe checks in a two-week game jam",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "elevenlabs",
+        "name": "ElevenLabs",
+        "tool": "elevenlabs"
+      }
+    ],
+    "what": "For AI Browser Game Jam 5 (theme TORCH), developer Erathul coordinated Claude Code subagents with Eleven v4 character voices (Gaston and Odile), ElevenLabs SFX v2 sound effects, and Eleven Music v2.5 instrumentals—auditioning multiple takes by ear on a hidden page before running MP3s through Scribe for word-for-word verification."
+  },
+  {
+    "agents": [
+      "Cursor",
+      "Claude Code"
+    ],
+    "author": "Greg Preece / ElevenLabs",
+    "cat": "music",
+    "caution": "Vendor creator spotlight (published 2025-04-28, updated 2026-11-09) paired with official `elevenlabs/plugin`. Only clone voices you own or have written consent to reproduce.",
+    "checked": "2026-11-22",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-elevenlabs-youtube-workflow",
+    "outcome": "Reports cutting video editing turnaround sharply on a 100k+ subscriber channel while monetizing tutorials.",
+    "src": "https://elevenlabs.io/blog/greg-preece-on-youtube-monetisation-with-the-elevenlabs-affiliate-program",
+    "src_date": "2026-11-09",
+    "src_type": "blog",
+    "title": "Greg Preece: 10x faster YouTube narration & speech-to-speech patching with ElevenLabs",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "elevenlabs",
+        "name": "ElevenLabs",
+        "tool": "elevenlabs"
+      },
+      {
+        "agent_tool": "elevenlabs-mcp",
+        "id": "elevenlabs-mcp",
+        "name": "ElevenLabs MCP",
+        "tool": null
+      }
+    ],
+    "what": "YouTube creator Greg Preece (100k+ subscribers) pairs custom ElevenLabs voice cloning and Speech-to-Speech patching to fix flubbed script lines in post without re-recording full studio takes, alongside the official `elevenlabs/plugin` for Cursor, Claude Code, and Codex."
+  },
+  {
+    "agents": [
+      "Claude (Opus 5.5)"
+    ],
+    "author": "anabology",
+    "cat": "video",
+    "caution": "Self-reported; no cost or shot log published. An unattended agent with a paid image account can overspend: set a hard budget cap. Check the Midjourney plan's commercial terms, and disclose AI use when entering (Runway AIF asks you to explain which AI techniques you used).",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-escape-velocity",
+    "outcome": "Reports waking up about 12 hours later to a finished video of about 5 minutes. No cost figure given.",
+    "src": "https://x.com/anabology/status/2103534482930491441",
+    "src_date": "2026-09-25",
+    "src_type": "x",
+    "title": "ESCAPE VELOCITY: a 5-minute video made overnight by Claude",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "midjourney",
+        "name": "Midjourney",
+        "tool": "midjourney"
+      }
+    ],
+    "what": "Anabology gave Claude (Opus 5.5) a prompt shared by @donaldjewkes, access to Midjourney and a moodboard, then let it run unattended."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Ronan Gaillard",
+    "cat": "games",
+    "caution": "The reusable method is explicit: compile the game for a host-side headless harness, replay input commands, save both-screen PNGs and state, and run compiler sanitizers. The author then used agents on different progression stages and made the balancing decisions himself. The author reports around 470 scripted sessions for this project; that count does not establish coverage for another game. Source links and named CC0 assets are useful provenance leads, not a blanket clearance for the complete ROM.",
+    "checked": "2026-10-29",
+    "contests": [
+      "github-game-off-2026"
+    ],
+    "id": "uc-factory-ds",
+    "outcome": "A playable ROM under 2 MB; about 470 scripted agent test sessions were used for balancing.",
+    "src": "https://ronangaillard.github.io/posts/factory-ds-a-factory-game-for-the-nintendo-ds/",
+    "src_date": "2026-10-13",
+    "src_type": "blog",
+    "title": "Factory DS: a Factorio-like for the Nintendo DS, playtested by agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Nintendo DS homebrew toolchain",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Kenney tiles (CC0)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Freesound (CC0 sounds)",
+        "tool": null
+      }
+    ],
+    "what": "Ronan Gaillard built a factory game for the Nintendo DS with Claude Code, using CC0 Kenney tiles and CC0 Freesound effects, and had agents run scripted playtests to balance it."
+  },
+  {
+    "agents": [
+      "Higgsfield Cinema Studio"
+    ],
+    "author": "Faith the Creator",
+    "cat": "video",
+    "caution": "Creator breakdown (2026-11-21). Building a shared Character Bible upfront lets recurring characters carry product pitches across scenes.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "kursaal-ai-film-festival-2027"
+    ],
+    "id": "uc-faith-elevenonine-higgsfield",
+    "outcome": "Reports completing the pitch project in 48 hours (full 5-minute runtime stated by author on YouTube).",
+    "src": "https://www.instagram.com/reel/DgAR1a7u_JM/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "ElevenONine pitch film: 48-hour recurring-cast narrative in Higgsfield Cinema Studio",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield Cinema Studio",
+        "tool": "higgsfield"
+      }
+    ],
+    "what": "Faith the Creator built a six-character Character Bible and shot continuity sheets in Higgsfield Cinema Studio to pitch a civic-reporting app set in Kinshasa instead of a slide deck."
+  },
+  {
+    "agents": [
+      "Cursor",
+      "Claude Code"
+    ],
+    "author": "GLips",
+    "cat": "illustration",
+    "caution": "MIT-licensed community context bridge; use read-only Figma tokens when exposing private client design files to agents.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-figma-context-cursor",
+    "outcome": "Over 16,200 GitHub stars on `Figma-Context-MCP` and 2,221 stars on `figma/mcp-server-guide`.",
+    "src": "https://github.com/GLips/Figma-Context-MCP",
+    "src_date": "2026-11-15",
+    "src_type": "github",
+    "title": "Framelink Figma-Context-MCP & official Figma MCP guide: design-to-code in Cursor",
+    "tools": [
+      {
+        "agent_tool": "framelink-figma",
+        "id": "framelink-figma",
+        "name": "Framelink Figma MCP",
+        "tool": null
+      },
+      {
+        "agent_tool": "figma-mcp",
+        "id": "figma-mcp",
+        "name": "Figma MCP server",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "GLips' MIT-licensed `Figma-Context-MCP` (paired with Figma's official MCP server guide) extracts structured layout, tokens, and component metadata from Figma files directly into Cursor and Claude Code."
+  },
+  {
+    "agents": [
+      "Hermes Agent"
+    ],
+    "author": "rishflips",
+    "cat": "contest",
+    "caution": "Single-model challenges usually forbid other generators; an agent that silently switches models can disqualify you, so pin the model. Check the FLUX 3 licence tier for commercial use. This challenge is not in our database.",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027"
+    ],
+    "id": "uc-flux-death-date",
+    "outcome": "Entry posted on 2026-08-01; no result, cost or time reported.",
+    "src": "https://x.com/rishflips/status/2083585985171112324",
+    "src_date": "2026-08-01",
+    "src_type": "x",
+    "title": "“DEATH DATE”: a challenge entry with every frame from FLUX 3 via Hermes Agent",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "black-forest-labs-flux",
+        "name": "FLUX 3",
+        "tool": null
+      }
+    ],
+    "what": "rishflips entered a FLUX 3 short-film challenge with a film whose frames were all generated with FLUX 3, driven through Hermes Agent."
+  },
+  {
+    "agents": [
+      "Claude Code (Opus 5.5)"
+    ],
+    "author": "Devon8zzh",
+    "cat": "contest",
+    "caution": "The useful lesson here is the failure: agents don't know deadline time zones or kit rules unless you give them. Put the deadline with its time zone and the asset rules in the brief, and run Entry Check before generation, not after. Never let an agent submit forms in your name without review.",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027"
+    ],
+    "id": "uc-formula-e-late",
+    "outcome": "Submitted. The author says it was 33 minutes late and below the quality he wanted because the pipelines had only just started working, and that it did not match the screening theme. He also notes he can't share the kit or stills from the film publicly.",
+    "src": "https://x.com/Devon8zzh/status/2105481377491869979",
+    "src_date": "2026-10-01",
+    "src_type": "x",
+    "title": "Agent-run contest entries: a Formula E submission 33 minutes late",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "suno",
+        "name": "Suno",
+        "tool": "suno"
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "FilmFreeway (submission)",
+        "tool": null
+      }
+    ],
+    "what": "Devon had Opus orchestrate several contest entries in one week, including “Blue Hour – Shadow” for the Formula E Creators Challenge 2026 (submitted via FilmFreeway, music made by the agent in Suno) and a NextArt entry."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "author": "GoogleCloudPlatform",
+    "cat": "video",
+    "caution": "Apache-2.0 code; Vertex AI endpoints bill per second/image on your Google Cloud project. Set GCP budget alerts before running automated Veo or Lyria loops.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "nexmuse-ai-music-video-2027"
+    ],
+    "id": "uc-genmedia-mcp-studio",
+    "outcome": "1,236 GitHub stars (active through 2026-11-13) providing end-to-end multimodal media workflows on Vertex AI.",
+    "src": "https://github.com/GoogleCloudPlatform/genmedia-creative-studio",
+    "src_date": "2026-11-13",
+    "src_type": "github",
+    "title": "GoogleCloudPlatform/genmedia-creative-studio: Go MCP servers for Veo, Imagen, Lyria, and FFmpeg",
+    "tools": [
+      {
+        "agent_tool": "genmedia-mcp",
+        "id": "genmedia-mcp",
+        "name": "Google GenMedia MCP servers",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "veo",
+        "name": "Google Veo",
+        "tool": "veo"
+      },
+      {
+        "agent_tool": null,
+        "id": "imagen",
+        "name": "Imagen",
+        "tool": "imagen"
+      },
+      {
+        "agent_tool": null,
+        "id": "lyria",
+        "name": "Google Lyria",
+        "tool": "lyria"
+      },
+      {
+        "agent_tool": "ffmpeg",
+        "id": "ffmpeg",
+        "name": "FFmpeg",
+        "tool": null
+      }
+    ],
+    "what": "Google Cloud published an Apache-2.0 reference studio with experimental Go MCP servers (`mcp-genmedia`) exposing Imagen, Veo, Lyria music, Chirp 3 HD, and AVTool/FFmpeg compositing to Claude Code and Cursor."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Aaron Lemke",
+    "cat": "games",
+    "caution": "Global Game Jam places no limits on AI as long as IP rules are respected, so this fits GGJ 2027. The same game would need category opt-outs at Ludum Dare and would be out at GMTK if it used AI art or audio. Lines of code is not a quality measure; check the jam's theme and time rules.",
+    "checked": "2026-10-17",
+    "contests": [
+      "ggj-2027",
+      "ludum-dare-60",
+      "gmtk-2027"
+    ],
+    "id": "uc-ggj-rail-grinder",
+    "outcome": "Reports 40,000+ lines of code in one week.",
+    "src": "https://x.com/aaronlemke/status/2018533724057432539",
+    "src_date": "2026-02-03",
+    "src_type": "x",
+    "title": "Global Game Jam: a rail-grinding game in Unity with Claude Code",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Unity",
+        "tool": null
+      }
+    ],
+    "what": "Aaron Lemke built a rail-grinding game for Global Game Jam 2026 in Unity, with Claude Code writing the code, including shaders."
+  },
+  {
+    "agents": [
+      "Google Flow"
+    ],
+    "author": "Google Labs",
+    "cat": "video",
+    "caution": "Google Labs blog (2026-11-12) and Google Flow Help (`support.google.com/flow/answer/17104535`). These five tools are custom mini-apps inside Google Flow (currently web/PC) rather than standalone external MCP/CLI agents; check your Google AI plan availability and limits before production runs.",
+    "checked": "2026-11-23",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-google-flow-filmmaker-tools",
+    "outcome": "Announced on the Google Labs blog (2026-11-12); per Google Flow Help (`support.google.com/flow/answer/17104535`), users can explore and use preset or shared tools in Flow, while creating custom tools requires a qualifying Google AI subscription (such as Google AI Plus, Pro, or Ultra).",
+    "src": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/",
+    "src_date": "2026-11-12",
+    "src_type": "blog",
+    "title": "Google Flow: 5 artist-designed workspace tools for character arcs, optical effects, and multi-angle shots",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "google-flow",
+        "name": "Google Flow",
+        "tool": "google-flow"
+      },
+      {
+        "agent_tool": null,
+        "id": "veo",
+        "name": "Google Veo",
+        "tool": "veo"
+      }
+    ],
+    "what": "On 2026-11-12, Google Labs launched five creator-designed custom mini-apps inside Google Flow (built-in workspace tools rather than external agents): Character Poster (James Gerde), Character Arc across life stages and Pixel Machine retro CRT/ASCII/pixel looks (Anurag Tiwari), Lucid Glass prism/refraction optics (Ezra Paulekas), and Pocket Studio reconstructing multiple camera angles from one smartphone take (Ryan McCoy)."
+  },
+  {
+    "agents": [
+      "Runway Creative Studio"
+    ],
+    "author": "Gabo Arora / Runway",
+    "cat": "video",
+    "caution": "Official Runway customer story; per-visitor compute cost is not disclosed. Pre-selecting archival keyframes with designated insertion zones lets live generative installations return coherent clips within minutes.",
+    "checked": "2026-11-23",
+    "contests": [
+      "runway-aif-2027",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-great-dictator-runway",
+    "outcome": "Premiered at SXSW 2026 at full capacity, delivering personalized archival short films to each participant's phone within minutes of their podium performance.",
+    "src": "https://runway.com/customers/behind-the-scenes-of-the-great-dictator-with-creator-gabo-arora",
+    "src_date": "2026-04-16",
+    "src_type": "blog",
+    "title": "“The Great Dictator”: SXSW 2026 participatory AI installation with Runway Gen-4.5",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "runway",
+        "name": "Runway",
+        "tool": "runway"
+      }
+    ],
+    "what": "Immersive artist Gabo Arora and his studio Lightshed built a multi-channel participatory installation where visitors perform 60–90 seconds from curated historical speeches at a podium, then image models and Runway Gen-4.5 place them with voice cloning into archival footage."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "Brooks Talley",
+    "cat": "music",
+    "caution": "Author documentation distinguishes composing from measured audio review: Live 12 Standard/Suite are exercised; measured mix review also needs Max for Live. Intro/Lite are untested, and sung vocals are not implemented. Its capability table marks some sample-region operations as built but not yet verified in a real set. Preserve the song code and snapshots, then check the rendered audio yourself. Check permissions for each imported sample and instrument library before releasing a recording.",
+    "checked": "2026-10-29",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-song-contest-2027"
+    ],
+    "id": "uc-hallucinote",
+    "outcome": "Example song “punk-fate” (1:58, Beethoven's 5th progression as punk) took about a 45-minute build over a couple of sessions; the song ships as source in the MIT repo.",
+    "src": "https://github.com/brookstalley/hallucinote",
+    "src_date": "2026-08-12",
+    "src_type": "github",
+    "title": "Hallucinote: songs as code, built by Claude Code in Ableton",
+    "tools": [
+      {
+        "agent_tool": "ableton-mcp",
+        "id": "ableton-mcp",
+        "name": "Hallucinote",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "ableton-live",
+        "name": "Ableton Live 12",
+        "tool": null
+      }
+    ],
+    "what": "Brooks Talley connected Claude Code to Ableton Live 12 so a song is kept as versioned source and the agent builds the arrangement from a written brief."
+  },
+  {
+    "agents": [
+      "Codex",
+      "Claude"
+    ],
+    "author": "JsonMathsAi",
+    "cat": "contest",
+    "caution": "Versioning assets in git is a cheap way to keep a provenance trail for the AI-use description many festivals ask for. Several paid generators means several sets of terms: check commercial rights per tool and plan. Ten minutes also fits Runway AIF's 3–15 min rule.",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-higgsfield-10min",
+    "outcome": "Submitted to the festival; no result or cost reported in the post.",
+    "src": "https://x.com/JsonMathsAi/status/2099184743199957434",
+    "src_date": "2026-09-13",
+    "src_type": "x",
+    "title": "A 10-minute festival short with Codex and Claude as the crew",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "git (asset versioning)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance 2.5",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "suno",
+        "name": "Suno v6",
+        "tool": "suno"
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Photoshop",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "CapCut",
+        "tool": null
+      }
+    ],
+    "what": "JsonMathsAi and @akiyamasho_dev made a 10-minute short for the Higgsfield Global Film Festival, using Codex and Claude as the main agents, git to version assets, and Seedance 2.5, Suno v6, Photoshop and CapCut."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "vm3jp6u04",
+    "cat": "video",
+    "caution": "Cost preview before each generation is the habit worth copying. You pay twice, once for agent tokens and once for video credits. Higgsfield is not yet in our tools database, so check its plan terms for commercial use yourself.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-higgsfield-cli-short",
+    "outcome": "A 30-second short for about 165 plan credits, roughly 16.5% of the $39/month Plus plan's 1,000 credits, per the post. The author warns it is token-heavy because Claude Code screenshots every keyframe and clip to check the character stays consistent.",
+    "src": "https://x.com/vm3jp6u04/status/2052224408958452093",
+    "src_date": "2026-05-07",
+    "src_type": "x",
+    "title": "A 30-second short with the Higgsfield CLI and Claude Code skills",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield CLI",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "custom Claude Code skills",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "kling",
+        "name": "Kling (lip-sync)",
+        "tool": "kling"
+      },
+      {
+        "agent_tool": null,
+        "id": "veo",
+        "name": "Veo / Veo 3.1 Lite",
+        "tool": "veo"
+      }
+    ],
+    "what": "The author wrote Claude Code skills around the Higgsfield CLI: from one story conversation they storyboard each shot and pick the cheapest workable model per shot (Kling for lip-sync, Veo for characters, Veo 3.1 Lite for B-roll), using the CLI's cost preview before every generation."
+  },
+  {
+    "agents": [
+      "Higgsfield Agent"
+    ],
+    "author": "ortalgr",
+    "cat": "contest",
+    "caution": "Platform-run festivals often require the platform's own tools; read the rules before mixing in other generators. Publishing the project openly also publishes your prompts. This festival is not in our database; for similar contests run Entry Check.",
+    "checked": "2026-10-17",
+    "contests": [
+      "runway-aif-2027",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-higgsfield-the-bridge",
+    "outcome": "Entry made in 2 days and submitted; no festival result reported in the post.",
+    "src": "https://x.com/ortalgr/status/2093039355363299762",
+    "src_date": "2026-08-27",
+    "src_type": "x",
+    "title": "“The Bridge”: a festival entry made in 2 days with an agent",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield Agent + Cinema Studio",
+        "tool": null
+      }
+    ],
+    "what": "Ortal made a short for the Higgsfield Global Film Festival ($1M prize pool, per the post) using Higgsfield's Agent with Cinema Studio, and published the project openly on Higgsfield."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "author": "heygen-com",
+    "cat": "video",
+    "caution": "Open-source framework under Apache-2.0; external generated media assets brought into the timeline keep their own service terms.",
+    "checked": "2026-11-23",
+    "contests": [
+      "heygen-video-contest-2026-11",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-hyperframes-heygen",
+    "outcome": "Reached over 88,000 GitHub stars, with documented workflows for launch videos, product explainers, kinetic typography, automated captions, and programmatic ad variants.",
+    "src": "https://github.com/heygen-com/hyperframes",
+    "src_date": "2026-11-22",
+    "src_type": "github",
+    "title": "HeyGen HyperFrames: coding agents editing HTML-to-MP4 videos cleanly",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "heygen",
+        "name": "HeyGen",
+        "tool": "heygen"
+      },
+      {
+        "agent_tool": "hyperframes",
+        "id": "hyperframes",
+        "name": "HyperFrames",
+        "tool": null
+      }
+    ],
+    "what": "HeyGen open-sourced HyperFrames (Apache-2.0) so coding agents such as Claude Code, Cursor, Codex, and Gemini CLI can compose, seek, preview, and render deterministic HTML/CSS/JS videos to MP4 via CLI and agent skills."
+  },
+  {
+    "agents": [
+      "Claude",
+      "Cursor"
+    ],
+    "author": "Ideogram",
+    "cat": "illustration",
+    "caution": "Official Ideogram MCP feature page paired with its Print-on-Demand Studio guide (2026-11-17). Every `generate_images` batch spends workspace credits; test small counts first.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027",
+      "ai-art-championship-2026"
+    ],
+    "id": "uc-ideogram-mcp",
+    "outcome": "Demonstrates an end-to-end brand identity loop (30 logo concepts → font variants → transparent asset → merch/storefront → 30-image dataset training) inside one chat session.",
+    "src": "https://ideogram.ai/features/mcp/",
+    "src_date": "2026-11-17",
+    "src_type": "page",
+    "title": "Ideogram MCP Server: batch logo, font, merch, and custom-model workflows from Claude or Cursor",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "ideogram",
+        "name": "Ideogram",
+        "tool": "ideogram"
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "Ideogram's OAuth MCP server connects Claude, ChatGPT, and Cursor directly to workspace credits for batch image/SVG generation, font edits, background removal, merch mockups, and custom model training."
+  },
+  {
+    "agents": [
+      "ChatGPT"
+    ],
+    "author": "Joke Studio",
+    "cat": "video",
+    "caution": "Creator social reel (2026-11-21). Treating the character sheet as the reusable asset rather than regenerating descriptions per shot cuts series drift.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-jokestudio-content-casting",
+    "outcome": "Published a repeatable character-bible casting workflow moving one recurring cast from alien flora to a Western setting.",
+    "src": "https://www.instagram.com/reel/DgAToJvN1QI/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "Joke Studio: reusable character casting across six worlds with Seedance",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance",
+        "tool": "seedance-2-5-4k"
+      }
+    ],
+    "what": "Joke Studio built full-body character sheets and six distinct environment references for recurring characters NYX and MILO, then used start frames in Seedance to place the same cast across six worlds without re-casting."
+  },
+  {
+    "agents": [
+      "Krea Nodes (Prompt-to-Workflow)"
+    ],
+    "author": "The Krea Team",
+    "cat": "illustration",
+    "caution": "Official Krea blog post (2026-02-10). Note the product boundary: this is Krea Nodes graph generation (`Prompt-to-Workflow`), separate from the standalone chat-interface Krea Agent and external Krea MCP.",
+    "checked": "2026-11-23",
+    "contests": [
+      "ai-art-championship-2026",
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-krea-prompt-workflow",
+    "outcome": "Eliminates manual drag-and-wire setup inside Krea Nodes while keeping every generated node, model choice, and parameter fully editable on the canvas.",
+    "src": "https://www.krea.ai/blog/prompt-to-workflow",
+    "src_date": "2026-02-10",
+    "src_type": "blog",
+    "title": "Krea Nodes Prompt-to-Workflow: generating editable canvas node graphs from one sentence",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "krea",
+        "name": "Krea",
+        "tool": "krea"
+      }
+    ],
+    "what": "Generated inside Krea Nodes (distinct from the standalone chat-based Krea Agent), Prompt-to-Workflow uses Krea Nodes' canvas-aware Node Agent to turn a single sentence into a wired node graph—such as multi-style portrait variations + upscaling, or background removal + multi-scene compositing."
+  },
+  {
+    "agents": [
+      "LALAL.AI Stem Splitter"
+    ],
+    "author": "LALAL.AI",
+    "cat": "music",
+    "caution": "Official workflow guide (checked 2026-11-22). Never extract or clone another speaker's voice without explicit permission.",
+    "checked": "2026-11-22",
+    "contests": [
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-lalal-podcast-stem-clean",
+    "outcome": "Provides cleaner dry vocal stems from field or multi-speaker recordings without re-recording.",
+    "src": "https://www.lalal.ai/blog/how-to-clone-voice-for-podcast/",
+    "src_date": "2026-11-22",
+    "src_type": "blog",
+    "title": "LALAL.AI: isolating clean vocal stems for podcast cleanup and voice cloning prep",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "lalal",
+        "name": "LALAL.AI",
+        "tool": "lalal"
+      }
+    ],
+    "what": "LALAL.AI published a practical creator guide showing how podcasters and audio editors extract dry vocal stems away from room reverb, background music, and cross-talk before mixing or training voice models."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Codex"
+    ],
+    "author": "JimmyJam Studio",
+    "cat": "games",
+    "caution": "First-hand development breakdown on the author's itch.io page (`jimmyjamstudio.itch.io/last-flame`). Using rigged Tripo/Blender poses as multi-angle guides keeps eight-direction 2D sprites consistent without manual perspective guesswork.",
+    "checked": "2026-11-23",
+    "contests": [
+      "tripo-agentic-canvas-workflow-challenge-2026",
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-last-flame-tripo-blender",
+    "outcome": "Delivered the playable HTML5 browser game “Last Flame: The Long Winter” on itch.io, balanced across hundreds of automated three-tier bot runs.",
+    "src": "https://jimmyjamstudio.itch.io/last-flame",
+    "src_date": "2026-10-30",
+    "src_type": "page",
+    "title": "“Last Flame”: Tripo + Blender 3D pose guides and Claude Code balance bots for a browser action jam game",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "tripo3d",
+        "name": "Tripo AI",
+        "tool": "tripo3d"
+      },
+      {
+        "agent_tool": null,
+        "id": "blender",
+        "name": "Blender",
+        "tool": "blender"
+      }
+    ],
+    "what": "For AI Browser Game Jam 5 (theme TORCH), JimmyJam Studio built “Last Flame: The Long Winter” using Claude Code for combat, room/gift/relic systems, and a three-skill-tier playtesting bot, while turning concept turnarounds into 3D models in Tripo, rigging and posing them in Blender as 3D pose guides, and repainting frames into eight-direction sprite sheets."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "mrgoonie",
+    "cat": "illustration",
+    "caution": "MIT-licensed CLI tool; check Leonardo.Ai plan licensing for commercial asset ownership.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026",
+      "github-game-off-2026"
+    ],
+    "id": "uc-leonardo-cli-skills",
+    "outcome": "34 GitHub stars on the MIT CLI repo with built-in balance checks before dispatching batches.",
+    "src": "https://github.com/mrgoonie/leonardo-cli",
+    "src_date": "2026-06-21",
+    "src_type": "github",
+    "title": "mrgoonie/leonardo-cli: agent-friendly CLI & skill for Leonardo.Ai images, video, and upscales",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "leonardo-ai",
+        "name": "Leonardo.Ai",
+        "tool": "leonardo-ai"
+      }
+    ],
+    "what": "Developer mrgoonie open-sourced an MIT-licensed CLI and Claude Code skill for Leonardo.Ai covering image generation, video calls, upscaling, and credit balance checks."
+  },
+  {
+    "agents": [
+      "Web Character Runtime"
+    ],
+    "author": "livliv-dev",
+    "cat": "games",
+    "caution": "Apache-2.0 runtime. Decouple face tracking and lip-sync state resets on interruption so character expressions do not freeze mid-sentence.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-livliv-web-player",
+    "outcome": "Reached 1,615 GitHub stars (updated 2026-11-18) for browser-native virtual characters and interactive storytelling.",
+    "src": "https://github.com/livliv-dev/player",
+    "src_date": "2026-11-18",
+    "src_type": "github",
+    "title": "LivLiv Player: lightweight 2.5D web character with lip-sync and webcam face tracking",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "livliv-player",
+        "name": "LivLiv Player",
+        "tool": "livliv-player"
+      }
+    ],
+    "what": "livliv-dev open-sourced LivLiv Player (Apache-2.0), a lightweight 2.5D web character runtime supporting real-time lip-sync and webcam face tracking without heavy 3D engine overhead."
+  },
+  {
+    "agents": [
+      "Lovart Design Agent"
+    ],
+    "author": "Hatch Duo",
+    "cat": "illustration",
+    "caution": "Video walkthrough by Hatch Duo (checked 2026-11-22). Verify font licenses and print-ready vector exports separately before commercial packaging runs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027",
+      "ai-art-championship-2026"
+    ],
+    "id": "uc-lovart-brand-agent",
+    "outcome": "Demonstrated turning one product brief into cohesive packaging and multi-format brand deliverables in one canvas.",
+    "src": "https://www.youtube.com/watch?v=wUHxGsV7t2I",
+    "src_date": "2026-11-22",
+    "src_type": "page",
+    "title": "Hatch Duo × Lovart: end-to-end brand identity, packaging, and campaign mockups",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "lovart",
+        "name": "Lovart",
+        "tool": "lovart"
+      }
+    ],
+    "what": "Industrial design studio Hatch Duo walked through building a complete brand identity—logo, packaging, e-commerce mockups, and campaign assets—conversing with Lovart's design agent and editing isolated layers."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "author": "freepik-company",
+    "cat": "illustration",
+    "caution": "MIT-licensed plugin wrapper; image/upscale calls draw from your Freepik/Magnific subscription credits.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026",
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-magnific-freepik-mcp",
+    "outcome": "Provides one-step OAuth integration alongside community CLI wrappers like `Balneario-de-Cofrentes/freepik-cli`.",
+    "src": "https://github.com/freepik-company/magnific-plugin",
+    "src_date": "2026-11-06",
+    "src_type": "github",
+    "title": "freepik-company/magnific-plugin: hosted OAuth MCP bringing Freepik & Magnific into coding agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "freepik",
+        "name": "Freepik AI",
+        "tool": "freepik"
+      },
+      {
+        "agent_tool": "magnific-mcp",
+        "id": "magnific-mcp",
+        "name": "Magnific (Freepik) MCP",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "Freepik released an official MIT-licensed plugin connecting Claude Code, Cursor, Codex, and Gemini CLI to its hosted Magnific MCP server for image generation, upscaling, and Freepik asset search."
+  },
+  {
+    "agents": [
+      "World Labs Marble"
+    ],
+    "author": "Promise / World Labs",
+    "cat": "3d",
+    "caution": "Official World Labs case study alongside Pixomondo's Marble-to-Unreal LED workflow. Archival photos serve as spatial anchors before artist cleanup and camera-tracked rendering.",
+    "checked": "2026-11-22",
+    "contests": [
+      "agora-xr-lab-2027",
+      "iuno-ai-xr-fellowship-2027"
+    ],
+    "id": "uc-marble-archive-production",
+    "outcome": "Recreated ten lost or inaccessible historical locations for broadcast virtual production where physical shoots were impossible.",
+    "src": "https://worldlabs.ai/case-studies/from-archive-to-production",
+    "src_date": "2026-08-12",
+    "src_type": "blog",
+    "title": "Promise × World Labs Marble: turning archival photos into 3D virtual-production sets",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "world-labs-marble",
+        "name": "World Labs Marble",
+        "tool": "world-labs-marble"
+      },
+      {
+        "agent_tool": null,
+        "id": "unreal-engine",
+        "name": "Unreal Engine",
+        "tool": "unreal-engine"
+      }
+    ],
+    "what": "For Paramount+/CBS series “Harlan Coben's Final Twist”, Promise restored low-res historical crime-scene photos and used World Labs Marble to reconstruct navigable 3D environments refined by artists for Unreal Engine virtual production."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "author": "kevinten-ai",
+    "cat": "video",
+    "caution": "MIT-licensed server code; each underlying cloud provider bills separately per API key. Pin the provider per shot so an agent does not fall back to an unbudgeted model.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "akool-ai-film-challenge-2026"
+    ],
+    "id": "uc-mcp-video-gen",
+    "outcome": "Active MIT-licensed multi-provider MCP server (v1.3.1) supporting 7 video backends plus TTS and STT under one agent interface.",
+    "src": "https://github.com/kevinten-ai/mcp-video-gen",
+    "src_date": "2026-08-11",
+    "src_type": "github",
+    "title": "mcp-video-gen: one MCP server orchestrating Hailuo, Vidu, Kling, Seedance, Wan, and Veo",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "hailuo-cn",
+        "name": "MiniMax Hailuo",
+        "tool": "hailuo-cn"
+      },
+      {
+        "agent_tool": null,
+        "id": "vidu",
+        "name": "Vidu",
+        "tool": "vidu"
+      },
+      {
+        "agent_tool": null,
+        "id": "kling",
+        "name": "Kling",
+        "tool": "kling"
+      },
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance",
+        "tool": "seedance-2-5-4k"
+      },
+      {
+        "agent_tool": null,
+        "id": "tongyi-wanxiang-api",
+        "name": "Alibaba Wan",
+        "tool": "tongyi-wanxiang-api"
+      },
+      {
+        "agent_tool": null,
+        "id": "veo",
+        "name": "Google Veo",
+        "tool": "veo"
+      }
+    ],
+    "what": "Open-source developer kevinten-ai built a Python MCP server (MIT) so Claude Code and Cursor can dispatch async video jobs, TTS, and music across MiniMax Hailuo, Vidu, Kling, Seedance, Alibaba Wan, and Google Veo."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "author": "meshy-dev",
+    "cat": "3d",
+    "caution": "MIT-licensed MCP server; Meshy API credits are consumed per generation and refine/rig step. Verify triangle budgets before importing into game engines.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-meshy-mcp-server",
+    "outcome": "Allows an agent to move an asset from concept prompt through textured mesh, rig, and animation in one conversation (96 GitHub stars).",
+    "src": "https://github.com/meshy-dev/meshy-mcp-server",
+    "src_date": "2026-11-19",
+    "src_type": "github",
+    "title": "Meshy MCP Server: 28 agent tools for 3D generation, remeshing, rigging, and animation",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "meshy",
+        "name": "Meshy",
+        "tool": "meshy"
+      }
+    ],
+    "what": "Meshy published an official MIT-licensed MCP server exposing 28 API tools—covering text-to-3D, multiview image-to-3D, remesh, retexture, auto-rig, and animation—for AI coding agents."
+  },
+  {
+    "agents": [
+      "Recraft Studio"
+    ],
+    "author": "Mindset Design Studio / Recraft",
+    "cat": "illustration",
+    "caution": "Official Recraft case study (2025-02-22). For client deliveries, verify commercial plan rights and export clean SVG paths before final handoff.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027",
+      "ai-art-championship-2026"
+    ],
+    "id": "uc-mindset-recraft",
+    "outcome": "Delivered cohesive client brand systems and icon families without manually tracing raster PNGs.",
+    "src": "https://www.recraft.ai/blog/case-study-how-mindset-design-studio-delivers-consistent-branding-for-clients",
+    "src_date": "2025-02-22",
+    "src_type": "blog",
+    "title": "Mindset Design Studio: brand-consistent SVGs and visual systems in Recraft",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "recraft",
+        "name": "Recraft",
+        "tool": "recraft"
+      }
+    ],
+    "what": "Four designers at Mindset Design Studio shared how they use Recraft's infinite canvas, Style References, and native editable vector SVG output to build client icons, landing-page visuals, and branded character sets."
+  },
+  {
+    "agents": [
+      "fal workflow"
+    ],
+    "author": "fal",
+    "cat": "illustration",
+    "caution": "Launch showcase post (2026-11-17). Confirm current per-image pricing and promotional expiry on your fal dashboard before automating batch jobs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026"
+    ],
+    "id": "uc-minimax-h3-fal",
+    "outcome": "Showcased multi-reference visual editing on fal with a time-limited promotional free tier noted at launch.",
+    "src": "https://x.com/fal/status/2120215900091752490",
+    "src_date": "2026-11-17",
+    "src_type": "x",
+    "title": "MiniMax H3-Image on fal: multi-reference character and scene editing",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "minimax-h3-image",
+        "name": "MiniMax H3-Image",
+        "tool": "minimax-h3-image"
+      },
+      {
+        "agent_tool": null,
+        "id": "fal",
+        "name": "fal",
+        "tool": "fal"
+      }
+    ],
+    "what": "fal demonstrated running MiniMax H3-Image through its hosted inference API/MCP workflow to combine multiple character and prop reference images into edited frames."
+  },
+  {
+    "agents": [
+      "Claude Desktop"
+    ],
+    "author": "mmaudio",
+    "cat": "music",
+    "caution": "MIT-licensed MCP wrapper; verify underlying model weights license before commercial film release.",
+    "checked": "2026-11-22",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-mmaudio-mcp-foley",
+    "outcome": "MIT-licensed extension bridging silent AI video renders and audio post-production.",
+    "src": "https://github.com/mmaudio/mmaudio-mcp",
+    "src_date": "2025-07-05",
+    "src_type": "github",
+    "title": "mmaudio-mcp: desktop MCP extension generating synced foley and ambient audio from video",
+    "tools": [
+      {
+        "agent_tool": "runway-api",
+        "id": "runway-api",
+        "name": "Runway Dev API",
+        "tool": null
+      }
+    ],
+    "what": "The mmaudio project published an MIT-licensed MCP desktop extension enabling assistants to inspect silent video clips and synthesize synchronized ambient soundscapes and foley effects."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "Simplex Labs",
+    "cat": "video",
+    "caution": "Self-reported comparison. The setup cost pays off for repeated formats, less for one-offs. As a Remotion fork, Remotion's own licence terms still apply on top of the repo's MIT licence. Check licences for any fonts and music you add.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-montage",
+    "outcome": "The author reports a commissioned launch video had cost $2,000 and 4–5 days; building Montage took about 3 days, and a video then took about 4 hours.",
+    "src": "https://github.com/simplexlabs/montage",
+    "src_date": "2026-03-05",
+    "src_type": "github",
+    "title": "Montage: agent-made launch videos instead of a $2,000 commission",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Montage (agentic fork of Remotion)",
+        "tool": null
+      },
+      {
+        "agent_tool": "remotion-skills",
+        "id": "remotion-skills",
+        "name": "Remotion",
+        "tool": null
+      }
+    ],
+    "what": "Simplex Labs built Montage, a fork of Remotion's Next.js app set up so a coding agent (Claude Code, Cursor, Codex) assembles product launch videos from ready-made motion primitives."
+  },
+  {
+    "agents": [
+      "Mubert Render"
+    ],
+    "author": "Mubert",
+    "cat": "music",
+    "caution": "Official vendor guide (checked 2026-11-22). Check plan monetization rules for YouTube Content ID clearance and commercial client work.",
+    "checked": "2026-11-22",
+    "contests": [
+      "next-sound-awards-2026",
+      "github-game-off-2026"
+    ],
+    "id": "uc-mubert-custom-soundtracks",
+    "outcome": "Removes manual loop-cutting when scoring timed cuts or streaming backgrounds.",
+    "src": "https://mubert.com/blog/ai-in-music-production-the-impact-every-creator-needs-to-understand-right-now",
+    "src_date": "2026-11-22",
+    "src_type": "blog",
+    "title": "Mubert Render: generating duration-matched royalty-compliant soundtracks for video & streams",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "mubert",
+        "name": "Mubert",
+        "tool": "mubert"
+      }
+    ],
+    "what": "Mubert's creator guide outlines using Mubert Render to synthesize tracks locked to exact video durations, tempos, and moods for YouTube, game loops, and live streams."
+  },
+  {
+    "agents": [
+      "Murf Studio"
+    ],
+    "author": "Murf AI",
+    "cat": "music",
+    "caution": "Vendor workflow guide (checked 2026-11-22). Verify commercial broadcast/ad-spend tier rights on Murf plans before paid media placement.",
+    "checked": "2026-11-22",
+    "contests": [
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-murf-ugc-voiceover",
+    "outcome": "Standardizes multi-language voiceover turnaround for creator marketing deliverables.",
+    "src": "https://murf.ai/blog/ugc-content-creator",
+    "src_date": "2026-11-22",
+    "src_type": "blog",
+    "title": "Murf AI: multi-language UGC voiceovers and localized creator ad variants",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "murf",
+        "name": "Murf AI",
+        "tool": "murf"
+      }
+    ],
+    "what": "Murf AI documented workflows where UGC creators pair text-to-speech customization, pacing edits, and cross-language dubbing to turn one ad script into localized social variations."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Pj Accetturo",
+    "cat": "video",
+    "caution": "Self-reported budget figure; note that the reel promotes a Claude lens-prompting skill. Baking 21:9 oval bokeh into still locations before video generation prevents flat exposure in motion.",
+    "checked": "2026-11-22",
+    "contests": [
+      "dreamina-marketing-studio-merchant-rewards-2026-11",
+      "ai-artist-festival-2026",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-nexus-dreamina",
+    "outcome": "Shared split-screen production breakdowns for armored knights, aircraft, and battle scenes; the creator states a $100,000 production budget without publishing receipts.",
+    "src": "https://www.instagram.com/reel/DgAk1LDiWEU/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "“Nexus” (Part 2): anamorphic AI filmmaking with Seedream 5.5 and Dreamina",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "dreamina",
+        "name": "Dreamina (Seedream 5.5)",
+        "tool": "dreamina"
+      },
+      {
+        "agent_tool": null,
+        "id": "seedance-2-5-4k",
+        "name": "Seedance",
+        "tool": "seedance-2-5-4k"
+      }
+    ],
+    "what": "Filmmaker Pj Accetturo built character sheets in Seedream 5.5 across hundreds of iterations, generated 21:9 anamorphic environments on Dreamina Canvas, and prompted directional lighting explicitly for Seedance video shots."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "author": "SamurAIGPT",
+    "cat": "video",
+    "caution": "MIT-licensed instructions only; the repo does not host rendering GPUs itself, so media generation costs depend on the connected API provider.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "jiff-world-ai-cinema-2027"
+    ],
+    "id": "uc-open-ai-video-agent",
+    "outcome": "MIT-licensed portable workflow (48 stars on companion `Generative-Media-Skills`, 10 stars on `open-ai-video-agent`).",
+    "src": "https://github.com/SamurAIGPT/open-ai-video-agent",
+    "src_date": "2026-08-27",
+    "src_type": "github",
+    "title": "open-ai-video-agent: portable playbook teaching Claude, Codex, and Cursor end-to-end video production",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      },
+      {
+        "agent_tool": "runway-api",
+        "id": "runway-api",
+        "name": "Runway Dev API",
+        "tool": null
+      }
+    ],
+    "what": "SamurAIGPT open-sourced an MIT-licensed video production playbook and companion media skills for Claude Code, Codex, and Cursor to plan stories, hold character continuity, and drive connected generation/editing backends."
+  },
+  {
+    "agents": [
+      "Codex",
+      "ChatGPT"
+    ],
+    "author": "OpenAI",
+    "cat": "illustration",
+    "caution": "Official launch post (2026-11-16). Keep a checklist of kept vs changed items per edit pass so multi-turn image edits do not drift.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026",
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-openai-images-26-refs",
+    "outcome": "Shipped across ChatGPT and Codex subscription tiers (API pricing/free limits require account verification).",
+    "src": "https://x.com/OpenAI/status/2118124944928432327",
+    "src_date": "2026-11-16",
+    "src_type": "x",
+    "title": "OpenAI Images 2.6: reusable character references, markup edits, and GIF verification",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "openai-images",
+        "name": "OpenAI Images 2.6",
+        "tool": "openai-images"
+      }
+    ],
+    "what": "OpenAI's Images 2.6 launch workflow lets creators keep subject identity across edits inside ChatGPT and Codex sessions, apply visual markup annotations, export SVGs via API, and verify motion in GIF outputs."
+  },
+  {
+    "agents": [
+      "OpenArt Workflow"
+    ],
+    "author": "OpenArt",
+    "cat": "illustration",
+    "caution": "Vendor case-study hub (checked 2026-11-22). Run OpenArt's IP Safety Check or manual similarity review before delivering brand ad visuals.",
+    "checked": "2026-11-22",
+    "contests": [
+      "chroma-awards-season-2-2027",
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-openart-case-studies",
+    "outcome": "Published campaign case studies alongside creator workflows for small-business visual ad packs.",
+    "src": "https://openart.ai/blog/category/case-studies/",
+    "src_date": "2026-11-22",
+    "src_type": "blog",
+    "title": "OpenArt Creative Directors: surrealist commercial fashion campaign workflows",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "openart",
+        "name": "OpenArt",
+        "tool": "openart"
+      }
+    ],
+    "what": "OpenArt's case study hub documents creative directors using OpenArt's multi-model image canvas, consistency tools, and IP-checking pipelines to pitch and deliver surrealist fashion campaign visuals."
+  },
+  {
+    "agents": [
+      "OpenClaw",
+      "Agent Opus"
+    ],
+    "author": "OpusClip",
+    "cat": "video",
+    "caution": "Published on the OpusClip blog (2026-02-04). Keep human approval before auto-publishing social posts so clipped quotes are not taken out of context.",
+    "checked": "2026-11-23",
+    "contests": [
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-openclaw-opusclip",
+    "outcome": "Connects continuous topic monitoring with vertical reframing, animated captions, and human-in-the-loop review examples (such as chat approval via Telegram or Slack) before scheduling short-form posts.",
+    "src": "https://www.opus.pro/blog/openclaw-opusclip-content-machine",
+    "src_date": "2026-02-04",
+    "src_type": "blog",
+    "title": "OpenClaw + OpusClip: automated long-to-short clipping pipeline",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "opusclip",
+        "name": "OpusClip",
+        "tool": "opusclip"
+      }
+    ],
+    "what": "OpusClip documented pairing the self-hostable open-source OpenClaw agent (running continuously on local hardware like a Mac Mini or a cloud server to monitor RSS, Reddit, and channels) with OpusClip's hosted MCP server and Agent Opus to turn long recordings or trending topics into captioned vertical clips."
+  },
+  {
+    "agents": [
+      "Cursor Agent CLI",
+      "Claude Code"
+    ],
+    "author": "kpr17ch",
+    "cat": "video",
+    "caution": "No explicit OSS license file in the repo; confirm licensing before commercial reuse and cap Replicate/ElevenLabs API spending.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "csfcca-ai-ff-winter-2026"
+    ],
+    "id": "uc-outtake-cursor-video",
+    "outcome": "Won 2nd place at Cursor Hackathon Heilbronn 2026; repository published on GitHub.",
+    "src": "https://github.com/kpr17ch/outtake",
+    "src_date": "2026-11-04",
+    "src_type": "github",
+    "title": "outtake: chat-driven video editing in Cursor with FFmpeg MCP, Remotion, ElevenLabs, and Replicate",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      },
+      {
+        "agent_tool": "ffmpeg",
+        "id": "ffmpeg",
+        "name": "FFmpeg",
+        "tool": null
+      },
+      {
+        "agent_tool": "remotion-skills",
+        "id": "remotion-skills",
+        "name": "Remotion",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "elevenlabs",
+        "name": "ElevenLabs",
+        "tool": "elevenlabs"
+      },
+      {
+        "agent_tool": "replicate-mcp",
+        "id": "replicate-mcp",
+        "name": "Replicate",
+        "tool": null
+      }
+    ],
+    "what": "Developer kpr17ch built an agentic video editing setup where Cursor Agent CLI or Claude Code cuts footage, adds captions, animates overlays, and scores audio via FFmpeg MCP, Remotion, ElevenLabs, and Replicate."
+  },
+  {
+    "agents": [
+      "Claude",
+      "Photoroom Visual Agents"
+    ],
+    "author": "Photoroom",
+    "cat": "illustration",
+    "caution": "Official vendor guide (2026-09-23). Check marketplace rules (TikTok/Meta/Amazon) for disclosure or background-policy compliance on synthetic staging.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-photoroom-api-catalog",
+    "outcome": "Published alongside Mercari seller data stating 80%+ of sellers who tried AI-improved listing photos kept them over originals.",
+    "src": "https://www.photoroom.com/blog/use-photoroom-api-product-photography",
+    "src_date": "2026-09-23",
+    "src_type": "blog",
+    "title": "Photoroom API & MCP: scaling e-commerce product photography automatically",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "photoroom",
+        "name": "Photoroom API",
+        "tool": "photoroom"
+      }
+    ],
+    "what": "Photoroom documented integrating its Product Photography API and Photoroom MCP (for Claude and ChatGPT) to batch-remove backgrounds, add consistent shadows, and stage catalog SKUs for marketplaces."
+  },
+  {
+    "agents": [
+      "Agent Skills"
+    ],
+    "author": "Pika-Labs",
+    "cat": "video",
+    "caution": "Important cautionary case: always verify whether an agent skill's underlying API endpoint is still live before building a production contest pipeline around it.",
+    "checked": "2026-11-22",
+    "contests": [],
+    "id": "uc-pika-skills-deprecated",
+    "outcome": "Existing dk_ developer keys and skill invocations stopped working; documented publicly as a deprecation notice.",
+    "src": "https://github.com/Pika-Labs/Pika-Skills",
+    "src_date": "2026-07-15",
+    "src_type": "github",
+    "title": "Pika-Skills (archived): why developer API deprecation broke agent video skills",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "pika",
+        "name": "Pika",
+        "tool": "pika"
+      }
+    ],
+    "what": "Pika Labs originally released Apache-2.0 agent skills for the pika.me/dev API, then archived the repo in 2026 after discontinuing the legacy Developer API in favour of PikaStream."
+  },
+  {
+    "agents": [
+      "PixAI LoRA Pipeline"
+    ],
+    "author": "PixAI",
+    "cat": "illustration",
+    "caution": "Official PixAI campaign (2026-11-21). Note the PixAI site and X categories have separate prize tracks and submission rules.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-art-championship-2026"
+    ],
+    "id": "uc-pixai-zundamon-lora",
+    "outcome": "Demonstrates rights-cleared IP character generation via official creator LoRA partnerships.",
+    "src": "https://blog.pixai.art/en/pixai-zundamon-birthday-celebration/",
+    "src_date": "2026-11-21",
+    "src_type": "blog",
+    "title": "PixAI × Zundamon Birthday: official collaborative LoRA character workflow",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "pixai",
+        "name": "PixAI",
+        "tool": "pixai"
+      }
+    ],
+    "what": "PixAI opened a dual-track official character contest (2026-11-21 to 12-11) requiring creators to generate anime illustrations using a specific licensed collaborative LoRA model across PixAI's platform."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "PixVerseAI",
+    "cat": "video",
+    "caution": "Official MIT skill repo; verify account credit balance and parameter support per model version before running batch loops.",
+    "checked": "2026-11-23",
+    "contests": [
+      "ai-artist-festival-2026",
+      "akool-ai-film-challenge-2026"
+    ],
+    "id": "uc-pixverse-cli-skills",
+    "outcome": "Installable via `npx skills add` so coding agents can parse CLI command specs and chain headless media pipelines with deterministic exit codes and JSON output.",
+    "src": "https://github.com/PixVerseAI/skills",
+    "src_date": "2026-11-14",
+    "src_type": "github",
+    "title": "PixVerse Skills: structured CLI workflows for coding agents to drive PixVerse",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "pixverse",
+        "name": "PixVerse CLI",
+        "tool": "pixverse"
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "PixVerse published an official MIT-licensed skill repository teaching Claude Code, Cursor, and OpenAI Codex how to invoke the PixVerse CLI via a machine-readable `capabilities.json` manifest and `--json` flags for video, image, speech/music audio, MiniApp, and Canvas workflows."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "Lucas Martinic",
+    "cat": "3d",
+    "caution": "Check `polyfork.dev/licensing`: free low-poly meshes allow CC BY 4.0 (with credit) or the Polyfork license, whereas parametric `.mjs` ES modules and HD editions are covered only by the Polyfork license (redistribution/self-hosting requires a Platform license).",
+    "checked": "2026-11-23",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-polyfork-threejs-assets",
+    "outcome": "Lets agents adjust colors, variations, and typed parameters directly in Three.js code without external binary loaders.",
+    "src": "https://github.com/lucas-martinic/polyfork-catalog",
+    "src_date": "2026-11-14",
+    "src_type": "github",
+    "title": "Polyfork: parametric Three.js ES modules and CLI/MCP catalog for coding agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "polyfork",
+        "name": "Polyfork",
+        "tool": "polyfork"
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "Polyfork (`lucas-martinic/polyfork-catalog`) indexes 3,293 free low-poly models and 32 themed kits available both as static meshes (GLB/FBX/OBJ/USDZ) and as parametric JavaScript/TypeScript ES modules (`createAsset` returning a `THREE.Group`), with keyless `npx polyfork` CLI and MCP/JSON lookup for coding agents."
+  },
+  {
+    "agents": [
+      "Higgsfield Workflow"
+    ],
+    "author": "Pooya Noroozi",
+    "cat": "video",
+    "caution": "Creator showcase reel (2026-11-21); note third-party vehicle trademarks appear as visual subjects. Keeping a grey-block layout beside AI video prevents camera geography errors.",
+    "checked": "2026-11-22",
+    "contests": [
+      "akool-ai-film-challenge-2026",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-pooyano-higgsfield-layout",
+    "outcome": "Shared split-screen comparison between 3D layout previs and photorealistic aerial/close-pass AI shots.",
+    "src": "https://www.instagram.com/reel/DgALXJnoVdD/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "“Race on Sheikh Zayed”: Higgsfield node workflow paired with 3D grey-block layout",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield",
+        "tool": "higgsfield"
+      }
+    ],
+    "what": "Creator Pooya Noroozi used reference cockpit photos and a Higgsfield node workflow to generate a three-supercar chase down Sheikh Zayed Road, cutting the final shots side-by-side against a grey-block 3D layout."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "alentodorov",
+    "cat": "video",
+    "caution": "The README describes a concrete handoff: inspect the software project and its branding, create a video/ Remotion project, then edit it in Studio and render portrait or landscape output. The displayed GIF is a demo made for the skill itself. The demo provides no production-time or cost budget; measure those on your own project and review its final output. Check code and brand permissions separately: a public README or demo does not itself grant a reuse licence.",
+    "checked": "2026-10-29",
+    "contests": [],
+    "id": "uc-promo-video-skill",
+    "outcome": "Shared on Hacker News on 2026-01-20 with a demo promo. No time or cost figures.",
+    "src": "https://github.com/alentodorov/create-promo-video",
+    "src_date": "2026-01-20",
+    "src_type": "github",
+    "title": "A Claude Code skill that makes promo videos with Remotion",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "create-promo-video skill",
+        "tool": null
+      },
+      {
+        "agent_tool": "remotion-skills",
+        "id": "remotion-skills",
+        "name": "Remotion",
+        "tool": null
+      }
+    ],
+    "what": "alentodorov published a Claude Code skill that reads a software project and generates a Remotion (React) video project for a short promo."
+  },
+  {
+    "agents": [
+      "Local Whisper Pipeline"
+    ],
+    "author": "thealiraza2",
+    "cat": "video",
+    "caution": "Note differing licenses: `CapShorts` is MIT while `reelsaw` is AGPL-3.0. Local Whisper transcription avoids uploading unreleased client interviews to third-party servers.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-reelsaw-local-clipper",
+    "outcome": "Working open-source local clipping stacks (`reelsaw` AGPL-3.0, 26 stars; `CapShorts` MIT, 20 stars).",
+    "src": "https://github.com/thealiraza2/CapShorts",
+    "src_date": "2026-09-28",
+    "src_type": "github",
+    "title": "reelsaw & CapShorts: self-hosted open-source vertical clippers vs cloud tools",
+    "tools": [
+      {
+        "agent_tool": "ffmpeg",
+        "id": "ffmpeg",
+        "name": "FFmpeg",
+        "tool": null
+      }
+    ],
+    "what": "Developers osbytes and thealiraza2 released `reelsaw` (Docker + Whisper + face-tracked reframing) and `CapShorts` (MIT local-first Tauri editor) for creators wanting local long-to-short clipping without cloud per-minute quotas."
+  },
+  {
+    "agents": [
+      "Replit Agent"
+    ],
+    "author": "Replit",
+    "cat": "games",
+    "caution": "Official Replit product documentation. Never place production payment keys or unreviewed external secrets inside auto-generated prototypes.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-replit-agent-self-test",
+    "outcome": "Replaces manual environment setup and initial QA checks for rapid interactive prototypes.",
+    "src": "https://replit.com/products/agent",
+    "src_date": "2025-07-22",
+    "src_type": "page",
+    "title": "Replit Agent: chat-to-deployed app workflow with autonomous browser self-testing",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "replit-missions",
+        "name": "Replit Agent",
+        "tool": "replit-missions"
+      }
+    ],
+    "what": "Replit Agent builds full-stack interactive web apps, databases, and sub-agent automations from prompts, then opens a real browser session to test UI interactions and patch errors iteratively."
+  },
+  {
+    "agents": [
+      "Claude (Max 20x plan)"
+    ],
+    "author": "NJ (SimbaStack)",
+    "cat": "video",
+    "caution": "Not a cheap path: Resolve Studio (about $295 one-off, per the post) plus a top Claude plan. Duplicate the timeline before an agent rebuilds it. Our davinci-resolve-mcp entry is a community server, not the built-in connection used here. Editing your own footage keeps the rights simple.",
+    "checked": "2026-10-17",
+    "contests": [],
+    "id": "uc-resolve-youtube",
+    "outcome": "The first video took a day and 11 versions; a later reel took 57 minutes and about 2–3% of the weekly usage limit. Reported problems: audio clipping, a 24 vs 29.97 fps mismatch, a rebuilt timeline that lost manual trims, and a crash recovered from autosave.",
+    "src": "https://blog.simbastack.com/claude-edited-my-youtube-videos-davinci-resolve/",
+    "src_date": "2026-10-06",
+    "src_type": "blog",
+    "title": "Claude edits YouTube videos inside DaVinci Resolve",
+    "tools": [
+      {
+        "agent_tool": "davinci-resolve-mcp",
+        "id": "davinci-resolve-mcp",
+        "name": "DaVinci Resolve Studio 21.1 (built-in MCP connection)",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "resolve-edit-kit",
+        "tool": null
+      }
+    ],
+    "what": "NJ connected Claude to DaVinci Resolve Studio 21.1's MCP connection and had it edit three of his YouTube videos, then released the setup as resolve-edit-kit (MIT)."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Zoe_GenAI",
+    "cat": "video",
+    "caution": "Higgsfield partner post promoting its film contest. Separating camera-path planning (reference video + previs) from final generation keeps continuous spatial moves coherent.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "kursaal-ai-film-festival-2027"
+    ],
+    "id": "uc-resort-drone-higgsfield",
+    "outcome": "Produced an uninterrupted fly-through across parking lot, lobby, cafe, kitchen, and pond without traditional 3D software.",
+    "src": "https://www.instagram.com/reel/Df9hxJZMNnY/",
+    "src_date": "2026-11-20",
+    "src_type": "page",
+    "title": "Continuous resort drone shot via Claude MCP and Higgsfield 3D previs",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "higgsfield",
+        "name": "Higgsfield",
+        "tool": "higgsfield"
+      }
+    ],
+    "what": "Creator Zoe_GenAI fed a pacing reference clip and real resort photos to Claude via MCP so the agent mapped a continuous camera path into a rough Higgsfield 3D previs before final video rendering."
+  },
+  {
+    "agents": [
+      "Claude"
+    ],
+    "author": "Cat Howell",
+    "cat": "video",
+    "caution": "Self-reported cost figure from a screen-recorded walkthrough. Fixing single-shot errors before moving downstream keeps multi-tool generation budgets predictable.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "csfcca-ai-ff-winter-2026"
+    ],
+    "id": "uc-river-styx-flow",
+    "outcome": "Reports completing 22 shots in-progress for roughly $50 by repairing individual failed shots instead of re-rolling entire sequences.",
+    "src": "https://www.facebook.com/reel/1185387204059489/",
+    "src_date": "2026-11-21",
+    "src_type": "page",
+    "title": "“River Styx”: 22 dark-fantasy shots for ~$50 with Claude, fal, and Google Flow",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "fal",
+        "name": "Fal.ai",
+        "tool": "fal"
+      },
+      {
+        "agent_tool": null,
+        "id": "google-flow",
+        "name": "Google Flow",
+        "tool": "google-flow"
+      }
+    ],
+    "what": "Creator Cat Howell drafted scripts and shot lists in Claude, generated stills and shots across fal and Google Flow, and assembled the 22-shot timeline in ScreenFlow while patching extra limbs per shot."
+  },
+  {
+    "agents": [
+      "Agent Skills"
+    ],
+    "author": "DeemosTech",
+    "cat": "3d",
+    "caution": "Official repo lists no explicit OSS license file; check Rodin API commercial terms and tier credit costs before batch runs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-rodin3d-skills",
+    "outcome": "Automates task polling, seed/material parameters, and asset download; complemented by community web apps like `ctate/3d-model-generator`.",
+    "src": "https://github.com/DeemosTech/rodin3d-skills",
+    "src_date": "2026-05-25",
+    "src_type": "github",
+    "title": "DeemosTech Rodin3D Skills: official Hyper3D Rodin Gen-2 API skills for multiview 3D",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "hyper3d-rodin",
+        "name": "Hyper3D Rodin",
+        "tool": "hyper3d-rodin"
+      }
+    ],
+    "what": "Hyper3D (DeemosTech) published official agent skills wrapping the Rodin Gen-2 API for text-to-3D and up-to-5-image multiview generation across five quality tiers and GLB/USDZ/FBX/OBJ/STL exports."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "Rokoko",
+    "cat": "3d",
+    "caution": "The Blender add-on is LGPL-3.0; `rokoko` Device SDK CLI requires a separate dedicated SDK license via Rokoko sales (a standard Rokoko Studio plan alone does not grant SDK CLI access).",
+    "checked": "2026-11-23",
+    "contests": [
+      "ggj-2027",
+      "github-game-off-2026"
+    ],
+    "id": "uc-rokoko-blender-live",
+    "outcome": "Combines open-source Blender mocap retargeting and recording (`Rokoko/rokoko-studio-live-blender`, 500+ GitHub stars) with scriptable CLI hardware diagnostics (`rokoko signin`, `rokoko doctor`).",
+    "src": "https://github.com/Rokoko/rokoko-studio-live-blender",
+    "src_date": "2026-11-12",
+    "src_type": "github",
+    "title": "Rokoko Studio Live for Blender & Device SDK CLI: mocap streaming and terminal device control",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "rokoko",
+        "name": "Rokoko Studio",
+        "tool": "rokoko"
+      },
+      {
+        "agent_tool": "rokoko-cli",
+        "id": "rokoko-cli",
+        "name": "Rokoko Device SDK CLI",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "blender",
+        "name": "Blender",
+        "tool": "blender"
+      }
+    ],
+    "what": "Rokoko maintains the official LGPL-3.0 `rokoko-studio-live-blender` add-on to stream and retarget body, face, and finger mocap from Rokoko Studio onto Blender armatures (not an AI agent itself), while its official `rokoko` Device SDK CLI (`sdk.rokoko.com`) lets terminal agents manage hardware streams, diagnostics, and firmware."
+  },
+  {
+    "agents": [
+      "Synthesia Avatar Pipeline"
+    ],
+    "author": "Ruben Hassid / Synthesia",
+    "cat": "video",
+    "caution": "Vendor-published creator case study; view counts combine organic and avatar posts. Disclose synthetic presenter use where platform rules or contests require it.",
+    "checked": "2026-11-22",
+    "contests": [
+      "heygen-video-contest-2026-11",
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-ruben-hassid-synthesia",
+    "outcome": "Case study reports 2x video output, 60M+ LinkedIn views, and 130M+ impressions in a year.",
+    "src": "https://www.synthesia.io/case-studies/ruben-hassid",
+    "src_date": "2026-11-22",
+    "src_type": "blog",
+    "title": "Ruben Hassid: scaling daily LinkedIn video output with a Synthesia personal avatar",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "synthesia",
+        "name": "Synthesia",
+        "tool": "synthesia"
+      }
+    ],
+    "what": "Content creator and EasyGen founder Ruben Hassid trained a Synthesia digital twin with voice cloning so his team could turn scripts directly into consistent talking-head videos without camera setup while travelling."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "scenario-labs",
+    "cat": "3d",
+    "caution": "`scenario-labs/skills` is MIT-licensed while `scenario-labs/blender-plugin` is GPL-3.0-or-later. Run dry-run credit checks and verify Scenario plan commercial terms before batch generation.",
+    "checked": "2026-11-23",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-scenario-blender-mcp",
+    "outcome": "Pairs local Blender MCP viewport control (`127.0.0.1`) with `dry_run` credit cost checks and DCC skill instructions across both open-source repositories.",
+    "src": "https://github.com/scenario-labs/skills",
+    "src_date": "2026-11-22",
+    "src_type": "github",
+    "title": "Scenario for Blender + Skills: viewport PBR/3D generation and local MCP control",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "scenario",
+        "name": "Scenario",
+        "tool": "scenario"
+      },
+      {
+        "agent_tool": null,
+        "id": "blender",
+        "name": "Blender",
+        "tool": "blender"
+      },
+      {
+        "agent_tool": null,
+        "id": "scenario-blender",
+        "name": "Scenario for Blender",
+        "tool": null
+      },
+      {
+        "agent_tool": "scenario-agent-skills",
+        "id": "scenario-agent-skills",
+        "name": "Scenario Agent Skills",
+        "tool": null
+      }
+    ],
+    "what": "Scenario Labs released Scenario for Blender (a GPL-3.0-or-later Blender 5.0+ extension combining in-viewport image, video, 3D, audio, and PBR material generation with a local MCP server) alongside MIT-licensed agent skills (`scenario-labs/skills`) for Claude Code, Cursor, and Codex."
+  },
+  {
+    "agents": [
+      "Luma Agents"
+    ],
+    "author": "Serviceplan MAKE / Luma",
+    "cat": "video",
+    "caution": "Official Luma customer story paired with Luma's Skills workflow documentation. Locking board steps as reusable Skills avoids prompt drift across team handoffs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026",
+      "akool-ai-film-challenge-2026"
+    ],
+    "id": "uc-serviceplan-luma",
+    "outcome": "Enabled creative specialists to iterate campaign concepts rapidly across product lines while keeping visual style and motion rules consistent.",
+    "src": "https://lumalabs.ai/news/how-serviceplan-make-uses-luma-to-put-creativity-first",
+    "src_date": "2026-07-23",
+    "src_type": "blog",
+    "title": "Serviceplan MAKE: scaling creative video pipelines with Luma Agents & Skills",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "luma",
+        "name": "Luma",
+        "tool": "luma"
+      },
+      {
+        "agent_tool": null,
+        "id": "luma-agents",
+        "name": "Luma Agents",
+        "tool": "luma-agents"
+      }
+    ],
+    "what": "Creative director Joshua at Serviceplan MAKE built an AI-first production workflow on Luma, combining Luma Agents with reusable Skills locked from prompts, board workflows, and reference outputs."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "yev",
+    "cat": "music",
+    "caution": "Sonic Pi is free and its sounds are bundled, which makes this a low-cost way to try agent music. Check the licence of the bundled samples before release. Not in our agent-tools list yet (flagged).",
+    "checked": "2026-10-17",
+    "contests": [
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-sonic-pi-mcp",
+    "outcome": "A demo video of the beat being built; no track release or metrics.",
+    "src": "https://x.com/itisyev/status/1960111501764948170",
+    "src_date": "2025-08-25",
+    "src_type": "x",
+    "title": "Live-coding a beat in Sonic Pi through an MCP server",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "Sonic Pi MCP",
+        "tool": null
+      }
+    ],
+    "what": "yev built an MCP server that lets Claude Code write and run Sonic Pi code, and showed the agent building up and mixing a beat."
+  },
+  {
+    "agents": [
+      "Spline AI Agent",
+      "Claude",
+      "Cursor"
+    ],
+    "author": "Spline",
+    "cat": "3d",
+    "caution": "Official Spline product page (publish date not listed; checked 2026-11-22). Keep design-system tokens locked before letting an external MCP client edit shared team scenes.",
+    "checked": "2026-11-22",
+    "contests": [
+      "iada-ai-powered-design-2027"
+    ],
+    "id": "uc-spline-hana-mcp",
+    "outcome": "Outputs native editable objects and interactive states rather than flattened raster images.",
+    "src": "https://spline.design/hana",
+    "src_date": "2026-11-22",
+    "src_type": "page",
+    "title": "Spline Hana: interactive vector & state design driven by native or external MCP agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "spline",
+        "name": "Spline",
+        "tool": "spline"
+      }
+    ],
+    "what": "Spline launched Hana, a GPU-accelerated 2D/interactive canvas where teams can generate editable vector shapes, states, and transitions either with Spline's built-in AI agents or external MCP clients like Claude and Cursor."
+  },
+  {
+    "agents": [
+      "Descript AI Editor"
+    ],
+    "author": "Arielle Nissenblatt / Descript",
+    "cat": "video",
+    "caution": "Official Descript case study updated 2026-07-29. Always listen back to automated filler-word cuts on fast dialogue so breath transitions stay natural.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-squadcast-descript",
+    "outcome": "Eliminated manual file transfers between recording and post-production on weekly episode schedules.",
+    "src": "https://www.descript.com/blog/article/case-study-2-podcasters-who-use-squadcast-and-descript-to-simplify-their-podcast-production-workflow",
+    "src_date": "2026-07-29",
+    "src_type": "blog",
+    "title": "Podcast workflow: remote recording in SquadCast into text-based editing in Descript",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "descript",
+        "name": "Descript",
+        "tool": "descript"
+      }
+    ],
+    "what": "Independent podcasters Bill Kirst and Rabiah Coon record remote multi-track sessions in SquadCast and push synced tracks straight into Descript for automatic transcription, filler-word cleanup, and text-driven cuts."
+  },
+  {
+    "agents": [
+      "Suno Studio"
+    ],
+    "author": "Suno",
+    "cat": "music",
+    "caution": "Official Suno launch post (2026-11-20). Confirm whether a music-video contest allows platform-bundled visualisers alongside Suno audio.",
+    "checked": "2026-11-22",
+    "contests": [
+      "nexmuse-ai-music-video-2027",
+      "next-sound-awards-2026"
+    ],
+    "id": "uc-suno-visuals-lyric-shorts",
+    "outcome": "Ships inside Suno with separate video credits (launch post notes a first-clip promo for paid users, subject to account display).",
+    "src": "https://x.com/suno/status/2122717327464747307",
+    "src_date": "2026-11-20",
+    "src_type": "x",
+    "title": "Suno Visuals: turning a song's climax into extendable 15s lyric video clips",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "suno",
+        "name": "Suno Visuals",
+        "tool": "suno"
+      }
+    ],
+    "what": "Suno launched Visuals allowing musicians to pick a specific beat or lyric turn in an existing Suno song, generate a 15-second visual clip with styled captions, and extend it across segments."
+  },
+  {
+    "agents": [
+      "Claude",
+      "Gemini (feedback loop)"
+    ],
+    "author": "hughes7370",
+    "cat": "music",
+    "caution": "Using a second model as a critic is a pattern worth borrowing. Samples are the licensing question: check the source licence of each before release. Contests that require a process document (AI Song Contest, Next Sound Awards) will want this pipeline described; keep the logs.",
+    "checked": "2026-10-17",
+    "contests": [
+      "next-sound-awards-2026",
+      "ai-song-contest-2027"
+    ],
+    "id": "uc-techno-composer",
+    "outcome": "A 4:30 techno track at 133 BPM in G minor, posted on SoundCloud. The author notes it sticks closely to textbook theory.",
+    "src": "https://github.com/hughes7370/AbletonComposer",
+    "src_date": "2026-01-29",
+    "src_type": "github",
+    "title": "Claude composes and performs a techno track end to end",
+    "tools": [
+      {
+        "agent_tool": "ableton-mcp",
+        "id": "ableton-mcp",
+        "name": "AbletonComposer (forked Ableton MCP + ~12 skill files)",
+        "tool": null
+      }
+    ],
+    "what": "A system where Claude uses about 12 music-theory skill files and a library of 193 analysed samples to compose in Ableton Live, with Gemini listening back and giving feedback."
+  },
+  {
+    "agents": [
+      "Weavy Node Workflow"
+    ],
+    "author": "Olivier Hero Dressen",
+    "cat": "video",
+    "caution": "First-person director write-up (2026-11-09). Anchoring locations with matte paintings before running node pipelines keeps street geometry consistent across cuts.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "kursaal-ai-film-festival-2027"
+    ],
+    "id": "uc-the-last-child-weave",
+    "outcome": "Completed a 10-minute hybrid sci-fi short film and published a detailed post-mortem on craft, time, and hybrid human-AI roles.",
+    "src": "https://blog.designhero.tv/the-last-child-ai-short-film/",
+    "src_date": "2026-11-09",
+    "src_type": "blog",
+    "title": "“The Last Child”: chaining hand-built matte paintings through Weavy (Figma Weave)",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "figma-weave",
+        "name": "Figma Weave (Weavy)",
+        "tool": "figma-weave"
+      }
+    ],
+    "what": "Director Olivier Hero Dressen (Studio Supreme Films) painted physical ruined backdrops first, then started chaining steps on Weavy (now Figma Weave) before moving to AI Render Pro with a real actress and composer."
+  },
+  {
+    "agents": [
+      "Coding Agent"
+    ],
+    "author": "CY160909",
+    "cat": "3d",
+    "caution": "From library-curated primary posts (2026-11-18). Keep format/scale verification checks between bpy exports and Three.js scenes.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-three-live-sand3d-loop",
+    "outcome": "Verified live scene feedback loop; confirm export format semantics and Sand3D asset license before external redistribution.",
+    "src": "https://x.com/CY160909/status/2118469405705113914",
+    "src_date": "2026-11-18",
+    "src_type": "x",
+    "title": "Three Live & Sand3D: cross-client rendering and editable parametric 3D props",
+    "tools": [
+      {
+        "agent_tool": "three-live",
+        "id": "three-live",
+        "name": "Three Live",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "blender",
+        "name": "Blender",
+        "tool": "blender"
+      }
+    ],
+    "what": "Creators demonstrated pairing Sand3D's Python/bpy parametric 3D props with Three Live's real-time agent-driven rendering loop so coding agents inspect, adjust joints/scales, and preview scenes immediately."
+  },
+  {
+    "agents": [
+      "Unreal Editor Plugin"
+    ],
+    "author": "camenduru",
+    "cat": "3d",
+    "caution": "Plugin repo lists no explicit license; check Microsoft TRELLIS.2 model license and local VRAM limits before studio deployment.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027"
+    ],
+    "id": "uc-trellis2-unreal-pbr",
+    "outcome": "Produces PBR-textured 3D props inside Unreal Engine or local GPUs (native TRELLIS.2 requires ≥24 GB VRAM).",
+    "src": "https://github.com/camenduru/TostEngine-trellis2-unrealengine-plugin",
+    "src_date": "2026-01-09",
+    "src_type": "github",
+    "title": "TRELLIS.2 in Unreal Engine & creator PBR benchmarks",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "trellis-2",
+        "name": "Microsoft TRELLIS.2",
+        "tool": "trellis-2"
+      },
+      {
+        "agent_tool": null,
+        "id": "unreal-engine",
+        "name": "Unreal Engine",
+        "tool": "unreal-engine"
+      }
+    ],
+    "what": "Creator 0x0SojalSec tested Microsoft's open-source TRELLIS.2 image-to-3D pipeline with a diatom-shell prop benchmark, while developer camenduru built an Unreal Editor plugin integrating TRELLIS.2 locally and remotely."
+  },
+  {
+    "agents": [
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "author": "pasie15",
+    "cat": "3d",
+    "caution": "No explicit license file in the GitHub repository; review license and Tripo3D API key limits before production use.",
+    "checked": "2026-11-22",
+    "contests": [
+      "tripo-agentic-canvas-workflow-challenge-2026",
+      "github-game-off-2026"
+    ],
+    "id": "uc-tripo-mcp-server",
+    "outcome": "Published as global CLI `tripo-ai-mcp-server` with upload token reuse and preset animation retargeting.",
+    "src": "https://github.com/pasie15/tripo-ai-mcp-server",
+    "src_date": "2026-04-27",
+    "src_type": "github",
+    "title": "Tripo AI MCP Server: multiview-to-3D, stylization, rigging, and multi-format export",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "tripo3d",
+        "name": "Tripo AI",
+        "tool": "tripo3d"
+      }
+    ],
+    "what": "Developer pasie15 built a Node/npm MCP server for the Tripo3D API supporting text/image/multiview-to-3D, refinement, voxel/lego stylization, retexturing, auto-rigging, and conversion across GLTF, FBX, OBJ, STL, and USDZ."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "Unity",
+    "cat": "games",
+    "caution": "Official Unity post (2026-11-16). Always verify generated C# assemblies in Play Mode and check Asset Store / AI disclosure rules for game jams.",
+    "checked": "2026-11-22",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027",
+      "gaimva-2027"
+    ],
+    "id": "uc-unity-ai-generators-suite",
+    "outcome": "Confirms coding-agent CLI/MCP loops as a mainstream Unity game-production workflow.",
+    "src": "https://x.com/unitygames/status/2117691389265784919",
+    "src_date": "2026-11-16",
+    "src_type": "x",
+    "title": "Unity AI & coding agents: 98% of 200M+ Unity CLI events driven by coding agents",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "unity-ai-tools",
+        "name": "Unity AI",
+        "tool": "unity-ai-tools"
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "Unity reported that roughly 98% of over 200 million Unity CLI events came from coding agents (Claude, Cursor, Grok, Codex) using official Unity AI plugins to scaffold gameplay, inspect logs, and run editor checks."
+  },
+  {
+    "agents": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "author": "IvanMurzak",
+    "cat": "games",
+    "caution": "`IvanMurzak/Unity-MCP` is a community Apache-2.0 project (distinct from Coplay's `unity-mcp` and from Unity's official `unity-agent-plugin` for Unity 6+). Commit scenes and prefabs to git before granting write access.",
+    "checked": "2026-11-23",
+    "contests": [
+      "github-game-off-2026",
+      "ggj-2027",
+      "gaimva-2027"
+    ],
+    "id": "uc-unity-mcp-codex",
+    "outcome": "Documents two distinct workflows: a community MCP bridge for live Editor/runtime scene and test manipulation (`IvanMurzak/Unity-MCP`) alongside Unity's first-party skills and CLI plugin (`unity.com/blog/unity-plugin-codex`, published 2026-09-16).",
+    "src": "https://github.com/IvanMurzak/Unity-MCP",
+    "src_date": "2026-11-22",
+    "src_type": "github",
+    "title": "Community IvanMurzak/Unity-MCP vs. official Unity plugin for Codex & Claude Code",
+    "tools": [
+      {
+        "agent_tool": "unity-mcp",
+        "id": "unity-mcp",
+        "name": "Unity-MCP (IvanMurzak)",
+        "tool": null
+      },
+      {
+        "agent_tool": "unity-ai-mcp",
+        "id": "unity-ai-mcp",
+        "name": "Unity AI official MCP / CLI / plugin",
+        "tool": null
+      },
+      {
+        "agent_tool": null,
+        "id": "unity-ai-tools",
+        "name": "Unity AI",
+        "tool": "unity-ai-tools"
+      },
+      {
+        "agent_tool": null,
+        "id": "cursor",
+        "name": "Cursor",
+        "tool": "cursor"
+      }
+    ],
+    "what": "Community developer IvanMurzak's Apache-2.0 `Unity-MCP` bridges a live Unity Editor and runtime builds via MCP so Claude Code, Cursor, and Codex can edit scenes/prefabs, compile C#, read console logs, and run EditMode/PlayMode tests; separately, Unity's official `unity-agent-plugin` (`unity.com/blog/unity-plugin-codex`) ships 30+ engine-authored Unity 6+ skills and `unity-cli` project/package commands."
+  },
+  {
+    "agents": [
+      "Codex"
+    ],
+    "author": "givros",
+    "cat": "games",
+    "caution": "Vibe Jam is the opposite of most jams: its 2026 rules required at least 90% of the code to be written by AI, new games only, free to play on the web. Real places are fine, but avoid trademarked logos in generated art. Vibe Jam is not in our database yet.",
+    "checked": "2026-10-17",
+    "contests": [
+      "ggj-2027",
+      "ludum-dare-60"
+    ],
+    "id": "uc-vibe-jam-platformer",
+    "outcome": "Entry submitted and playable on the web; no ranking reported in the post.",
+    "src": "https://x.com/givros/status/2048773381927899366",
+    "src_date": "2026-04-27",
+    "src_type": "x",
+    "title": "Vibe Jam: a Montpellier platformer built through Codex",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": null,
+        "name": "GPT Image 2.0 (world art)",
+        "tool": null
+      }
+    ],
+    "what": "givros entered Vibe Jam 2026 with a platformer set in Montpellier, coded through Codex, with the world art generated by GPT Image 2.0."
+  },
+  {
+    "agents": [
+      "Claude Code"
+    ],
+    "author": "0xGky",
+    "cat": "video",
+    "caution": "Creator observation from X (2026-11-16). Lock shot-level motion timing before assembling the final CapCut/JianYing timeline.",
+    "checked": "2026-11-22",
+    "contests": [
+      "ai-artist-festival-2026"
+    ],
+    "id": "uc-video-shotcraft-vectcut",
+    "outcome": "Clarifies which timeline layers remain editable in CapCut/JianYing bridges like VectCutAPI vs pre-rendered shots.",
+    "src": "https://x.com/0xGky/status/2117592880185331857",
+    "src_date": "2026-11-16",
+    "src_type": "x",
+    "title": "video-shotcraft & VectCut: agentic product motion with editable CapCut/JianYing tracks",
+    "tools": [
+      {
+        "agent_tool": "video-shotcraft",
+        "id": "video-shotcraft",
+        "name": "video-shotcraft",
+        "tool": null
+      },
+      {
+        "agent_tool": "vectcut",
+        "id": "vectcut",
+        "name": "VectCutAPI",
+        "tool": null
+      }
+    ],
+    "what": "Creator 0xGky shared building a 124-card / 150-shot product motion workflow with video-shotcraft and exporting into JianYing/CapCut-compatible editable tracks (separated subtitle and audio lanes, while in-shot motion stays baked)."
+  },
+  {
+    "agents": [
+      "Comfy MCP"
+    ],
+    "author": "ComfyUI",
+    "cat": "video",
+    "caution": "From verified trend tracking (2026-11). Cloud-hosted ComfyUI partner nodes incur per-second API charges separate from local GPU runs.",
+    "checked": "2026-11-22",
+    "contests": [
+      "jiff-world-ai-cinema-2027",
+      "akool-ai-film-challenge-2026"
+    ],
+    "id": "uc-vidu-pixverse-comfy-nodes",
+    "outcome": "Supports 3–30s 720p/1080p clips with keyframe pacing inside a reproducible ComfyUI graph.",
+    "src": "https://blog.comfy.org/",
+    "src_date": "2026-11-01",
+    "src_type": "blog",
+    "title": "ComfyUI Kling 4.0 & PixVerse V6 workflows: multi-keyframe video inside node graphs",
+    "tools": [
+      {
+        "agent_tool": null,
+        "id": "kling",
+        "name": "Kling",
+        "tool": "kling"
+      },
+      {
+        "agent_tool": "comfy-mcp",
+        "id": "comfy-mcp",
+        "name": "Comfy MCP",
+        "tool": null
+      }
+    ],
+    "what": "Creators run Kling 4.0's four hosted ComfyUI nodes (Text/Image/Reference-to-Video and Video Edit) with up to 10 keyframes and native audio, alongside `comfy-mcp` for agent-driven node graph automation."
+  }
+]

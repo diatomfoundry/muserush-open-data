@@ -1,0 +1,181 @@
+{
+  "by_lang": {
+    "ar": {
+      "criteria": [
+        {
+          "desc": "هل هناك فكرة واضحة ومفاجئة؟",
+          "id": "story",
+          "name": "القصة والفكرة"
+        },
+        {
+          "desc": "إتقان تقني واتساق بلا تشوهات.",
+          "id": "craft",
+          "name": "الحرفة والإتقان"
+        },
+        {
+          "desc": "يتجنب كليشيهات الذكاء الاصطناعي.",
+          "id": "originality",
+          "name": "الأصالة"
+        },
+        {
+          "desc": "الذكاء الاصطناعي يخدم الفكرة والعملية موثقة ومُعلنة.",
+          "id": "ai_use",
+          "name": "استخدام الذكاء الاصطناعي"
+        },
+        {
+          "desc": "يطابق الموضوع والصيغة والمدة وقواعد الذكاء الاصطناعي.",
+          "id": "fit",
+          "name": "ملاءمة الموجز والقواعد"
+        }
+      ]
+    },
+    "en": {
+      "criteria": [
+        {
+          "desc": "Is there a clear, surprising idea?",
+          "id": "story",
+          "name": "Story & idea"
+        },
+        {
+          "desc": "Technical polish, consistency, no artefacts.",
+          "id": "craft",
+          "name": "Craft & finish"
+        },
+        {
+          "desc": "Avoids current AI clichés.",
+          "id": "originality",
+          "name": "Originality"
+        },
+        {
+          "desc": "AI serves the idea; process is documented and disclosed.",
+          "id": "ai_use",
+          "name": "Use of AI"
+        },
+        {
+          "desc": "Matches theme, format, length and AI rules.",
+          "id": "fit",
+          "name": "Brief / rules fit"
+        }
+      ]
+    },
+    "es": {
+      "criteria": [
+        {
+          "desc": "¿Hay una idea clara y sorprendente?",
+          "id": "story",
+          "name": "Historia e idea"
+        },
+        {
+          "desc": "Pulido técnico, coherencia, sin artefactos.",
+          "id": "craft",
+          "name": "Oficio y acabado"
+        },
+        {
+          "desc": "Evita los clichés de IA.",
+          "id": "originality",
+          "name": "Originalidad"
+        },
+        {
+          "desc": "La IA sirve a la idea; proceso documentado y declarado.",
+          "id": "ai_use",
+          "name": "Uso de la IA"
+        },
+        {
+          "desc": "Cumple tema, formato, duración y reglas IA.",
+          "id": "fit",
+          "name": "Encaje con bases y tema"
+        }
+      ]
+    },
+    "fr": {
+      "criteria": [
+        {
+          "desc": "Une idée claire et surprenante ?",
+          "id": "story",
+          "name": "Histoire et idée"
+        },
+        {
+          "desc": "Finition technique, cohérence, sans artefacts.",
+          "id": "craft",
+          "name": "Savoir-faire et finition"
+        },
+        {
+          "desc": "Évite les clichés IA.",
+          "id": "originality",
+          "name": "Originalité"
+        },
+        {
+          "desc": "L’IA sert l’idée ; processus documenté et déclaré.",
+          "id": "ai_use",
+          "name": "Usage de l’IA"
+        },
+        {
+          "desc": "Respecte thème, format, durée et règles IA.",
+          "id": "fit",
+          "name": "Adéquation au brief et au règlement"
+        }
+      ]
+    },
+    "ru": {
+      "criteria": [
+        {
+          "desc": "Есть ли ясная и неожиданная идея?",
+          "id": "story",
+          "name": "История и идея"
+        },
+        {
+          "desc": "Техническая чистота, без артефактов.",
+          "id": "craft",
+          "name": "Мастерство и отделка"
+        },
+        {
+          "desc": "Избегает ИИ-клише.",
+          "id": "originality",
+          "name": "Оригинальность"
+        },
+        {
+          "desc": "ИИ служит идее; процесс задокументирован.",
+          "id": "ai_use",
+          "name": "Использование ИИ"
+        },
+        {
+          "desc": "Тема, формат, длина и правила ИИ соблюдены.",
+          "id": "fit",
+          "name": "Соответствие брифу и правилам"
+        }
+      ]
+    },
+    "zh": {
+      "criteria": [
+        {
+          "desc": "有没有清晰又出人意料的创意？",
+          "id": "story",
+          "name": "故事与创意"
+        },
+        {
+          "desc": "技术打磨、一致性、无瑕疵。",
+          "id": "craft",
+          "name": "工艺与完成度"
+        },
+        {
+          "desc": "避开当下的 AI 套路。",
+          "id": "originality",
+          "name": "原创性"
+        },
+        {
+          "desc": "AI 服务于创意；过程有记录并披露。",
+          "id": "ai_use",
+          "name": "AI 运用"
+        },
+        {
+          "desc": "符合主题、格式、时长与 AI 规则。",
+          "id": "fit",
+          "name": "契合命题与规则"
+        }
+      ]
+    }
+  },
+  "official": false,
+  "personas_excluded_reason": "jury.personas is internal_only in data/field_rights.json",
+  "sample_id": "default-video"
+}

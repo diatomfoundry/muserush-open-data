@@ -1,0 +1,30 @@
+SCOPE NOTICE — READ FIRST
+===============================================================================
+Creative Commons Attribution 4.0 International (CC BY 4.0) applies ONLY to
+fields explicitly listed as `layer: our_original_analysis` with
+`reuse_scope: cc_by_4_0` in `DATA_RIGHTS.md`.
+
+1. Objective facts (`layer: fact`, `reuse_scope: facts_cite_source`) are
+   factual data: please attribute the primary official organizer/vendor source
+   and note the MuseRush verification date.
+2. This repository does NOT open-source MuseRush's software source code,
+   cloud MCP/API server, full private database, internal fields (`rule_checked`,
+   `rule_coverage`, `jury.personas`, `jury.red_flags`), third-party verbatim
+   quotes or images, affiliate/commission links, or unmapped datasets.
+   See https://www.muserush.net/license/ for full terms.
+===============================================================================
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree to be
+bound by the terms and conditions of this Creative Commons Attribution 4.0
+International Public License ("Public License").
+
+Canonical legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary of attribution requirements for MuseRush original analysis (`our_original_analysis` / `cc_by_4_0`):
+- Credit: "MuseRush (https://www.muserush.net/)"
+- Link to the license: https://creativecommons.org/licenses/by/4.0/
+- Indicate if changes were made to the original analysis.
+- Do not imply endorsement by MuseRush or any contest organizer / tool vendor.
