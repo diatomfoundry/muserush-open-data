@@ -126,18 +126,25 @@
     "tool": "gensong"
   },
   {
+    "cond": "Standing offer on heygen.com/pricing (no end date listed): switching paid Creator, Pro, or Business plans to yearly billing saves 2 months.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen: 2 months free on annual Creator, Pro, and Business plans",
+    "tool": "heygen"
+  },
+  {
+    "cond": "Ongoing $0/mo Free plan (no end date listed): up to 3 watermarked 1-minute videos per month with Avatar 6, 1 Custom Avatar, 1 Voice Clone, and 30+ languages.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen Free · video allowance",
+    "tool": "heygen"
+  },
+  {
     "cond": "Higgsfield MCP is currently offering a 72-hour trial for $0, with unlimited access to leading video, image and audio models. The 72 hours start when each user begins the trial; there is no shared calendar expiry date. You can cancel at any time, and an email reminder is sent before the trial ends. If you do not cancel, your account automatically switches to Higgsfield Ultra after 72 hours, with 40% off the first month. The post does not state Ultra’s base price or subsequent renewal price.",
     "expires": null,
     "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
     "title": "Higgsfield MCP: $0 for a 72-hour trial with unlimited top models",
     "tool": "higgsfield-mcp"
-  },
-  {
-    "cond": "The campaign runs October 19 to December 14, 2026, with the full Black Friday pricing beginning November 9. Premium on a 48-month term works out to $1.99/month ($95.52 prepaid), then renews at $10.99/month for the same term. Unlimited works out to $2.79/month ($133.92 prepaid), then renews at $16.99/month. Promotional AI credit allowances increase to 500 and 1,000 respectively, from the usual 250 and 500. No code is required. Confirm the eligible term and renewal price at checkout; no closing time or time zone is stated.",
-    "expires": "2026-12-14",
-    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
-    "title": "Hostinger AI Builder: save as much as 85% on 48-month plans and get double AI credits",
-    "tool": "hostinger-ai-builder"
   },
   {
     "cond": "New accounts can claim 20 credits once, without a card. The provider may change or discontinue the allowance, and it may temporarily run out at busy times. No common end date is listed. Free-plan output is for personal projects only. Upgrading does not grant commercial rights for earlier outputs.",
@@ -159,13 +166,6 @@
     "src": "https://www.kapwing.com/pricing",
     "title": "Kapwing Free: 10 credits plus watermarked editing and exports",
     "tool": "kapwing"
-  },
-  {
-    "cond": "Runs 2026-11-17 09:00 to 2026-12-10 09:00 PT (UTC-08:00). Individual Kits and eligible first-year annual plans are 40% off automatically with no code; renewals return to regular prices and prior purchases are not adjusted. Open to new subscribers, returning users without an active plan, and eligible upgrades; Teams is $569/seat for year 1.",
-    "expires": "2026-12-10",
-    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
-    "title": "KitBash3D Cyber Month: 40% off Kits and eligible first-year annual plans",
-    "tool": "kitbash3d"
   },
   {
     "cond": "The official help page lists free Cargo assets and free kits on the website. Full kits and FBX/OBJ downloads require registration and free checkout. You can use these assets in personal or commercial projects that add substantial new material. You cannot resell the assets by themselves. The provider may change or end free access, and lists no fixed end date.",
@@ -203,6 +203,13 @@
     "tool": "lovart"
   },
   {
+    "cond": "Standing offer on lumalabs.ai/pricing: Plus $300/yr (vs $360), Pro $900/yr (vs $1,080), Ultra $3,000/yr (vs $3,600) with shared multi-model credits.",
+    "expires": null,
+    "src": "https://lumalabs.ai/pricing",
+    "title": "Luma AI: annual billing saves 16.7% across Plus, Pro, and Ultra",
+    "tool": "luma"
+  },
+  {
     "cond": "Ongoing; up to 10 tasks in queue; assets are public under CC BY 4.0 (commercial use requires attribution to Meshy)",
     "expires": null,
     "src": "https://www.meshy.ai/pricing",
@@ -229,13 +236,6 @@
     "src": "https://narrateai.app/",
     "title": "NarrateAI Free: 5 minutes once, no card",
     "tool": "narrateai"
-  },
-  {
-    "cond": "The official post lists 40% off the first year or 30% off the first month of Business through 2026-12-14 at 23:59 Pacific time. Up to 60 members share credits without per-seat fees, with member and project budgets, role permissions and a commercial license. Check the final USD price, eligibility, taxes, renewal and any promo code at checkout. The personal-account Black Friday offer ending November 30 has separate terms.",
-    "expires": "2026-12-14",
-    "src": "https://x.com/openart_ai/status/2125357248654520825",
-    "title": "OpenArt Business Cyber Monday: 40% off the first annual term or 30% off the first month",
-    "tool": "openart"
   },
   {
     "cond": "The ongoing Free plan includes 60 credits per month. New users can also try Pro for 7 days without a card and then choose a paid plan or remain on Free. Free exports carry a watermark; the pricing table lists a 3-day MP4 export limit and up to 1080p rendered clips. The recurring free allowance has no shared published end date.",
@@ -285,13 +285,6 @@
     "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
     "title": "Tripo Studio · Free access",
     "tool": "tripo3d"
-  },
-  {
-    "cond": "Official docs state code BLACKFRIDAY2026 gives 60% off Lifetime Premium through 2026-12-15 (checkout snapshot showed 60% off at $79.20). Applies only to Lifetime Premium; cutoff time and timezone are unstated. Model APIs and optional cloud storage are billed separately; check final price at checkout.",
-    "expires": "2026-12-15",
-    "src": "https://typingmind.com/buy",
-    "title": "TypingMind Lifetime Premium: 60% off with BLACKFRIDAY2026 through December 15",
-    "tool": "typingmind"
   },
   {
     "cond": "10 credits per day, then a separate allowance of 100 per month. Credits do not roll over. Longer tracks have a separate limit of three per day.",

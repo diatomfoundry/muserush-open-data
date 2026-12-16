@@ -126,18 +126,25 @@
     "tool": "gensong"
   },
   {
+    "cond": "Standing offer on heygen.com/pricing (no end date listed): switching paid Creator, Pro, or Business plans to yearly billing saves 2 months.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen · عرض بسعر مخفّض",
+    "tool": "heygen"
+  },
+  {
+    "cond": "Ongoing $0/mo Free plan (no end date listed): up to 3 watermarked 1-minute videos per month with Avatar 6, 1 Custom Avatar, 1 Voice Clone, and 30+ languages.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen Free · وصول مجاني",
+    "tool": "heygen"
+  },
+  {
     "cond": "تتيح Higgsfield MCP حاليًا تجربة مدتها 72 ساعة مقابل 0 دولار، مع وصول غير محدود إلى نماذج رائدة للفيديو والصور والصوت. تبدأ مدة الـ72 ساعة من لحظة بدء كل مستخدم تجربته، ولا يوجد تاريخ انتهاء تقويمي موحّد. يمكنك الإلغاء في أي وقت، ويصلك بريد إلكتروني للتذكير قبل انتهاء التجربة. إذا لم تُلغِ، ينتقل حسابك تلقائيًا إلى Higgsfield Ultra بعد 72 ساعة مع خصم 40% على الشهر الأول. ولا يذكر المنشور السعر الأساسي لباقة Ultra أو سعر التجديد اللاحق.",
     "expires": null,
     "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
     "title": "Higgsfield MCP · تجربة مجانية",
     "tool": "higgsfield-mcp"
-  },
-  {
-    "cond": "تستمر الحملة من 19 أكتوبر إلى 14 ديسمبر 2026، وتبدأ أسعار الجمعة السوداء الكاملة في 9 نوفمبر. عند اختيار مدة 48 شهرًا، يعادل سعر Premium ‏1.99 دولارًا شهريًا (بدفع 95.52 دولارًا مقدمًا)، ثم يتجدد بسعر 10.99 دولارًا شهريًا للمدة نفسها. ويعادل سعر Unlimited ‏2.79 دولارًا شهريًا (بدفع 133.92 دولارًا مقدمًا)، ثم يتجدد بسعر 16.99 دولارًا شهريًا. وترتفع حصص نقاط الذكاء الاصطناعي الترويجية من 250 و500 المعتادة إلى 500 و1,000 على التوالي. ولا حاجة إلى رمز خصم. تأكد من المدة المؤهلة وسعر التجديد عند الدفع؛ فلم يُذكر وقت الانتهاء أو المنطقة الزمنية.",
-    "expires": "2026-12-14",
-    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
-    "title": "Hostinger AI Builder · عرض بسعر مخفّض",
-    "tool": "hostinger-ai-builder"
   },
   {
     "cond": "يمكن للحسابات الجديدة طلب 20 رصيدًا لمرة واحدة بلا بطاقة. قد يعدّل المزوّد الرصيد أو يوقفه وقد ينفد مؤقتًا عند ارتفاع الطلب. لا يوجد موعد انتهاء عام معلن. مخرجات الخطة المجانية للمشاريع الشخصية فقط. لا تمنح الترقية حقوقًا تجارية للمخرجات السابقة.",
@@ -159,13 +166,6 @@
     "src": "https://www.kapwing.com/pricing",
     "title": "Kapwing Free · وصول مجاني",
     "tool": "kapwing"
-  },
-  {
-    "cond": "من 2026-11-17 الساعة 09:00 حتى 2026-12-10 الساعة 09:00 PT (UTC-08:00). خصم تلقائي 40% دون رمز على الحزم الفردية والسنة الأولى للخطط السنوية المؤهلة، ويتجدد بالسعر العادي (Teams بـ 569$/مقعد للسنة الأولى).",
-    "expires": "2026-12-10",
-    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
-    "title": "KitBash3D Cyber Month · عرض بسعر مخفّض",
-    "tool": "kitbash3d"
   },
   {
     "cond": "تسرد صفحة المساعدة الرسمية أصول Cargo المجانية والحزم المجانية على الموقع. تتطلب الحزم الكاملة وتنزيل FBX/OBJ التسجيل وإتمام طلب مجاني. يجوز الاستخدام الشخصي أو التجاري عند دمج الأصول في عمل أكبر يضم قدرًا ملموسًا من المحتوى الجديد. تُحظر إعادة بيعها مستقلة. قد يعدّل المزوّد الوصول المجاني أو ينهيه دون تاريخ ثابت معلن.",
@@ -203,6 +203,13 @@
     "tool": "lovart"
   },
   {
+    "cond": "Standing offer on lumalabs.ai/pricing: Plus $300/yr (vs $360), Pro $900/yr (vs $1,080), Ultra $3,000/yr (vs $3,600) with shared multi-model credits.",
+    "expires": null,
+    "src": "https://lumalabs.ai/pricing",
+    "title": "Luma AI · عرض بسعر مخفّض",
+    "tool": "luma"
+  },
+  {
     "cond": "مستمر؛ حتى 10 مهام في قائمة الانتظار؛ الأصول عامة بموجب CC BY 4.0 (يتطلب الاستخدام التجاري نسب العمل إلى Meshy)",
     "expires": null,
     "src": "https://www.meshy.ai/pricing",
@@ -229,13 +236,6 @@
     "src": "https://narrateai.app/",
     "title": "NarrateAI Free · وصول مجاني",
     "tool": "narrateai"
-  },
-  {
-    "cond": "يذكر المنشور الرسمي خصم 40% على السنة الأولى أو 30% على الشهر الأول من Business حتى 2026-12-14 الساعة 23:59 بتوقيت المحيط الهادئ. يتشارك حتى 60 عضوًا الرصيد بلا رسوم لكل مقعد، مع ميزانيات للأعضاء والمشاريع وصلاحيات حسب الأدوار وترخيص تجاري. تحقّق عند الدفع من السعر النهائي بالدولار والأهلية والضرائب والتجديد وأي رمز خصم. لعرض الجمعة السوداء للحسابات الشخصية المنتهي في 30 نوفمبر شروط مستقلة.",
-    "expires": "2026-12-14",
-    "src": "https://x.com/openart_ai/status/2125357248654520825",
-    "title": "OpenArt Business Cyber Monday · عرض بسعر مخفّض",
-    "tool": "openart"
   },
   {
     "cond": "تتضمن Free ‏60 رصيدًا شهريًا. يمكن للمستخدمين الجدد تجربة Pro مدة 7 أيام دون بطاقة، ثم اختيار خطة مدفوعة أو البقاء على Free. يحمل التصدير المجاني علامة مائية. يحدد الجدول 3 أيام لتصدير MP4 ودقة تصل إلى 1080p للمقاطع. لا يوجد موعد انتهاء عام معلن.",
@@ -285,13 +285,6 @@
     "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
     "title": "Tripo Studio · وصول مجاني",
     "tool": "tripo3d"
-  },
-  {
-    "cond": "توضح الوثائق الرسمية أن الرمز BLACKFRIDAY2026 يمنح خصم 60% على Lifetime Premium حتى 2026-12-15 (بسعر 79.20$ وقت الفحص). ينطبق على Lifetime Premium فقط، وتُحتسب واجهات API والتخزين السحابي بشكل منفصل.",
-    "expires": "2026-12-15",
-    "src": "https://typingmind.com/buy",
-    "title": "TypingMind Lifetime Premium · عرض وصول مدى الحياة",
-    "tool": "typingmind"
   },
   {
     "cond": "10 أرصدة يوميًا، ثم حصة منفصلة قدرها 100 شهريًا. لا تُرحّل الأرصدة. الحد للمقاطع الطويلة ثلاثة يوميًا.",

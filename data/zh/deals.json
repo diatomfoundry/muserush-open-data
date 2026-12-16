@@ -126,18 +126,25 @@
     "tool": "gensong"
   },
   {
+    "cond": "官网常驻年付优惠（未标截止日期）：Creator、Pro、Business 付费档切为年付享立省 2 个月。",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen：Creator / Pro / Business 付费档年付立省 2 个月",
+    "tool": "heygen"
+  },
+  {
+    "cond": "持续开放免费档 $0/月（未标截止日期）：每月 3 条 1 分钟带水印视频，含 Avatar 6、1 个定制数字人、1 个声音克隆与 30+ 语种。",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen 免费档 · 视频额度",
+    "tool": "heygen"
+  },
+  {
     "cond": "Higgsfield MCP 目前提供 72 小时试用，价格为 0 美元，顶级视频、图像和音频模型不限量使用。72 小时从每位用户各自开始试用时计时，没有统一的日历截止日。可随时取消，试用结束前会收到邮件提醒。若未取消，72 小时后账户会自动转为 Higgsfield Ultra，首月优惠 40%（即六折）。原帖未写明 Ultra 的原价及后续续费价格。",
     "expires": null,
     "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
     "title": "Higgsfield MCP：72小时试用0美元，顶级视频/图像/音频模型不限量",
     "tool": "higgsfield-mcp"
-  },
-  {
-    "cond": "活动时间为 2026 年 10 月 19 日至 12 月 14 日，完整黑五价格自 11 月 9 日开始。Premium 选择 48 个月周期时折合每月 1.99 美元（预付 95.52 美元），之后按同周期每月 10.99 美元续费；Unlimited 折合每月 2.79 美元（预付 133.92 美元），之后按每月 16.99 美元续费。活动期间的 AI 积分额度分别由常规的 250 和 500 提高至 500 和 1,000。无需优惠码。结算时请确认适用周期和续费价格；页面未注明截止时刻或时区。",
-    "expires": "2026-12-14",
-    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
-    "title": "Hostinger AI Builder 黑五：48 个月套餐低至 1.5 折，AI 积分加倍",
-    "tool": "hostinger-ai-builder"
   },
   {
     "cond": "新账户可一次性领取 20 积分，无需绑卡。官方可能调整或停止额度，繁忙时也可能暂时用尽；没有统一截止日。免费档产出仅限个人项目，事后升级不会把既有产出转为可商用。",
@@ -159,13 +166,6 @@
     "src": "https://www.kapwing.com/pricing",
     "title": "Kapwing 免费档：10 积分及带水印编辑导出",
     "tool": "kapwing"
-  },
-  {
-    "cond": "活动为2026-11-17 09:00至2026-12-10 09:00（PT，UTC-08:00）。单个Kit及符合条件的年付首年减40%（6折），自动应用、无需优惠码；续费恢复原价，既有购买不追溯调价。新订、无有效订阅的回归用户及符合条件的升级用户可参加，Teams首年为每席569美元。",
-    "expires": "2026-12-10",
-    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
-    "title": "KitBash3D Cyber Month：Kit与符合条件的年付首年减40%（6折）",
-    "tool": "kitbash3d"
   },
   {
     "cond": "官方帮助页列出 Cargo 免费素材和网站免费套件；完整套件及 FBX/OBJ 下载需注册并走免费结算。素材并入包含大量新增内容的更大作品时可个人或商用，不可把免费素材当作独立成品转售；官方可调整或终止免费提供，页面未给固定截止日。",
@@ -203,6 +203,13 @@
     "tool": "lovart"
   },
   {
+    "cond": "官网常驻年付折让：Plus $300/年（原月付折年 $360）、Pro $900/年（原 $1,080）、Ultra $3,000/年（原 $3,600），积分池跨多模型通用。",
+    "expires": null,
+    "src": "https://lumalabs.ai/pricing",
+    "title": "Luma AI：Plus / Pro / Ultra 全档年付立省 16.7%",
+    "tool": "luma"
+  },
+  {
     "cond": "长期有效；队列最多 10 个任务；生成资产按 CC BY 4.0 公开（商用需署名 Meshy）",
     "expires": null,
     "src": "https://www.meshy.ai/pricing",
@@ -229,13 +236,6 @@
     "src": "https://narrateai.app/",
     "title": "NarrateAI 免费档：一次性5分钟，无需信用卡",
     "tool": "narrateai"
-  },
-  {
-    "cond": "官方帖列出Business团队档：年付首年减40%，或月付首月减30%，至2026-12-14 23:59（太平洋时间）。最多60人共享积分池且不按席位收费，另有成员/项目预算控制、角色权限与商用许可。美元实价、结账资格、税费、续费及是否需优惠码未核；与个人账号11月30日结束的黑五活动分开，不混用条款。",
-    "expires": "2026-12-14",
-    "src": "https://x.com/openart_ai/status/2125357248654520825",
-    "title": "OpenArt Business 团队档：年付首期减40%或月付首月减30%，至12-14",
-    "tool": "openart"
   },
   {
     "cond": "Free 免费档每月提供 60 积分。新用户可免绑卡试用 Pro 7 天，之后可选择付费或保留免费档。免费导出带水印，价格表列出 MP4 导出限 3 天，成片最高 1080p。每月免费额度未公布统一截止日。",
@@ -285,13 +285,6 @@
     "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
     "title": "Tripo Studio · 免费权益",
     "tool": "tripo3d"
-  },
-  {
-    "cond": "官方文档明确：优惠码BLACKFRIDAY2026可将终身Premium减60%（4折），有效至2026-12-15；购买页快照显示60%与79.20美元。该码仅适用于Lifetime Premium，未公布截止时刻或时区。模型API与可选云存储另收费，实际结账价以页面为准。",
-    "expires": "2026-12-15",
-    "src": "https://typingmind.com/buy",
-    "title": "TypingMind终身Premium减60%（4折），码BLACKFRIDAY2026至12-15",
-    "tool": "typingmind"
   },
   {
     "cond": "每日先用 10 积分，再从独立的每月 100 积分额度扣除。积分不结转，较长歌曲另限每日 3 首。",

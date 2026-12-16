@@ -1,5 +1,6 @@
 [
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "unverified",
     "free": "unverified",
@@ -19,9 +20,42 @@
       }
     ],
     "rights": [],
-    "src": "https://www.ableton.com/en/shop/live/"
+    "src": "https://www.ableton.com/en/shop/live/",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-29",
+    "commercial": "Plan pricing comes from the English and Chinese official pricing pages; full commercial and ownership terms require checking the official Terms of Service.",
+    "free": "Check ACE Studio’s pricing page for current free or trial access.",
+    "name": "ACE Studio",
+    "plans": [
+      {
+        "name": "Artist (EN)",
+        "price": "$16.58/mo"
+      },
+      {
+        "name": "Artist Pro (ZH)",
+        "price": "$22/mo"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "ACE Studio official pricing: English pricing page Artist $16.58/mo·2500 credits; Chinese pricing page Artist Pro $22/mo·5000 credits. Complementary page evidence (EN/ZH each missing the other tier's USD). Enterprise no fixed public price.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://acestudio.ai/pricing/",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Check the licences of your assets and the terms of the features you use.",
     "free": "Free plan, with Premium trial and a separate education edition",
@@ -40,9 +74,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.adobe.com/express/pricing"
+    "src": "https://www.adobe.com/express/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Check the provider’s terms for the plan and material you use.",
     "free": "Générations gratuites en nombre limité chaque jour selon le modèle, le type de média et la région.",
@@ -54,9 +90,42 @@
       }
     ],
     "rights": [],
-    "src": "https://www.adobe.com/products/firefly/plans.html"
+    "src": "https://www.adobe.com/products/firefly/plans.html",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Paid plans grant ownership and commercial publishing rights per official FAQ; real-person photos require consent.",
+    "free": "No subscription required ($0 base PAYG at $0.60/token)",
+    "name": "aicut AI Music Video",
+    "plans": [
+      {
+        "name": "Free (PAYG)",
+        "price": "$0 ($0.60/token)"
+      },
+      {
+        "name": "Creator",
+        "price": "$19.99/mo ($149.99/yr)"
+      },
+      {
+        "name": "Automate",
+        "price": "$39.99/mo ($299.99/yr)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "Official FAQ states paid-plan outputs belong to the creator for commercial release; performer photos require consent.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.aicut.pro/ai-tools/ai-music-video-generator",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-10-31",
     "commercial": "Free: non-commercial + credit AIVA (copyright AIVA). Standard: copyright AIVA (commercial grant not explicit). Pro: copyright YOU — monetize without restrictions. Verify ToS.",
     "free": "Free Forever €0 — non-commercial; must credit AIVA; 3 downloads/month; ~3 min; MP3 & MIDI",
@@ -95,9 +164,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.aiva.ai/pricing"
+    "src": "https://www.aiva.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "The published pricing cards are explicitly for Anything World for Unity; do not assume they cover the processing API. Terms say processing API via REST or Python requires provider authorization. Product integration or redistribution of processed models requires visible disclosure unless waived in writing; confirm the applicable commercial and output rights before use.",
     "free": "Individual $0/mo — Free for Students & personal; org revenue/funding <$100K last 12 months; 1 seat; Unlimited 3D models & animation",
@@ -128,9 +199,54 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://anything.world/pricing"
+    "src": "https://anything.world/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-28",
+    "commercial": "Audo sells credit packs. Check its terms for commercial use and ownership of your outputs.",
+    "free": "Daily free allowances on most tools (e.g. first 1 min noise removal ×3/day) — exact matrix not fully expanded",
+    "name": "Audo.ai",
+    "plans": [
+      {
+        "name": "Credits (pay-as-you-go)",
+        "price": "1 credit = 1¢ (USD)"
+      },
+      {
+        "name": "Pack 500",
+        "price": "$5 (first purchase only)"
+      },
+      {
+        "name": "Pack 1250",
+        "price": "$10"
+      },
+      {
+        "name": "Pack 3500",
+        "price": "$25"
+      },
+      {
+        "name": "Pack 7500",
+        "price": "$50"
+      },
+      {
+        "name": "Pack 16000",
+        "price": "$100"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official credit packs + 1¢/credit from audo.ai/pricing. Not a generative composer — cleanup/stems/transcribe. Per-tool unit prices not all expanded.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.audo.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-10-29",
     "commercial": "Official pricing verified (listed prices exclude VAT); check official terms for full commercial and ownership rights.",
     "free": "Free 2 hours processed audio/month (incl. Auphonic jingle; free hours do not accumulate)",
@@ -173,9 +289,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://auphonic.com/pricing"
+    "src": "https://auphonic.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-30",
     "commercial": "PRO includes API and SDK access (official docs note API is paid-only); check official terms for full commercial and ownership rights.",
     "free": "Free and lower tiers are not fully detailed on the public pricing page; check official pricing.",
@@ -198,9 +316,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://avaturn.me/pricing"
+    "src": "https://avaturn.me/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-27",
     "commercial": "Listed prices come from the official homepage summary; no standalone pricing page was available to verify full commercial terms.",
     "free": "Free ($0) — 5 free generations per official homepage pricing summary.",
@@ -235,9 +355,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.beatoven.ai/"
+    "src": "https://www.beatoven.ai/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-12",
     "commercial": "The annual Starter, Pro and Premium cards list a commercial license; the two higher tiers say unlimited commercial license.",
     "free": "No free subscription is listed. The pricing page has a Daily Check-in offering up to 33 credits every 7 days; account eligibility is not stated.",
@@ -257,9 +379,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.bimg.ai/pricing"
+    "src": "https://www.bimg.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-25",
     "commercial": "Open Weights self-host tiers have domain/user caps; verify licence table live.",
     "free": "Pay-as-you-go (no seat subscription on API pricing docs)",
@@ -294,9 +418,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://bfl.ai/pricing"
+    "src": "https://bfl.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "Autorisé : Blender est libre pour tout usage sous licence GNU GPL et vos propres créations vous appartiennent ; vérifiez les licences distinctes des extensions et ressources tierces.",
     "free": "Gratuit et open source sous licence GNU GPL",
@@ -315,9 +441,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://www.blender.org/about/license/"
+    "src": "https://www.blender.org/about/license/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-16",
     "commercial": "The pricing page offers creator and team video workflows, but the reviewed EULA covers the application licence and does not establish ownership or commercial-use terms for edited output.",
     "free": "No permanent free plan is listed. The US annual plan has a three-day trial before $69.99/year; its 80 AI credits arrive with the first payment, not during the free trial.",
@@ -341,9 +469,11 @@
       }
     ],
     "rights": [],
-    "src": "https://blitzcutai.com/pricing"
+    "src": "https://blitzcutai.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-26",
     "commercial": "Membership/API prices verified; discount end date not published; full licence scope needs ToS.",
     "free": "Free $0 — create/edit; basic editing; 25 song saves",
@@ -370,9 +500,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://boomy.com/pricing"
+    "src": "https://boomy.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Check the licences of your assets and the terms of the features you use.",
     "free": "Free education access for eligible K–12 teachers and students",
@@ -391,9 +523,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.canva.com/help/about-canva-for-education/"
+    "src": "https://www.canva.com/help/about-canva-for-education/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "Canva plan commercial terms apply; Craft-specific licence not separately verified.",
     "free": "Available to Canva users via Dream Lab; Canva describes it as focused on design workflows and human-made templates.",
@@ -412,9 +546,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.canva.com/newsroom/"
+    "src": "https://www.canva.com/newsroom/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-25",
     "commercial": "Free: non-commercial. Indie: revenue cap. Pro/Teams: commercial (per plans page).",
     "free": "Free $0; .casc export only; non-commercial",
@@ -451,9 +587,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://cascadeur.com/plans"
+    "src": "https://cascadeur.com/plans",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "Not separately detailed on pricing page.",
     "free": "No free plan stated on pricing page",
@@ -476,9 +614,34 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.charisma.ai/pricing"
+    "src": "https://www.charisma.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Commercial terms not listed on /ai-studio; check Cinema8 terms before commercial use.",
+    "free": "Free one-time token allowance, no credit card required",
+    "name": "Cinema8 AI Studio",
+    "plans": [
+      {
+        "name": "Free Trial",
+        "price": "$0 (one-time tokens, no card)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Features and no-card trial verified on cinema8.com/ai-studio; dollar pricing and commercial terms not on checked page.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://cinema8.com/ai-studio",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -490,9 +653,11 @@
       }
     ],
     "rights": [],
-    "src": "https://civitai.com/articles/38808"
+    "src": "https://civitai.com/articles/38808",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Commercial terms are not detailed on the cost calculator; check convai.com/pricing and official terms.",
     "free": "Free $0 / 1,000 credits (Interaction Cost Calculator)",
@@ -527,9 +692,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://credit-calculator.convai.com/"
+    "src": "https://credit-calculator.convai.com/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -541,9 +708,11 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "A Business License covers only eligible tracks linked to an annual-plan payment or a newly bought Studio, Creator or Label pack. Monthly subscriptions, older packs and free credit types are excluded apart from an explicit product exception. The licence covers only the portion Creatune is entitled to license.",
     "free": "Signup provides 15 credits. The pricing FAQ says free creations can be played in full during their 14-day storage period. Terms §9 instead says tracks made solely with free, campaign, gifted or compensation credits play only an approximate first-half preview until a later payment. Both statements are shown because they conflict.",
@@ -570,9 +739,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://creatune.ai/pricing"
+    "src": "https://creatune.ai/pricing",
+    "status": null
   },
   {
+    "available": false,
     "checked": "2026-11-01",
     "commercial": "Discontinued: the former product website is unreachable. Gunderson Dettmer client news (2026-01-27) confirms Common Sense Machines was acquired by Google, and no live commercial terms or price table remain.",
     "free": "",
@@ -586,9 +757,11 @@
         "watermark": "n/a"
       }
     ],
-    "src": "https://www.gunder.com/en/news-insights/client-news/gunderson-dettmer-represents-common-sense-machines-in-acquisition-by-google"
+    "src": "https://www.gunder.com/en/news-insights/client-news/gunderson-dettmer-represents-common-sense-machines-in-acquisition-by-google",
+    "status": "discontinued"
   },
   {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "Consultez les conditions d’utilisation de Cursor et celles des modèles tiers applicables à votre forfait et à votre code.",
     "free": "L’offre Free (0 $/mois) comprend un nombre limité de requêtes Agent et Chat sur les modèles Cursor.",
@@ -611,9 +784,42 @@
         "watermark": "no"
       }
     ],
-    "src": "https://cursor.com/pricing"
+    "src": "https://cursor.com/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-31",
+    "commercial": "The API is pay-as-you-go. Check Decart’s terms for commercial use and ownership.",
+    "free": "New accounts may receive free test credits (docs); no subscription free tier",
+    "name": "Decart",
+    "plans": [
+      {
+        "name": "PAYG Realtime 720p",
+        "price": "$0.02/sec"
+      },
+      {
+        "name": "PAYG Video 720p",
+        "price": "$0.04/sec"
+      },
+      {
+        "name": "PAYG Image",
+        "price": "$0.01–$0.02/image"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Decart bills API use as you go. Oasis is a real-time world model. Commercial use is governed by Decart’s terms.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://docs.platform.decart.ai/getting-started/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-10-26",
     "commercial": "Freemium is restricted to individual hobby projects. Paid tiers include a commercial license per official plan details.",
     "free": "Freemium Free — 25 credits/mo; personal non-commercial (~60s/mo FAQ)",
@@ -654,9 +860,50 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.deepmotion.com/pricing-animate3d"
+    "src": "https://www.deepmotion.com/pricing-animate3d",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-29",
+    "commercial": "Check Descript’s terms for commercial use and ownership of your outputs.",
+    "free": "Free $0",
+    "name": "Descript",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Hobbyist",
+        "price": "$16/person/mo billed annually (monthly ref $24)"
+      },
+      {
+        "name": "Creator",
+        "price": "$24/person/mo billed annually (monthly ref $35)"
+      },
+      {
+        "name": "Business",
+        "price": "$50/person/mo billed annually (monthly ref $65)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Annual billing in USD per person, per month: Free $0, Hobbyist $16, Creator $24, Business $50. Extra seats and top-ups may add to the total.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.descript.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-17",
     "commercial": "The official help page directs creators to the applicable regional and feature terms. Public material does not confirm a commercial grant for any named plan.",
     "free": "An official 2026-11-16 X post offers non-subscribers one month of Motion Studio, but gives no shared expiry, eligible regions or detailed plan terms. The earlier official post separately advertises a bonus capped at 500 videos made with Dreamina Seedance 2.5; eligibility, tiering and stacking remain unclear.",
@@ -676,9 +923,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://dreamina.capcut.com/ai-tool/home/"
+    "src": "https://dreamina.capcut.com/ai-tool/home/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Custom/Enterprise commercial scope not fully restated on public Free card — verify ToS/custom quote.",
     "free": "Free: 10 monthly credits; 15 formats; 25MB max file; 1GB storage; Basic conversion/compression; Basic API & analytics; Email & Slack support; API calls 100; Bandwidth 250MB; PAYG=No",
@@ -701,9 +950,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.echo3d.com/pricing"
+    "src": "https://www.echo3d.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Paid output may be commercial under the applicable terms. Beta output is excluded; attribution follows your agreement.",
     "free": "10 000 crédits/mois (sans licence commerciale)",
@@ -744,9 +995,31 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://elevenlabs.io/pricing"
+    "src": "https://elevenlabs.io/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-13",
+    "commercial": "Confirm your transcript rights under the ElevenLabs terms before using Scribe output commercially.",
+    "free": "API pricing combines plan-hour allowances with usage-based rates. Check the plan for Scribe availability.",
+    "name": "ElevenLabs Scribe v3 / Scribe v3 Live",
+    "plans": [
+      {
+        "name": "Scribe v3 API",
+        "price": "$0.20/hour; keyterm prompting $0.050/hour; transcript editing $0.070/hour"
+      },
+      {
+        "name": "Scribe v3 Live API",
+        "price": "$0.22/hour; keyterm prompting $0.080/hour; keyterm library $0.080/hour; transcript editing $0.120/hour"
+      }
+    ],
+    "rights": [],
+    "src": "https://elevenlabs.io/blog/scribe-v3",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-21",
     "commercial": "Asset use is governed by the licence shown for each purchase and applicable Fab terms; the sale announcement does not change those rights.",
     "free": "Asset prices and any free items vary by publisher; no universal free tier verified.",
@@ -762,9 +1035,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.fab.com/o/news/fab-friday-mega-sale-the-biggest-fab-sale-of-the-year-is-here"
+    "src": "https://www.fab.com/o/news/fab-friday-mega-sale-the-biggest-fab-sale-of-the-year-is-here",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-27",
     "commercial": "fal's terms permit personal and internal business use of the Services and require lawful, non-infringing use of AI features and Output Content. They do not expressly assign ownership of Output Content to the customer; third-party model and material restrictions also apply.",
     "free": "No unconditional free tier is stated on the public pricing page.",
@@ -784,9 +1059,11 @@
       }
     ],
     "rights": [],
-    "src": "https://fal.ai/pricing"
+    "src": "https://fal.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-13",
     "commercial": "The official pricing FAQ says Figma Weave provides full commercial rights and does not train on users' work. Model-specific terms still differ, so its Trust Center should be checked for the chosen model.",
     "free": "Free: $0/month with 150 credits/month, up to 5 workflows, most AI image models, professional editing tools and a commercial licence. Video models, imported models, workflow sharing, custom fonts, tool publishing and workflow history require a paid plan. Free credits do not roll over and the Free plan has no top-ups.",
@@ -814,9 +1091,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.weavy.ai/pricing"
+    "src": "https://www.weavy.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -828,46 +1107,54 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
-    "checked": "2026-11-22",
-    "commercial": "FLORA's official data/IP document says the account holder owns generated outputs and that commercial restrictions do not vary by plan. Inputs remain the user's responsibility, and upstream model/provider conditions still matter. The same document states that uploaded assets, prompts and related metadata are not used for training by FLORA or its infrastructure/model partners.",
-    "free": "Free is a single-seat $0 option with three concurrent projects. It includes canvas/layer editing, export and text/image generation through Techniques. The allowance equals at most $2.50 of model usage, illustrated as roughly 17 Nano Banana 2 images. Starter is required for video and API/MCP.",
-    "name": "FLORA",
+    "available": true,
+    "checked": "2026-10-26",
+    "commercial": "Commercial rights are governed by the Autodesk Flow Studio terms.",
+    "free": "Free $0 / 300 credits/mo; Education free / 2,100 credits (qualified)",
+    "name": "Autodesk Flow Studio",
     "plans": [
       {
         "name": "Free",
         "price": "$0"
       },
       {
-        "name": "Starter",
-        "price": "$18 per seat/month"
+        "name": "Lite",
+        "price": "$10/mo or $7/mo yearly"
+      },
+      {
+        "name": "Standard",
+        "price": "$45/mo or $30/mo yearly"
       },
       {
         "name": "Pro",
-        "price": "$50 per seat/month"
-      },
-      {
-        "name": "Max",
-        "price": "$200 per seat/month"
+        "price": "$95/mo or $64/mo yearly"
       },
       {
         "name": "Enterprise",
+        "price": null
+      },
+      {
+        "name": "Education",
         "price": null
       }
     ],
     "rights": [
       {
-        "commercial": "yes",
-        "ownership": "user",
-        "summary": "The official IP page assigns output rights to the account holder and does not distinguish commercial permission by subscription level. This does not clear input assets or override the chosen model's own conditions.",
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "USD prices are from Autodesk’s published Flow Studio pricing guide.",
         "watermark": "unverified"
       }
     ],
-    "src": "https://flora.ai/pricing"
+    "src": "https://blogs.autodesk.com/media-and-entertainment/2026/09/28/autodesk-flow-studio-pricing-and-subscription-guide/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-25",
     "commercial": "Not fully restated on pricing card — check Flow Music / Google terms.",
     "free": "Free $0; daily top-up; 2 concurrent",
@@ -894,9 +1181,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.flowmusic.app/pricing"
+    "src": "https://www.flowmusic.app/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-10",
     "commercial": "Premium, Plus and Pro list a commercial AI licence; Plus and Pro also list music rights. Input and third-party rights remain the creator’s responsibility.",
     "free": "No free plan is listed on the current pricing page.",
@@ -923,9 +1212,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.freepik.com/pricing"
+    "src": "https://www.freepik.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-26",
     "commercial": "Eligible songs can be commercially used under paid plans. Free-plan listening and public sharing do not include that licence; plan and creation date can affect eligibility.",
     "free": "Registration gives 10 credits, enough for one request returning two song versions, without a card. Eligible regions also have a daily 2-credit claim. Tracks made without payment are visible publicly; downloads, private songs and commercial licensing require payment.",
@@ -948,9 +1239,11 @@
         "watermark": "n/a"
       }
     ],
-    "src": "https://gensong.ai/black-friday"
+    "src": "https://gensong.ai/black-friday",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "API developer commercial terms not reviewed in full.",
     "free": "Freemium 365M tokens / 12 months",
@@ -981,9 +1274,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs"
+    "src": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "L’utilisateur possède les exports, mais le Service ne purge pas les droits footage/music — à clarifier avant publication/monétisation (CGU §4–5). Le marketing « safe to monetize » ≠ droits purgés.",
     "free": "La page des tarifs ne présente pas d’offre gratuite. Le quota d’essai reste à confirmer.",
@@ -1010,18 +1305,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://gomotionai.com/"
+    "src": "https://gomotionai.com/",
+    "status": null
   },
   {
-    "checked": "2026-11-13",
-    "commercial": "Not verified in this announcement. Review current Flow and Google AI terms before commercial use.",
-    "free": "Not verified. The November 12 announcement of five new tools does not state pricing or free access.",
-    "name": "Google Flow",
-    "plans": [],
-    "rights": [],
-    "src": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/"
-  },
-  {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "The China user and paid-service terms do not establish commercial permission for a named output plan.",
     "free": "Not separately stated on subscribe embed",
@@ -1062,9 +1350,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://hailuoai.com/subscribe"
+    "src": "https://hailuoai.com/subscribe",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-27",
     "commercial": "Paid subscriptions include commercial use for eligible content generated and downloaded during the subscription.",
     "free": "One-time free trial credits; videos download with a watermark.",
@@ -1105,9 +1395,107 @@
         "watermark": "no"
       }
     ],
-    "src": "https://hailuoai.video/zh-Intl/subscribe"
+    "src": "https://hailuoai.video/zh-Intl/subscribe",
+    "status": "active"
   },
   {
+    "available": true,
+    "checked": "2026-11-03",
+    "commercial": "Check Hedra’s terms for the commercial rights that cover your project.",
+    "free": "No subscription seats; prepaid API wallet — browse docs free; usage billed from balance",
+    "name": "Hedra",
+    "plans": [
+      {
+        "name": "API prepaid (no seats)",
+        "price": null
+      },
+      {
+        "name": "Video generation",
+        "price": "from 1.22¢/s"
+      },
+      {
+        "name": "Avatar & lip-sync",
+        "price": "from 2.5¢/s"
+      },
+      {
+        "name": "Upscaling",
+        "price": "from 2.14¢/s"
+      },
+      {
+        "name": "Editing & motion transfer",
+        "price": "from 7¢/s"
+      },
+      {
+        "name": "Relight",
+        "price": "from 20¢/s"
+      },
+      {
+        "name": "BG removal",
+        "price": "from 2.25¢/30 frames"
+      },
+      {
+        "name": "Image",
+        "price": "from 0.59¢/gen; from 0.5¢/MP"
+      },
+      {
+        "name": "Audio (speech/VC/music/SFX)",
+        "price": "speech from 5¢/1k chars; VC 16.8¢/min; music 60¢/min; SFX 0.71¢/s; voice cloning free"
+      },
+      {
+        "name": "LLM/VLM",
+        "price": "input from $0.15/1M; cached $0.007/1M; output $0.50/1M"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "API usage is charged against a prepaid balance. Check Hedra’s terms for output rights.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.hedra.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Paid plans permit commercial use per heygen.com/terms; Free plan is personal/non-commercial with watermark.",
+    "free": "Ongoing Free $0/mo — 3 watermarked 1-min videos/mo, Avatar 6, 1 Custom Avatar, 1 Voice Clone, 30+ languages",
+    "name": "HeyGen",
+    "plans": [
+      {
+        "name": "Creator",
+        "price": "$29/mo ($24 yearly)"
+      },
+      {
+        "name": "Pro",
+        "price": "$49/mo+"
+      },
+      {
+        "name": "Business",
+        "price": "$149/mo + $20/seat"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "user",
+        "summary": "Free-plan output: personal, non-commercial and internal evaluation only; watermarked. Upgrading later does not license videos made on Free.",
+        "watermark": "yes"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "Paid plans: HeyGen does not restrict commercial use of your output.",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.heygen.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-18",
     "commercial": "unverified",
     "free": "unverified",
@@ -1123,9 +1511,11 @@
       }
     ],
     "rights": [],
-    "src": "https://higgsfield.ai/short-drama-intro"
+    "src": "https://higgsfield.ai/short-drama-intro",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-21",
     "commercial": "unverified: output and third-party software or LoRA rights depend on their own terms.",
     "free": "unverified",
@@ -1137,9 +1527,11 @@
       }
     ],
     "rights": [],
-    "src": "https://higgsfield.ai/gpu"
+    "src": "https://higgsfield.ai/gpu",
+    "status": null
   },
   {
+    "available": false,
     "checked": "2026-11-13",
     "commercial": "The public product page and launch post do not state feature-specific commercial or output-rights terms.",
     "free": "",
@@ -1163,9 +1555,11 @@
       }
     ],
     "rights": [],
-    "src": "https://higgsfield.ai/ai/video?model=seedance_2_5_flash"
+    "src": "https://higgsfield.ai/ai/video?model=seedance_2_5_flash",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-15",
     "commercial": "Hostinger says an AI-built site can be edited, monetized or sold without a special restriction merely because AI generated it. The creator remains responsible for the content and business assets used in the site.",
     "free": "No no-cost subscription is shown; purchases have a 30-day refund window",
@@ -1192,9 +1586,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.hostinger.com/ai-website-builder"
+    "src": "https://www.hostinger.com/ai-website-builder",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-01",
     "commercial": "Business includes a ChatAvatar commercial license (per pricing FAQ); check official terms for Creator/Free output ownership. API access requires Business or higher.",
     "free": "Free $0; Direct credits $1.5/credit",
@@ -1231,9 +1627,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://hyper3d.ai/pricing"
+    "src": "https://hyper3d.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-27",
     "commercial": "Paid-plan output may be used in advertising, client work and products for sale, while free-level output is personal-only. Audio One is restricted to personal use regardless of plan. Paid Lyria 2 and Eleven Music output can appear in films and social posts but cannot be released as a standalone track. Users own their uploads and results, and Hyperdream does not train on them.",
     "free": "New accounts receive 20 credits once without a payment card. The allowance may be changed, withdrawn or unavailable during heavy demand. Free-tier output is restricted to personal projects; paid-plan trials are not offered.",
@@ -1278,9 +1676,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.hyperdream.co/pricing"
+    "src": "https://www.hyperdream.co/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-16",
     "commercial": "Ideogram permits commercial image use; this does not confer rights in third-party material.",
     "free": "Eligible Google, Apple or Microsoft sign-ins receive a variable weekly credit allocation.",
@@ -1311,18 +1711,22 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://ideogram.ai/pricing"
+    "src": "https://ideogram.ai/pricing",
+    "status": null
   },
   {
+    "available": false,
     "checked": "2026-11-28",
     "commercial": "For older outputs, consult the terms of the Google product used to generate them.",
     "free": "",
     "name": "Imagen",
     "plans": [],
     "rights": [],
-    "src": "https://aistudio.google.com/docs/imagen"
+    "src": "https://aistudio.google.com/docs/imagen",
+    "status": "discontinued"
   },
   {
+    "available": true,
     "checked": "2026-11-01",
     "commercial": "Pricing page states commercial license on on-demand TTS/STT units; verify ToS for subscription tiers.",
     "free": "On-Demand $0 pay-as-you-go (limited evaluation context on page)",
@@ -1373,9 +1777,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://inworld.ai/pricing"
+    "src": "https://inworld.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "No plan-specific commercial permission was established from the public terms.",
     "free": "Free-tier limits are not fully listed on the membership page; check the official app for current credits.",
@@ -1412,9 +1818,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://jimeng.jianying.com/"
+    "src": "https://jimeng.jianying.com/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -1426,9 +1834,11 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Enterprise and custom quotes only; confirm commercial rights in your contract and official terms.",
     "free": "No free trial or free credits (per FAQ); self-serve plans are currently closed.",
@@ -1447,9 +1857,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://docs.kaedim3d.com/welcome/get-started"
+    "src": "https://docs.kaedim3d.com/welcome/get-started",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-27",
     "commercial": "unverified",
     "free": "Free $0 with 10 credits, watermarked exports up to four minutes at 720p, a 30-minute monthly export cap and 5 GB storage. Free projects are retained for three days.",
@@ -1473,9 +1885,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.kapwing.com/pricing"
+    "src": "https://www.kapwing.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Usage rights depend on the plan and source material.",
     "free": "",
@@ -1494,9 +1908,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.kavel.ai/blog/ai-black-friday-deals"
+    "src": "https://www.kavel.ai/blog/ai-black-friday-deals",
+    "status": "active"
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Commercial work is covered by the listed paid subscriptions and perpetual licences, but the required tier depends on organisation size. Subscription assets can enter new projects only while the plan remains active; finished projects stay usable. Standalone asset redistribution and model training are prohibited.",
     "free": "Free assets and free Kits are available with an account; they can enter personal or commercial Larger Works with substantial added content",
@@ -1529,9 +1945,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://kitbash3d.com/pages/pricing"
+    "src": "https://kitbash3d.com/pages/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "Not stated on pricing page; ToS not reviewed in full.",
     "free": "15 conversion minutes/mo; 0 voice slots; 0 download minutes",
@@ -1558,9 +1976,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.kits.ai/pricing"
+    "src": "https://www.kits.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-03",
     "commercial": "Commercial use is confirmed for named paid consumer memberships. Use depends on the service and the membership in force when output was generated.",
     "free": "Basic is free and has no monthly credits. Free output is for non-commercial use.",
@@ -1611,9 +2031,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide?tab=all"
+    "src": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide?tab=all",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-16",
     "commercial": "Krea lists Basic, Pro, Max, Business and Enterprise as commercial-use plans.",
     "free": "100 unités de calcul/jour",
@@ -1650,9 +2072,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.krea.ai/pricing"
+    "src": "https://www.krea.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "A free workspace lists 110 one-time credits when sign-up and Discord steps are completed. It also includes Kiryu Lite with 15 daily messages, five monthly images using Seedream 4.5 and five marked 1080p editor exports per month; the official sale guide says no card is needed.",
@@ -1680,9 +2104,62 @@
       }
     ],
     "rights": [],
-    "src": "https://kreatorflow.ai/pricing"
+    "src": "https://kreatorflow.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-28",
+    "commercial": "Check the Krikey terms for the commercial rights that apply to your plan. The pricing page mentions an education offer at $5.99. Check its eligibility and billing terms before subscribing.",
+    "free": "Free $0/person/mo — 20 One-time Credits",
+    "name": "Krikey AI",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0/person/monthly"
+      },
+      {
+        "name": "Pro",
+        "price": "$15/person/monthly"
+      },
+      {
+        "name": "Teams",
+        "price": "$10/person/monthly (Compare shows $30 / 3 people min)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      },
+      {
+        "name": "Day Pass",
+        "price": "$1.5 one-time"
+      },
+      {
+        "name": "Week Pass",
+        "price": "$6 one-time"
+      },
+      {
+        "name": "Month Pass",
+        "price": "$18 one-time"
+      },
+      {
+        "name": "Year Pass",
+        "price": "$165 one-time"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official USD plans from krikey.ai/pricing. EDU/annual discounted stickers not fully expanded.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.krikey.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Usage rights depend on the plan and source material.",
     "free": "",
@@ -1701,9 +2178,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://kuca.ai/early-black-friday"
+    "src": "https://kuca.ai/early-black-friday",
+    "status": "active"
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Stem/vocal separation pricing verified; commercial/ToS not fully expanded. Check official terms before commercial use.",
     "free": "Starter Always free — Relaxed Queue 10 minutes",
@@ -1742,9 +2221,42 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.lalal.ai/pricing/"
+    "src": "https://www.lalal.ai/pricing/",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-29",
+    "commercial": "Layer subscriptions include compute units. Layer provides MCP, CLI and SDK access. Check the service terms for commercial use and ownership.",
+    "free": "No free self-serve plan listed; subscriptions begin at $10/mo for 300 Creative Units",
+    "name": "Layer",
+    "plans": [
+      {
+        "name": "Subscription (usage-based)",
+        "price": "$10/month for 300 Creative Units"
+      },
+      {
+        "name": "CU Packs (standalone)",
+        "price": null
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official Layer pricing: Usage-Based AI for Game Studios. Subscriptions begin at $10/month for 300 Creative Units, increasing by $60 per 1,000 CUs; $0 per seat; up to 10% CU rollover. CU Pack public USD unit table not fully expanded.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.layer.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -1756,9 +2268,11 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-31",
     "commercial": "FAQ: paying subscribers keep ownership and copyright. For Free-plan outputs, Leonardo retains the rights and users have a nonexclusive licence for commercial use. Check official terms before commercial use.",
     "free": "Free — 150 Fast Tokens/day; Auto Only; public creations",
@@ -1803,9 +2317,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://leonardo.ai/pricing"
+    "src": "https://leonardo.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-14",
     "commercial": "Conditional. Code may be used commercially under Apache-2.0. For LivLiv's own featured characters (all except Kujira, Kujira Q and Pen), personal creator livestreams and videos remain non-commercial even when monetised through advertising revenue, tips or membership income; other commercial use needs separate permission; and these characters may not be used to train or fine-tune AI or to generate other characters. Kujira and Kujira Q do not take that income exception or the extra AI ban: they are CC BY-NC-SA 4.0 only. Pen explicitly grants no rights. User-supplied VRM/PNGTuber/LivLiv assets retain their own terms.",
     "free": "Player code is Apache-2.0. The repository also contains 25 featured characters, but they are not covered by Apache-2.0. For LivLiv's own featured characters (all except Kujira, Kujira Q and Pen), personal creator livestreams and videos remain non-commercial even when they earn advertising revenue, tips or membership income, and these characters may not be used to train or fine-tune AI or to generate other characters; they may be used non-commercially (including personal livestreams and videos, demos, learning, testing, research and open-source projects) with credit. Kujira and Kujira Q are not under the featured-character licence: they are CC BY-NC-SA 4.0 only, so that licence's own terms apply. Pen explicitly grants no rights.",
@@ -1821,9 +2337,11 @@
       }
     ],
     "rights": [],
-    "src": "https://github.com/livliv-dev/player"
+    "src": "https://github.com/livliv-dev/player",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "Free : non commercial. Personal/Pro : commercial dans le périmètre License. Loudly conserve le copyright ; droits commerciaux selon le plan ; Distro 100 % streaming.",
     "free": "Non commercial limité ; 1 téléchargement/jour ; Basic MP3 ; Basic License (1 canal social)",
@@ -1852,9 +2370,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.loudly.com/music/pricing"
+    "src": "https://www.loudly.com/music/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "Les offres payantes (Starter, Basic, Pro, Ultimate) incluent une licence commerciale sur la page tarifs, et l’art. 5.2(b) des CGU cède la propriété des rendus à l’utilisateur ; vérifiez les conditions de l’offre Free avant tout usage commercial.",
     "free": "100 crédits renouvelés chaque jour sur le canevas web Lovart",
@@ -1895,9 +2415,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://www.lovart.ai/pricing"
+    "src": "https://www.lovart.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-14",
     "commercial": "Free and Lite are for personal projects. Standard, Pro and Enterprise include commercial usage for business, sponsored or paid work; inputs and third-party model terms still need separate clearance.",
     "free": "Free: $0 forever, 800 one-time credits, image/video generation and node-based Flows; personal projects only.",
@@ -1921,9 +2443,125 @@
       }
     ],
     "rights": [],
-    "src": "https://ltx.studio/pricing"
+    "src": "https://ltx.studio/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-03",
+    "commercial": "Check Ludo.ai’s terms for commercial use and ownership of AI outputs.",
+    "free": "Indie excludes API, MCP and CLI access. Check the pricing page for current trial eligibility and allowance.",
+    "name": "Ludo.ai",
+    "plans": [
+      {
+        "name": "Indie",
+        "price": "$15/mo billed annually ($180/yr)"
+      },
+      {
+        "name": "Pro",
+        "price": "$35/mo annual ($420/yr) · developers also list $50/mo"
+      },
+      {
+        "name": "Studio",
+        "price": "$300/mo annual ($3600/yr) · developers also list $350/mo"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "ToS §3 permits commercial use of service materials without explicitly defining AI output IP ownership.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://ludo.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Paid plans starting with Plus permit commercial projects.",
+    "free": "No free plan (paid plans start at Plus $30/mo)",
+    "name": "Luma",
+    "plans": [
+      {
+        "name": "Plus",
+        "price": "$30/mo ($25/mo yearly)"
+      },
+      {
+        "name": "Pro",
+        "price": "$90/mo ($75/mo yearly)"
+      },
+      {
+        "name": "Ultra",
+        "price": "$300/mo ($250/mo yearly)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "unverified",
+        "summary": "Legacy free-plan generations (plan no longer offered on lumalabs.ai/pricing as of 2026-12-05): personal, non-commercial use only with watermark; upgrading later does not retroactively license earlier free outputs.",
+        "watermark": "yes"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Commercial use from Plus, no watermark; rights stay for content generated while subscribed.",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://lumalabs.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-10-31",
+    "commercial": "Individual Plus, Pro and Ultra list commercial use. Check Luma’s terms for ownership of resulting work.",
+    "free": "Individual plans start at Plus; free or lower tiers are not listed on the pricing page.",
+    "name": "Luma Agents",
+    "plans": [
+      {
+        "name": "Plus",
+        "price": "$30/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$90/month"
+      },
+      {
+        "name": "Ultra",
+        "price": "$300/month"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Individual Plus, Pro and Ultra list commercial use. Luma’s terms govern ownership.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://lumalabs.ai/dream-machine/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-11-13",
+    "commercial": "Before commercial release, clear the character likeness and original footage rights and check Luma’s terms for output use.",
+    "free": "The feature page does not state a free allowance, plan gate or credit cost.",
+    "name": "Luma Character Swap & Insert",
+    "plans": [],
+    "rights": [],
+    "src": "https://app.lumalabs.ai/solutions/character-swap-plugin",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-10-21",
     "commercial": "Usage selon les conditions de l'API Gemini.",
     "free": "Indisponible en offre gratuite",
@@ -1946,9 +2584,11 @@
         "watermark": "invisible"
       }
     ],
-    "src": "https://ai.google.dev/gemini-api/docs/pricing"
+    "src": "https://ai.google.dev/gemini-api/docs/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "The displayed paid plans include commercial AI licensing; Plus and Pro also list music rights. Asset-, model- and output-specific terms still apply.",
     "free": "unverified",
@@ -1968,9 +2608,11 @@
       }
     ],
     "rights": [],
-    "src": "https://magnific.com/pricing"
+    "src": "https://magnific.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-27",
     "commercial": "Official pricing page describes browser-based text-to-3D for concept and prototype exploration. Account offer: 250 credits; usage and offers may change. Output ownership, redistribution, commercial terms and checkout must be checked before release. Quest app store pricing was not checked.",
     "free": "Special Launch Offer: create account → 250 Credits FREE",
@@ -2001,9 +2643,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://masterpiecex.com/pricing"
+    "src": "https://masterpiecex.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Pro and Max include commercial usage; Starter is limited to personal projects.",
     "free": "No free subscription is listed; Starter begins at $9/month.",
@@ -2023,9 +2667,11 @@
       }
     ],
     "rights": [],
-    "src": "https://melies.co/pricing"
+    "src": "https://melies.co/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "Paid plans: private customer-owned assets (resale per FAQ). Free: CC BY 4.0 (commercial with Meshy attribution).",
     "free": "Free $0 / 100 credits/month; CC BY 4.0 public; no credit card",
@@ -2070,9 +2716,46 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.meshy.ai/pricing"
+    "src": "https://www.meshy.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-12-04",
+    "commercial": "Conditions commerciales générales sur toutes les offres ; les entreprises de plus d'1 M$ de CA annuel doivent prendre Pro ou Mega.",
+    "free": "Pas d'offre gratuite (abonnements uniquement)",
+    "name": "Midjourney",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$10/mo ($8 yearly)"
+      },
+      {
+        "name": "Standard",
+        "price": "$30/mo ($24 yearly)"
+      },
+      {
+        "name": "Pro",
+        "price": "$60/mo ($48 yearly)"
+      },
+      {
+        "name": "Mega",
+        "price": "$120/mo ($96 yearly)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "user",
+        "summary": "No free plan. Every paid plan allows commercial use; a company earning over $1M a year needs Pro or Mega.",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-13",
     "commercial": "Conditional. The Community License excludes the EU, UK, South Korea and US. Separate prior written authorisation is required for hosted services or when annualized revenue exceeds USD 1M. Commercial products must display MiniMax-H3-Image. MiniMax asserts no rights over what you generate, though the licence restrictions on use still apply.",
     "free": "Weights are downloadable under the MiniMax-H3-Image Community License. API and fal usage are pay-per-use; no unconditional hosted free tier is verified.",
@@ -2099,9 +2782,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+    "src": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-29",
     "commercial": "Eligible personal Adobe IDs may use characters and animations commercially under Adobe’s published terms.",
     "free": "Free for eligible personal Adobe IDs (Enterprise IDs, Federated IDs and China country code accounts are excluded).",
@@ -2120,9 +2805,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html"
+    "src": "https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -2134,9 +2821,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.mootion.com/"
+    "src": "https://www.mootion.com/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-10",
     "commercial": "The paid-plan comparison lists commercial use. The free plan is presented for playing around and does not show that marker.",
     "free": "Free $0 — up to 20 credits, 1 user, limited models and Workflows.",
@@ -2179,9 +2868,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://morphic.com/pricing"
+    "src": "https://morphic.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-28",
     "commercial": "Move One pricing is taken from the official knowledge base; check official terms for full commercial and ownership rights.",
     "free": "Free — one-time 30 credits (do not expire); record up to 30s",
@@ -2220,9 +2911,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://docs.move.ai/knowledge/move-one-pricing"
+    "src": "https://docs.move.ai/knowledge/move-one-pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-24",
     "commercial": "Creator: non-commercial. Pro/Ultra: commercial with standalone DSP/Content ID/stock bans per page.",
     "free": "Ambassador Free non-commercial (25 gen/mo, 5 downloads/mo, etc.)",
@@ -2255,9 +2948,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://mubert.com/pricing"
+    "src": "https://mubert.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-23",
     "commercial": "Non précisé sur la page tarifs API.",
     "free": "$10 FREE for API calls, no card",
@@ -2292,9 +2987,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://murf.ai/pricing"
+    "src": "https://murf.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Commercial-use and output-ownership terms have not been reverified; no new rights claim is made.",
     "free": "5 minutes once, with a small watermark; no card required",
@@ -2318,9 +3015,11 @@
       }
     ],
     "rights": [],
-    "src": "https://narrateai.app/"
+    "src": "https://narrateai.app/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-22",
     "commercial": "The official pricing FAQ assigns completed videos to their creators and permits publication, monetisation, distribution and client assignments. Neural Frames claims no rights in those finished works. Users must independently hold rights to uploaded music, images and footage.",
     "free": "No free plan appears on the current official pricing page. Failed generations do not consume credits.",
@@ -2347,9 +3046,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.neuralframes.com/pricing"
+    "src": "https://www.neuralframes.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -2361,9 +3062,11 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "unverified",
     "free": "unverified",
@@ -2383,9 +3086,11 @@
       }
     ],
     "rights": [],
-    "src": "https://oakgen.ai/pricing?plan=lifetime&source=lifetime_banner"
+    "src": "https://oakgen.ai/pricing?plan=lifetime&source=lifetime_banner",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-16",
     "commercial": "unverified",
     "free": "OpenAI says Images 2.6 is included with every ChatGPT and Codex subscription tier across desktop computers, phones and browser sessions. A free allowance and API credit terms were not numerically verified.",
@@ -2401,42 +3106,11 @@
       }
     ],
     "rights": [],
-    "src": "https://openai.com/index/introducing-images-2-6/"
+    "src": "https://openai.com/index/introducing-images-2-6/",
+    "status": null
   },
   {
-    "checked": "2026-11-26",
-    "commercial": "Section 4.1 lets every tier use its own generated results non-commercially, and Plus or higher tiers use them commercially, subject to the terms and law; OpenArt claims no ownership or copyright in those results. Separately, section 5.4 allows inputs and resulting outputs to be shared with AI technology partners only for the section 5.3 purposes: running the service plus content labelling, classification and moderation. That sharing permission is not a general licence to improve the service.",
-    "free": "New accounts receive 40 credits without supplying a card. Free output may carry a watermark; commercial usage begins at Plus.",
-    "name": "OpenArt",
-    "plans": [
-      {
-        "name": "Starter",
-        "price": "US$126 for one seat, first year, annual billing; regular list US$14/month equivalent with annual billing"
-      },
-      {
-        "name": "Plus",
-        "price": "US$286 for one seat, first year, annual billing; regular list US$34/month equivalent with annual billing"
-      },
-      {
-        "name": "Pro",
-        "price": "US$437 for one seat, first year, annual billing; regular list US$56/month equivalent with annual billing"
-      },
-      {
-        "name": "Wonder",
-        "price": "US$1,728 for one seat, first year, annual billing; regular list US$240/month equivalent with annual billing"
-      }
-    ],
-    "rights": [
-      {
-        "commercial": "yes",
-        "ownership": "unverified",
-        "summary": "Commercial use applies from the Plus level upward, subject to the terms and applicable law. Free-plan output may carry a visible watermark; paid-plan output is listed as watermark-free.",
-        "watermark": "free_only"
-      }
-    ],
-    "src": "https://openart.ai/pricing"
-  },
-  {
+    "available": true,
     "checked": "2026-11-11",
     "commercial": "The pricing page describes plans and export features but does not provide a clear commercial-use grant.",
     "free": "Free $0: 60 credits/month, up to 1080p rendered clips, auto reframe, AI captions with emoji and keyword highlighter; watermark included and no editing.",
@@ -2460,9 +3134,46 @@
       }
     ],
     "rights": [],
-    "src": "https://www.opus.pro/pricing"
+    "src": "https://www.opus.pro/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-24",
+    "commercial": "Check Photoroom’s terms for the commercial rights of the plan you use.",
+    "free": "Check the official website for current free-tier limits.",
+    "name": "Photoroom",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "$7.50 US/mo billed annually"
+      },
+      {
+        "name": "Max",
+        "price": "$20.99 US/mo billed annually"
+      },
+      {
+        "name": "Ultra",
+        "price": "$82.50 US/mo billed annually"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official French pricing page lists annual USD pricing for Pro, Max and Ultra; confirm commercial terms in official Terms of Service.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.photoroom.com/",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "Basic has no commercial licence. Lite includes limited rights; Standard adds a full licence; Pro includes extension rights; Elite is described as business-level. Rights in other users’ public creations are not granted, and lawful input use remains the creator’s responsibility.",
     "free": "A free account can explore the studio and receives a welcome offer. The current pricing page does not specify a fixed number of welcome credits.",
@@ -2497,9 +3208,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://www.piclumen.com/pricing"
+    "src": "https://www.piclumen.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Commercial-use and output-ownership terms have not been reverified; no new rights claim is made.",
     "free": "The public feature comparison is available, but no unconditional free-generation allowance has been verified.",
@@ -2511,9 +3224,11 @@
       }
     ],
     "rights": [],
-    "src": "https://picsart.com/pricing"
+    "src": "https://picsart.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-03",
     "commercial": "Starter, Creator and Fancy include a commercial licence; Free excludes it.",
     "free": "Free $0 — Pay as you go / packs; no included monthly credits; no commercial license",
@@ -2554,18 +3269,22 @@
         "watermark": "no"
       }
     ],
-    "src": "https://pika.art/pricing"
+    "src": "https://pika.art/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-27",
     "commercial": "See PixAI terms; not confirmed on the pricing page.",
     "free": "See pixai.art plans",
     "name": "PixAI",
     "plans": [],
     "rights": [],
-    "src": "https://pixai.art/"
+    "src": "https://pixai.art/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "The public pricing page does not state commercial-use rights.",
     "free": "No free plan is shown. All four plans are paid; Starter generations are public, and daily free generations begin with Hobby.",
@@ -2589,9 +3308,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.pixara.ai/pricing"
+    "src": "https://www.pixara.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-16",
     "commercial": "Customers may embed properly licensed design assets in their own or client websites. Creators keep rights to their pre-existing material. AI results and outside assets still follow legal requirements and the relevant provider's conditions.",
     "free": "Free costs $0 with no signup or licence requirement and covers core WordPress/Gutenberg tasks. A separate Pro evaluation lasts seven days and does not require payment details or create an automatic charge.",
@@ -2618,18 +3339,115 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://pixflow.dev/pricing"
+    "src": "https://pixflow.dev/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
     "name": "PixVerse",
     "plans": [],
     "rights": [],
-    "src": "https://pixverse.ai/"
+    "src": "https://pixverse.ai/",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-03",
+    "commercial": "Check Plask’s terms for commercial use of your motion-capture exports.",
+    "free": "Free — 15 seconds mocap daily; Full Body & Hand; Multi-person; 1 GB; FBX/GLB/BVH",
+    "name": "Plask",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Standard",
+        "price": "$18/month billed annually"
+      },
+      {
+        "name": "Pro",
+        "price": "$50/month billed annually"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Prices shown are monthly equivalents when billed annually.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.plask.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Commercial terms not stated on the Agent overview pages checked; confirm on official Terms before commercial use.",
+    "free": "20 bonus credits to try Pollo MCP / multi-scene agent",
+    "name": "Pollo Agent & Pollo MCP",
+    "plans": [
+      {
+        "name": "Pollo MCP",
+        "price": "From $12/mo (Pollo MCP comparison page)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Commercial terms and Pollo Agent standalone tier pricing were not listed on the pages checked.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://pollo.ai/agent",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-10-29",
+    "commercial": "Polycam’s API requires Enterprise and the API add-on. Confirm commercial and output rights in the terms for your plan.",
+    "free": "Free $0 — Limited space/object/AI captures; GLTF exports; Public link sharing",
+    "name": "Polycam",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Basic",
+        "price": "$150/year ($12.50/mo equiv) or $30/month"
+      },
+      {
+        "name": "Business",
+        "price": "$400/year per user ($33/mo equiv, annual)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "$1200/year per user; minimum 3 users"
+      },
+      {
+        "name": "Pro (Legacy)",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official Polycam USD plans from poly.cam/pricing. Free $0; Basic $150/yr or $30/mo; Business $400/user/yr; Enterprise $1200/user/yr (min 3). Pro→Legacy. API = Enterprise Feature + api add-on.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://poly.cam/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-14",
     "commercial": "Yes, within the chosen licence. Downloaded assets may be used and modified in personal and commercial projects. Free mesh files offer a choice between CC BY 4.0 with credit and the Polyfork licence without attribution but with redistribution limits. ES modules and HD editions are Polyfork-licence only.",
     "free": "The current official catalogue lists 3,293 free low-poly models and 32 themed kits. Free meshes and ES modules can be loaded from the CDN without an account or API key. Mesh downloads need no account; source-module, zip and whole-kit downloads ask for a free account.",
@@ -2649,9 +3467,11 @@
       }
     ],
     "rights": [],
-    "src": "https://github.com/lucas-martinic/polyfork-catalog"
+    "src": "https://github.com/lucas-martinic/polyfork-catalog",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Usage rights depend on the plan and source material.",
     "free": "",
@@ -2670,9 +3490,38 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://postnitro.ai/black-friday-deals"
+    "src": "https://postnitro.ai/black-friday-deals",
+    "status": "active"
   },
   {
+    "available": true,
+    "checked": "2026-10-29",
+    "commercial": "A free plan and an Enterprise inquiry are available. Check Promethean AI’s terms for commercial use.",
+    "free": "Free public version — AI asset management platform for individuals; palettes; some AI functionality (download-public)",
+    "name": "Promethean AI",
+    "plans": [
+      {
+        "name": "Free (public)",
+        "price": "$0 (no public paid self-serve USD table)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Promethean AI official pricing shows Free public version + Enterprise application only. NO qualified public USD self-serve price table.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.prometheanai.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-19",
     "commercial": "Usage rights depend on the plan and source material.",
     "free": "Free includes two runs per day of each line-editing report on up to 500 words, plus daily quotas for Rephrase and Sparks.",
@@ -2699,9 +3548,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://prowritingaid.com/black-friday-deals-for-writers"
+    "src": "https://prowritingaid.com/black-friday-deals-for-writers",
+    "status": "active"
   },
   {
+    "available": false,
     "checked": "2026-10-28",
     "commercial": "The service ended January 31, 2026.",
     "free": "",
@@ -2715,9 +3566,11 @@
         "watermark": "n/a"
       }
     ],
-    "src": "https://web.archive.org/web/20260317120214/https://readyplayer.me/"
+    "src": "https://web.archive.org/web/20260317120214/https://readyplayer.me/",
+    "status": "discontinued"
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -2729,9 +3582,11 @@
       }
     ],
     "rights": [],
-    "src": "https://appsumo.com/black-friday/"
+    "src": "https://appsumo.com/black-friday/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Official docs note paid plans include private images and commercial rights; confirm details in the official Terms of Service.",
     "free": "Free credits are available. Check your account for the current allowance and usage rights.",
@@ -2758,9 +3613,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.recraft.ai/docs/plans-and-billing/paid-plans"
+    "src": "https://www.recraft.ai/docs/plans-and-billing/paid-plans",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "Every listed plan includes a full commercial licence for paid client work and marketing. Rendair says files and visuals stay private and it does not train its own models on them.",
     "free": "No free subscription, but a free trial of 20 credits is offered with no credit card or plug-in needed. On paid plans text-to-image is unlimited and does not spend credits.",
@@ -2784,9 +3641,38 @@
       }
     ],
     "rights": [],
-    "src": "https://rendair.ai/pricing"
+    "src": "https://rendair.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Paid plans include watermark-free HD export and a commercial license to publish and monetize.",
+    "free": "Free to start (watermarked export)",
+    "name": "Renderforest Music Video Maker",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Paid plans",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Official music video maker page states paid plans grant watermark-free HD export and commercial monetization license.",
+        "watermark": "no"
+      }
+    ],
+    "src": "https://www.renderforest.com/music-video-maker",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-21",
     "commercial": "unverified",
     "free": "unverified",
@@ -2798,9 +3684,11 @@
       }
     ],
     "rights": [],
-    "src": "https://replit.com/missions"
+    "src": "https://replit.com/missions",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-27",
     "commercial": "Official pricing page says Motion Library animations can be used in commercial projects; this does not establish rights for all Studio outputs, third-party footage or all assets. Starter supports FBX export and limited Vision AI. Enterprise amounts on page are starting prices, not confirmed fixed charges.",
     "free": "Starter free forever — Record & export mocap; clean-up filters; Export .FBX; Vision AI 30s/month; Text-to-motion Unlimited; Studio imports 5/month; Cloud storage 1 month",
@@ -2835,51 +3723,90 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.rokoko.com/pricing"
+    "src": "https://www.rokoko.com/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-10-30",
+    "commercial": "Commercial rights start at 10x Dev. Pro adds code downloads and Windows exports. Check the terms for ownership of your outputs.",
+    "free": "Free — 8000 credits/week (eligible regions)",
+    "name": "Rosebud",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "10x Dev",
+        "price": "$30/month"
+      },
+      {
+        "name": "Pro",
+        "price": "$50/month"
+      },
+      {
+        "name": "Scale",
+        "price": "$100/month"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Rosebud Free: 8000 credits/week (eligible regions). Commercial rights not claimed on Free — commercial starts at 10x Dev.",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Official Rosebud: 10x Dev $30/mo·300k credits + commercial rights; Pro $50/mo·1M + code download + Windows export; Scale $100/mo·2M + enterprise hosting. Commercial from 10x.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://rosebud.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-28",
     "commercial": "Commercial-use terms have not been verified by membership tier. Check RunningHub’s terms and the licences for the workflow, models and inputs used.",
     "free": "",
     "name": "RunningHub",
     "plans": [],
     "rights": [],
-    "src": "https://www.runninghub.ai/"
+    "src": "https://www.runninghub.ai/",
+    "status": null
   },
   {
-    "checked": "2026-11-03",
-    "commercial": "Runway permits commercial uses, including festival submissions; supplied materials still need the necessary permissions.",
-    "free": "Free — one-time 125 credits (do not expire)",
-    "name": "Runway",
+    "available": true,
+    "checked": "2026-11-13",
+    "commercial": "Check both Runway and Tripo terms before using generated or uploaded models commercially, and clear rights to any input assets.",
+    "free": "The official launch post does not state a free allowance, eligible plans or 3D credit consumption.",
+    "name": "Runway 3D with Tripo H3.1",
+    "plans": [],
+    "rights": [],
+    "src": "https://x.com/runwayml/status/2120883301833400668",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-11-13",
+    "commercial": "For commercial exports, check Runway’s terms and obtain the necessary rights to any third-party inputs.",
+    "free": "Runway Free lists 125 one-time credits, but the public Sightline app does not state whether Sightline is included or how many credits it consumes.",
+    "name": "Runway Sightline",
     "plans": [
       {
-        "name": "Standard",
-        "price": "$15/month; $12/month equivalent billed annually; 625 credits/month; 7,500 credits/year"
-      },
-      {
-        "name": "Pro",
-        "price": "$28/mo yearly display (list $35); 2,250 credits/mo · 27,000/yr"
-      },
-      {
-        "name": "Max",
-        "price": "$76/mo yearly display (list $95); 9,500 credits/mo · 114,000/yr"
-      },
-      {
-        "name": "Credit top-up",
-        "price": "min 1,000 credits"
+        "name": "Runway Standard / Pro / Max",
+        "price": "Standard $15/month or $12/month equivalent annually; Pro $35/$28; Max $95/$76 on the same monthly/annual display"
       }
     ],
-    "rights": [
-      {
-        "commercial": "yes",
-        "ownership": "user",
-        "summary": "You own outputs on every plan incl. Free; Runway explicitly lists film-festival entries as allowed. Free images carry a watermark; all Runway-model outputs carry C2PA credentials. Runway keeps a licence to train on inputs/outputs.",
-        "watermark": "free_only"
-      }
-    ],
-    "src": "https://runway.com/pricing"
+    "rights": [],
+    "src": "https://sightline--rw.runway.studio/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-31",
     "commercial": "Tous les forfaits payants incluent une licence commerciale complète et la propriété des actifs ; le forfait gratuit est réservé à un usage personnel et d'évaluation.",
     "free": "50 free daily credits, no credit card required (personal/evaluation)",
@@ -2916,9 +3843,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.scenario.com/pricing"
+    "src": "https://www.scenario.com/pricing",
+    "status": null
   },
   {
+    "available": false,
     "checked": "2026-10-24",
     "commercial": "Enterprise-selected availability only; not open to general individual accounts. API availability TBD per official announcements.",
     "free": "",
@@ -2937,9 +3866,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://seed.bytedance.com/en/seedance2_5"
+    "src": "https://seed.bytedance.com/en/seedance2_5",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-12",
     "commercial": "The reviewed public pricing information does not state commercial-use rights.",
     "free": "The public pricing read does not describe a free tier; Lite pricing is verified.",
@@ -2951,9 +3882,46 @@
       }
     ],
     "rights": [],
-    "src": "https://seedeo.ai/pricing"
+    "src": "https://seedeo.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-02",
+    "commercial": "Business tier lists commercial licensing + IP protection; lower tiers not separately restated.",
+    "free": "Limited free generations. Check the current plan for its quota.",
+    "name": "Skybox AI (Blockade Labs)",
+    "plans": [
+      {
+        "name": "Essential",
+        "price": "$24/mo (annual equiv. $20/mo = $240/yr)"
+      },
+      {
+        "name": "Standard",
+        "price": "$60/mo per seat (annual equiv. $48/seat = $576/yr)"
+      },
+      {
+        "name": "Business",
+        "price": "$140/mo (annual equiv. $112/mo = $1344/yr)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Monthly/annual USD + credits/export/API gate verified on plans page 2026-11-02.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://skybox.blockadelabs.com/plans",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-03",
     "commercial": "The Plus tier permits commercial projects but excludes resale; Pro also permits resale. Guest is for personal projects.",
     "free": "Guest $0/mo — 1 AI 3D/day; community model download; personal licence; GLB/OBJ",
@@ -2980,9 +3948,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.sloyd.ai/pricing"
+    "src": "https://www.sloyd.ai/pricing",
+    "status": null
   },
   {
+    "available": false,
     "checked": "2026-10-27",
     "commercial": "Soundful Studio is no longer available to the public.",
     "free": "",
@@ -3002,9 +3972,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://soundful.com/"
+    "src": "https://soundful.com/",
+    "status": "discontinued"
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Pricing page claims commercial use / distribute & monetize on paid plans — Check official terms before commercial use.",
     "free": "Not separately carded as Free on pricing — verify live",
@@ -3039,9 +4011,81 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://soundraw.io/pricing"
+    "src": "https://soundraw.io/pricing",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-02",
+    "commercial": "Check the Spline terms for the commercial rights of the plan you use.",
+    "free": "Free $0; no AI credits; 20 MCP tool calls/day; watermark on web export",
+    "name": "Spline",
+    "plans": [
+      {
+        "name": "Hobby",
+        "price": "$15/seat/mo or $12/seat/mo yearly ($144/yr)"
+      },
+      {
+        "name": "Pro",
+        "price": "$30/seat/mo or $25/seat/mo yearly ($300/yr)"
+      },
+      {
+        "name": "Max",
+        "price": "$70/seat/mo or $60/seat/mo yearly ($720/yr)"
+      },
+      {
+        "name": "Enterprise",
+        "price": null
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Each plan has its own AI credit allowance and daily MCP limit.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://spline.design/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-10-30",
+    "commercial": "Annual billing offers a 20% discount. Local MCP is included on all plans. See Summer Engine’s terms for commercial and ownership rights.",
+    "free": "Free — 5 AI messages/day, up to 30/month; local MCP free on all plans",
+    "name": "Summer Engine",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Pro",
+        "price": "$20/month"
+      },
+      {
+        "name": "Pro+",
+        "price": "$60/month (3x)"
+      },
+      {
+        "name": "Ultra",
+        "price": "$200/month (10x)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official Summer Engine pricing: Free 5 AI msgs/day·30/mo + local MCP free; Pro $20; Pro+ $60 (3x); Ultra $200 (10x); yearly save 20% (docs). MCP tools: summer_add_node / summer_set_prop / summer_play.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.summerengine.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-03",
     "commercial": "Pricing/help 2026-11-03: Pro and Premier include commercial rights; Free has none.",
     "free": "Free $0 — 50 credits/day; v6-mini; no commercial rights (help)",
@@ -3070,9 +4114,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://suno.com/pricing"
+    "src": "https://suno.com/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-24",
     "commercial": "unverified",
     "free": "unverified",
@@ -3084,9 +4130,11 @@
       }
     ],
     "rights": [],
-    "src": "https://www.supergrow.ai/"
+    "src": "https://www.supergrow.ai/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-21",
     "commercial": "Non précisé sur la page tarifs ; les vidéos gratuites ont un filigrane.",
     "free": "10 min de vidéo/mois + 500 crédits, avec filigrane",
@@ -3115,9 +4163,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://www.synthesia.io/pricing"
+    "src": "https://www.synthesia.io/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-10-25",
     "commercial": "Aliyun Model Studio / enterprise terms apply; check the official consumer pricing page separately for membership tiers.",
     "free": "Cloud billing — see Aliyun free trial quotas separately (not restated)",
@@ -3144,9 +4194,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://help.aliyun.com/zh/model-studio/wanx-v1"
+    "src": "https://help.aliyun.com/zh/model-studio/wanx-v1",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-21",
     "commercial": "Code and model are MIT. Dependencies such as nvdiffrast and nvdiffrec have separate licences; input images and downstream assets retain their own rights.",
     "free": "Code and pretrained TRELLIS.2-4B weights are published under MIT; users supply their own Linux/CUDA hardware and dependencies.",
@@ -3169,9 +4221,11 @@
         "watermark": "n/a"
       }
     ],
-    "src": "https://github.com/microsoft/TRELLIS.2"
+    "src": "https://github.com/microsoft/TRELLIS.2",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-01",
     "commercial": "Free: non-commercial. Pro/Max/Team: commercial (Private).",
     "free": "Free $0 / 200 Monthly Credits; Public · Non-Commercial",
@@ -3208,9 +4262,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.tripo3d.ai/pricing"
+    "src": "https://www.tripo3d.ai/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-25",
     "commercial": "unverified",
     "free": "Basic free web app with limited features; chat history is not saved and periodic popups appear. A separate model API key and its usage charges are required.",
@@ -3226,9 +4282,42 @@
       }
     ],
     "rights": [],
-    "src": "https://typingmind.com/buy"
+    "src": "https://typingmind.com/buy",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-03",
+    "commercial": "Udio’s transition terms limit use to personal, non-commercial projects.",
+    "free": "Free $0 — 10 credits/day + 100/mo (no rollover); max 4 concurrent; 3 full-length songs/day (2:10s)",
+    "name": "Udio",
+    "plans": [
+      {
+        "name": "Standard",
+        "price": "$10/mo or $96/yr ($8/mo billed annually)"
+      },
+      {
+        "name": "Pro",
+        "price": "$30/mo or $288/yr ($24/mo billed annually)"
+      },
+      {
+        "name": "Credit packs",
+        "price": "100 for $3 · 1,000 for $25"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "no",
+        "ownership": "vendor",
+        "summary": "Transition terms (12 Nov 2025): Udio and/or its licensors own all output; personal, non-commercial use only; downloads not permitted — on every plan.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://www.udio.com/pricing",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-11-15",
     "commercial": "Finished pages become editable native WordPress content on the customer's own installation. UiChemy presents client handoff and continued rendering after cancellation as supported; input assets and any connected AI account remain subject to their own terms.",
     "free": "Free $0; no card; 1,000 shared credits/month stated in UiChemy's official November offer article",
@@ -3255,9 +4344,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://uichemy.com/pricing/"
+    "src": "https://uichemy.com/pricing/",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-02",
     "commercial": "Unity Muse deprecated/old product; current Unity AI tools (third-party models). Specific AI output commercial terms not separately stated on features/ai page (unverified).",
     "free": "MCP server, CLI, and official plugin free (no concurrency limits; MCP does not consume Unity AI credits); Personal Edition free trial then paid",
@@ -3280,9 +4371,27 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://unity.com/features/ai"
+    "src": "https://unity.com/features/ai",
+    "status": null
   },
   {
+    "available": true,
+    "checked": "2026-11-16",
+    "commercial": "unverified",
+    "free": "The preview is available through the Epic Games Launcher, GitHub and a Linux download. Check the applicable Unreal licence and external model fees.",
+    "name": "Unreal Engine 5.9 MegaJam Preview",
+    "plans": [
+      {
+        "name": "5.9 MegaJam Preview",
+        "price": null
+      }
+    ],
+    "rights": [],
+    "src": "https://forums.unrealengine.com/t/unreal-engine-5-9-megajam-preview/2852840",
+    "status": null
+  },
+  {
+    "available": true,
     "checked": "2026-10-21",
     "commercial": "Offre payante : contenus non utilisés pour améliorer les produits Google (selon la page tarifs). Droits d'usage selon les conditions de l'API Gemini.",
     "free": "Indisponible en offre gratuite",
@@ -3309,9 +4418,11 @@
         "watermark": "invisible"
       }
     ],
-    "src": "https://ai.google.dev/gemini-api/docs/pricing"
+    "src": "https://ai.google.dev/gemini-api/docs/pricing",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-26",
     "commercial": "Pro subscriptions include commercial usage and remove watermarks. The permanent pack is a non-renewing purchase rather than an unlimited or lifetime-generation plan.",
     "free": "No ongoing free plan is listed on the sale page; it presents a paid credit bundle and two Pro billing options.",
@@ -3338,18 +4449,11 @@
         "watermark": "no"
       }
     ],
-    "src": "https://vidflux.ai/black-friday"
+    "src": "https://vidflux.ai/black-friday",
+    "status": null
   },
   {
-    "checked": "2026-11-18",
-    "commercial": "unverified",
-    "free": "unverified",
-    "name": "Vidu",
-    "plans": [],
-    "rights": [],
-    "src": "https://www.vidu.com/mcp"
-  },
-  {
+    "available": false,
     "checked": "2026-11-10",
     "commercial": "Commercial usage terms are not stated in the feature announcement; check VOCALOID terms and each voicebank licence before release.",
     "free": "",
@@ -3380,9 +4484,11 @@
         "watermark": "unverified"
       }
     ],
-    "src": "https://www.vocaloid.com/en/news/news_49"
+    "src": "https://www.vocaloid.com/en/news/news_49",
+    "status": null
   },
   {
+    "available": true,
     "checked": "2026-11-23",
     "commercial": "The campaign FAQ permits commercial work with media made under a paid subscription or funded by bought credit balances. Terms make usage subject to the selected plan, applicable law and third-party rights; users retain their inputs and generated output under those conditions.",
     "free": "New registrations receive 20 credits that lapse after 30 days. A daily check-in allowance is also listed, but its amount is not specified.",
@@ -3409,6 +4515,135 @@
         "watermark": "no"
       }
     ],
-    "src": "https://vogoo.ai/pricing"
+    "src": "https://vogoo.ai/pricing",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Commercial rights and free-tier terms not directly verified on voooai.com homepage; verify at checkout.",
+    "free": "",
+    "name": "VoooAI",
+    "plans": [
+      {
+        "name": "Paid plans",
+        "price": "See official site (launch post cites from $8/mo)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official homepage confirms NL2Workflow Director Mode and Canvas Editor; dollar tiers and commercial terms require logged-in pricing check.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://voooai.com/",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Commercial-use terms not stated on the pages checked; review official terms before commercial deployment.",
+    "free": "No subscription; pay-as-you-go from $1 (purchased credits never expire)",
+    "name": "VOSU.AI",
+    "plans": [
+      {
+        "name": "Pay-as-you-go",
+        "price": "From $1 (no subscription)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Official pages confirm 150+ models, PAYG from $1 with non-expiring credits; commercial terms not read.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://vosu.ai/",
+    "status": null
+  },
+  {
+    "available": true,
+    "checked": "2026-12-05",
+    "commercial": "Official pricing page states commercial use is included subject to terms.",
+    "free": "Free 20 starter credits",
+    "name": "Wizstar AI",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "1,310 credits/mo (see checkout for currency price)"
+      },
+      {
+        "name": "Plus",
+        "price": "2,690 credits/mo (see checkout for currency price)"
+      },
+      {
+        "name": "Pro",
+        "price": "13,040 credits/mo (see checkout for currency price)"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Official pricing page lists credit allowances and commercial use subject to terms; dynamic local currency prices render at checkout.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://wizstar.com/pricing",
+    "status": null
+  },
+  {
+    "available": false,
+    "checked": "2026-10-31",
+    "commercial": "World Labs has closed new sign-ups. Plan changes and credit purchases end December 8, 2026. Marble and its API close January 8, 2027.",
+    "free": "",
+    "name": "World Labs Marble",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0"
+      },
+      {
+        "name": "Standard",
+        "price": "~$20/month"
+      },
+      {
+        "name": "Pro",
+        "price": "~$35/month"
+      },
+      {
+        "name": "Max",
+        "price": null
+      },
+      {
+        "name": "World API",
+        "price": "$1 / 1250 credits"
+      }
+    ],
+    "rights": [
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "Billing docs exemplify Free~4 / Standard~$20·20k / Max~75 without a clear Free commercial grant. Max USD unpublished.",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "yes",
+        "ownership": "unverified",
+        "summary": "Docs upgrade example cites Pro ~$35/month with commercial rights. Full ToS not read.",
+        "watermark": "unverified"
+      },
+      {
+        "commercial": "unverified",
+        "ownership": "unverified",
+        "summary": "World API charges $1 per 1,250 credits, with a $5 minimum. Commercial use and output ownership are governed by the API terms.",
+        "watermark": "unverified"
+      }
+    ],
+    "src": "https://marble.worldlabs.ai/",
+    "status": "announced_shutdown"
   }
 ]

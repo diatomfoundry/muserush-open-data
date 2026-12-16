@@ -1,5 +1,6 @@
 [
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -11,6 +12,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "optional-api-key",
     "checked": "2026-11-15",
     "free": "yes",
@@ -22,6 +24,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -33,6 +36,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -44,6 +48,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth (optional)",
     "checked": "2026-10-17",
     "free": null,
@@ -55,6 +60,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -66,6 +72,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Protocol itself needs no account; generated examples and agent frameworks may require provider keys",
     "checked": "2026-11-25",
     "free": "yes",
@@ -77,6 +84,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -88,6 +96,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "OS accessibility permissions; agent or MCP host may have separate authentication",
     "checked": "2026-11-12",
     "free": "yes",
@@ -99,6 +108,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Existing agent CLI accounts; no account connected for this review",
     "checked": "2026-11-25",
     "free": "yes",
@@ -110,6 +120,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -121,6 +132,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "No account for the repository; deployment needs the permissions of the selected security platform",
     "checked": "2026-11-25",
     "free": "yes",
@@ -132,6 +144,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "number-and-thread-token",
     "checked": "2026-11-21",
     "free": null,
@@ -143,6 +156,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-11",
     "free": "yes",
@@ -154,6 +168,19 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": null,
+    "home": "https://github.com/wheresryan22/anatomy",
+    "maker": "wheresryan22 (community)",
+    "name": "Anatomy (wheresryan22/anatomy)",
+    "repo": "https://github.com/wheresryan22/anatomy",
+    "summary": "مهارة مفتوحة المصدر برخصة MIT (30.4 ألف نجمة) تحول المفاهيم التقنية إلى رسوم آلات متساوية القياس تفاعلية بصيغة HTML أو SVG أو React.",
+    "verdict": "recommended"
+  },
+  {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-11-21",
     "free": null,
@@ -165,6 +192,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -176,6 +204,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "AW_API_KEY",
     "checked": "2026-10-27",
     "free": null,
@@ -187,6 +216,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / api_token",
     "checked": "2026-10-19",
     "free": "yes",
@@ -198,6 +228,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-25",
     "free": "yes",
@@ -209,6 +240,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-25",
     "free": "yes",
@@ -220,6 +252,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth 2.1 / api_token",
     "checked": "2026-10-19",
     "free": null,
@@ -231,6 +264,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "An NVIDIA API key or compatible model endpoint, deployment credentials and source-database access; none was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -242,6 +276,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "optional_api_key",
     "checked": "2026-11-26",
     "free": "yes",
@@ -253,6 +288,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Avaturn paid API credentials (paid package only)",
     "checked": "2026-10-30",
     "free": null,
@@ -264,6 +300,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -275,6 +312,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -286,6 +324,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "No account for the local CLI; enterprise offerings are separate",
     "checked": "2026-11-25",
     "free": null,
@@ -297,6 +336,19 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": "yes",
+    "home": "https://github.com/ahujasid/mcp-for-blender",
+    "maker": "Siddharth Ahuja (community)",
+    "name": "Blender MCP (MCP for Blender)",
+    "repo": "https://github.com/ahujasid/mcp-for-blender",
+    "summary": "يتيح لـ Claude وCodex وCursor وغيرها التحكم في Blender للنمذجة والإضاءة والخامات؛ وأمر واحد يجهّز العملاء والإضافة. أُعيدت تسمية الحزمة إلى mcp-for-blender (وما زال uvx blender-mcp يعمل).",
+    "verdict": "recommended"
+  },
+  {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -308,6 +360,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -319,6 +372,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -330,6 +384,7 @@
     "verdict": "situational"
   },
   {
+    "archived": true,
     "auth": "api_key",
     "checked": "2026-10-17",
     "free": null,
@@ -341,6 +396,7 @@
     "verdict": "avoid"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -352,6 +408,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -363,6 +420,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Local rendering needs no project account; optional narration and external media services may need user-supplied keys",
     "checked": "2026-11-24",
     "free": null,
@@ -374,6 +432,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -385,6 +444,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Authentication follows the user’s Claude setup; no account login was tested",
     "checked": "2026-11-27",
     "free": null,
@@ -396,6 +456,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -407,6 +468,19 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": null,
+    "home": "https://github.com/AgriciDaniel/claude-shorts",
+    "maker": "AgriciDaniel (community)",
+    "name": "claude-shorts (AgriciDaniel/claude-shorts)",
+    "repo": "https://github.com/AgriciDaniel/claude-shorts",
+    "summary": "مهارة محلية لـ Claude Code برخصة MIT (702 نجمة) تحول الفيديو الطويل إلى مقاطع عمودية 1080x1920 عبر faster-whisper وترجمات Remotion المتحركة.",
+    "verdict": "situational"
+  },
+  {
+    "archived": false,
     "auth": "Claude access; selected workflows optionally use FMP, FINVIZ or Alpaca credentials",
     "checked": "2026-11-25",
     "free": "yes",
@@ -418,6 +492,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -429,6 +504,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Each provider CLI keeps its own existing authentication; no provider was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -440,6 +516,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_token",
     "checked": "2026-10-19",
     "free": "yes",
@@ -451,6 +528,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -462,6 +540,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -473,6 +552,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / api_token",
     "checked": "2026-11-13",
     "free": "yes",
@@ -484,6 +564,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Local use needs no model account; Comfy Cloud and partner-model credits are separate",
     "checked": "2026-11-25",
     "free": null,
@@ -495,6 +576,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -506,6 +588,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -517,6 +600,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -528,6 +612,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "api_key (free)",
     "checked": "2026-10-19",
     "free": "yes",
@@ -539,6 +624,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Convai project / API credentials when calling live APIs",
     "checked": "2026-11-02",
     "free": null,
@@ -550,6 +636,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none for preview/local generation; hosted Comfy deployments use COMFY_API_KEY",
     "checked": "2026-11-22",
     "free": "yes",
@@ -561,6 +648,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -572,6 +660,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-11-26",
     "free": "yes",
@@ -583,6 +672,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -594,6 +684,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "x-api-key",
     "checked": "2026-10-31",
     "free": "yes",
@@ -605,6 +696,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": null,
@@ -616,6 +708,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -627,6 +720,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-26",
     "free": "yes",
@@ -638,6 +732,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -649,6 +744,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -660,6 +756,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -671,6 +768,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "echo3D API key / project credentials",
     "checked": "2026-11-02",
     "free": null,
@@ -682,6 +780,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -693,6 +792,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none / api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -704,6 +804,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -715,6 +816,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none for local generation; optional external-service keys and host-agent authentication",
     "checked": "2026-11-17",
     "free": null,
@@ -726,6 +828,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -737,6 +840,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -748,6 +852,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -759,6 +864,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-25",
     "free": "yes",
@@ -770,6 +876,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -781,6 +888,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -792,6 +900,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -803,6 +912,19 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
+    "auth": "api_key",
+    "checked": "2026-12-05",
+    "free": "yes",
+    "home": "https://github.com/GLips/Figma-Context-MCP",
+    "maker": "GLips (community)",
+    "name": "Framelink Figma MCP (Figma-Context-MCP)",
+    "repo": "https://github.com/GLips/Figma-Context-MCP",
+    "summary": "خادم Figma MCP مجتمعي (v0.13.2) يضغط التخطيط والأنماط في بنية شجرية مدمجة لتقليل استهلاك الرموز.",
+    "verdict": "situational"
+  },
+  {
+    "archived": false,
     "auth": "Fully local use needs no project account; gated weights and cloud GPU providers may require user credentials.",
     "checked": "2026-11-23",
     "free": "yes",
@@ -814,6 +936,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -825,6 +948,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-11",
     "free": "yes",
@@ -836,6 +960,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-14",
     "free": "yes",
@@ -847,6 +972,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Local mode needs existing agent credentials; hosted Gauge uses a separate workspace and credits",
     "checked": "2026-11-25",
     "free": "yes",
@@ -858,6 +984,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": null,
@@ -869,6 +996,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "gcp",
     "checked": "2026-10-19",
     "free": null,
@@ -880,6 +1008,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-17",
     "free": "yes",
@@ -891,6 +1020,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "GitHub account and Copilot access; Azure DevOps or GHES accounts are added separately. BYOK is documented for external model providers.",
     "checked": "2026-11-24",
     "free": "yes",
@@ -902,6 +1032,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / pat",
     "checked": "2026-10-19",
     "free": "yes",
@@ -913,6 +1044,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -924,6 +1056,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-29",
     "free": "yes",
@@ -935,6 +1068,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-11-14",
     "free": null,
@@ -946,6 +1080,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Cluster and provider credentials are configured through secrets and gateways; no cluster was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -957,6 +1092,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -968,6 +1104,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "A supported local model or credentials for a chosen hosted provider; no provider login was tested",
     "checked": "2026-11-25",
     "free": "yes",
@@ -979,6 +1116,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth (own GCP project)",
     "checked": "2026-10-19",
     "free": "yes",
@@ -990,6 +1128,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "OAuth (MCP) / API Key+wallet (CLI/REST)",
     "checked": "2026-11-03",
     "free": null,
@@ -1001,6 +1140,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1012,6 +1152,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / hf_token",
     "checked": "2026-10-19",
     "free": null,
@@ -1023,6 +1164,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "browser-login",
     "checked": "2026-11-13",
     "free": null,
@@ -1034,6 +1176,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Bearer RODIN_API_KEY",
     "checked": "2026-11-01",
     "free": null,
@@ -1045,6 +1188,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-24",
     "free": null,
@@ -1056,6 +1200,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1067,6 +1212,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1078,6 +1224,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-29",
     "free": "yes",
@@ -1089,6 +1236,19 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": null,
+    "home": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "maker": "Jakeschincariol (community)",
+    "name": "instagram-agent-skill (Jakeschincariol)",
+    "repo": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "summary": "حزمة برخصة MIT تضم 13 مهارة لصياغة محتوى إنستغرام و5 أدوات Python محلية لتنقية الخطافات وإزالة قوالب الذكاء الاصطناعي، للمسودات فقط دون نشر تلقائي.",
+    "verdict": "situational"
+  },
+  {
+    "archived": false,
     "auth": "INWORLD_API_KEY or inworld login",
     "checked": "2026-10-28",
     "free": null,
@@ -1100,6 +1260,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none / api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -1111,6 +1272,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "x-api-key+jwt",
     "checked": "2026-10-26",
     "free": null,
@@ -1122,6 +1284,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "JWT AccessKey + SecretKey",
     "checked": "2026-11-03",
     "free": null,
@@ -1133,6 +1296,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "token",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1144,6 +1308,7 @@
     "verdict": "avoid"
   },
   {
+    "archived": false,
     "auth": "oauth / api_token",
     "checked": "2026-10-19",
     "free": null,
@@ -1155,6 +1320,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "optional_api_keys_or_browser_sessions",
     "checked": "2026-11-20",
     "free": null,
@@ -1166,6 +1332,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "OAuth (MCP default) or Personal Access Token pat_ / Layer API key",
     "checked": "2026-10-29",
     "free": null,
@@ -1177,6 +1344,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Leonardo API Key (any API plan) in MCP headers.API-Key / REST auth",
     "checked": "2026-10-31",
     "free": "yes",
@@ -1188,6 +1356,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1199,6 +1368,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "API key (Pro+/Studio)",
     "checked": "2026-11-03",
     "free": null,
@@ -1210,6 +1380,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Bearer LUMA_AGENTS_API_KEY",
     "checked": "2026-10-31",
     "free": null,
@@ -1221,6 +1392,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -1232,6 +1404,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1243,6 +1416,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1254,6 +1428,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1265,6 +1440,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1276,6 +1452,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "passes through",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1287,6 +1464,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1298,6 +1476,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1309,6 +1488,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "MESHY_API_KEY (Pro+ API key)",
     "checked": "2026-11-01",
     "free": null,
@@ -1320,6 +1500,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -1331,6 +1512,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1342,6 +1524,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-25",
     "free": "yes",
@@ -1353,6 +1536,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1364,6 +1548,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "No project account for local defaults; optional metered speech, moving-image and mouth-synchronisation calls use environment keys after cost approval",
     "checked": "2026-11-24",
     "free": "yes",
@@ -1375,6 +1560,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-21",
     "free": "yes",
@@ -1386,6 +1572,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Authorization: API key",
     "checked": "2026-10-28",
     "free": null,
@@ -1397,6 +1584,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none / n8n api key",
     "checked": "2026-10-19",
     "free": null,
@@ -1408,6 +1596,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-11-25",
     "free": "yes",
@@ -1419,6 +1608,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -1430,6 +1620,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1441,6 +1632,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-27",
     "free": "yes",
@@ -1452,6 +1644,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Local/SDK install; NVIDIA developer account for downloads as required by page",
     "checked": "2026-10-31",
     "free": "yes",
@@ -1463,6 +1656,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key (local)",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1474,6 +1668,19 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": null,
+    "home": "https://github.com/obsidianmd/obsidian-skills",
+    "maker": "Obsidian (official)",
+    "name": "Obsidian Skills (official)",
+    "repo": "https://github.com/obsidianmd/obsidian-skills",
+    "summary": "مجموعة رسمية برخصة MIT من 7 مهارات وكلاء من Obsidian (56.2 ألف نجمة): Markdown وBases وJSON Canvas وCLI وHeadless وDefuddle وKnap.",
+    "verdict": "recommended"
+  },
+  {
+    "archived": false,
     "auth": "Native mode needs an OCR model provider; delegation uses the host agent’s existing authentication",
     "checked": "2026-11-25",
     "free": "yes",
@@ -1485,6 +1692,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "MuAPI key for cloud generation; no API key for supported local-model paths",
     "checked": "2026-11-17",
     "free": "yes",
@@ -1496,6 +1704,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "ChatGPT sign-in or an OpenAI API key; account login was not tested",
     "checked": "2026-11-27",
     "free": null,
@@ -1507,6 +1716,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-11-15",
     "free": null,
@@ -1518,6 +1728,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none / email one-time code; connected apps use their own auth",
     "checked": "2026-11-16",
     "free": null,
@@ -1529,6 +1740,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Configuration depends on the selected model provider; authentication was not tested",
     "checked": "2026-11-27",
     "free": "yes",
@@ -1540,6 +1752,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -1551,6 +1764,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "optional API keys for cloud providers; none for the local/free path",
     "checked": "2026-11-12",
     "free": "yes",
@@ -1562,6 +1776,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Cloud MCP requires OAuth; local media generation uses your own agent and provider keys",
     "checked": "2026-11-25",
     "free": "yes",
@@ -1573,6 +1788,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none / oauth app",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1584,6 +1800,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "existing_claude_or_chatgpt_plan",
     "checked": "2026-11-28",
     "free": null,
@@ -1595,6 +1812,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-29",
     "free": "yes",
@@ -1606,6 +1824,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": null,
@@ -1617,6 +1836,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1628,6 +1848,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Local device permissions or a separate Phone Harness Cloud account; none connected for this review",
     "checked": "2026-11-25",
     "free": null,
@@ -1639,6 +1860,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "OAuth (Pika login)",
     "checked": "2026-11-03",
     "free": null,
@@ -1650,6 +1872,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-10",
     "free": "yes",
@@ -1661,6 +1884,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-11-25",
     "free": null,
@@ -1672,6 +1896,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1683,6 +1908,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1694,6 +1920,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Authorization: Bearer poly_…",
     "checked": "2026-10-29",
     "free": null,
@@ -1705,6 +1932,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1716,6 +1944,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1727,6 +1956,19 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
+    "auth": "none",
+    "checked": "2026-12-05",
+    "free": null,
+    "home": "https://github.com/bonfire-systems/reaper-mcp",
+    "maker": "bonfire-systems (community)",
+    "name": "REAPER MCP (bonfire-systems/reaper-mcp)",
+    "repo": "https://github.com/bonfire-systems/reaper-mcp",
+    "summary": "خادم MCP مفتوح المصدر برخصة MIT (v0.4.0) يوفر 61 أداة دقيقة لبرنامج REAPER 7+ تشمل المسارات وMIDI وتصيير الجذوع الصوتية وقياس الجهورية.",
+    "verdict": "situational"
+  },
+  {
+    "archived": false,
     "auth": "Recraft account; no login, font upload or generation was performed",
     "checked": "2026-11-25",
     "free": null,
@@ -1738,6 +1980,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-11-02",
     "free": null,
@@ -1749,6 +1992,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Entity-based licence; any cloud rendering account is separate",
     "checked": "2026-11-23",
     "free": null,
@@ -1760,6 +2004,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1771,6 +2016,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_token",
     "checked": "2026-10-19",
     "free": null,
@@ -1782,6 +2028,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "OAuth (rokoko signin) + dedicated SDK license",
     "checked": "2026-10-27",
     "free": null,
@@ -1793,6 +2040,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Bearer API key",
     "checked": "2026-11-03",
     "free": null,
@@ -1804,6 +2052,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none for the local library; host-agent model authentication is separate",
     "checked": "2026-11-26",
     "free": "yes",
@@ -1815,17 +2064,7 @@
     "verdict": "situational"
   },
   {
-    "auth": "oauth / api_key",
-    "checked": "2026-11-10",
-    "free": "yes",
-    "home": "https://github.com/scenario-labs/skills",
-    "maker": "Scenario",
-    "name": "Scenario Agent Skills",
-    "repo": "https://github.com/scenario-labs/skills",
-    "summary": "تتيح مهارات Scenario الرسمية لـClaude Code وCursor وCodex وغيرها توليد الصور والفيديو والصوت و3D عبر Scenario MCP، مع فحص السعر قبل الإنفاق والحفاظ على اتساق الشخصيات والعلامات. وتقود مجموعات خبيرة منفصلة أدوات محلية مثل Blender وMaya وZBrush وUnreal وUnity.",
-    "verdict": "situational"
-  },
-  {
+    "archived": false,
     "auth": "Scenario API credentials (see docs)",
     "checked": "2026-10-31",
     "free": null,
@@ -1837,6 +2076,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -1848,6 +2088,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -1859,6 +2100,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1870,6 +2112,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1881,6 +2124,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "x-api-key (Standard+)",
     "checked": "2026-11-02",
     "free": null,
@@ -1892,6 +2136,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -1903,6 +2148,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "API prepaid credits",
     "checked": "2026-11-03",
     "free": null,
@@ -1914,17 +2160,7 @@
     "verdict": "recommended"
   },
   {
-    "auth": "none",
-    "checked": "2026-10-19",
-    "free": null,
-    "home": "https://smithery.ai/",
-    "maker": "Smithery (part of Arcade.dev)",
-    "name": "Smithery",
-    "repo": "https://github.com/arcadeai-labs/smithery-cli",
-    "summary": "دليل لخوادم MCP والمهارات مع أداة سطر أوامر (smithery mcp search/add وtool call)؛ وتقول الصفحة الرئيسية إن Smithery أصبحت جزءًا من Arcade.dev.",
-    "verdict": "situational"
-  },
-  {
+    "archived": false,
     "auth": "A local Hub account and at least one configured model or supported agent sign-in; no Hub was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -1936,6 +2172,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-11-02",
     "free": null,
@@ -1947,6 +2184,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "stitch_mcp",
     "checked": "2026-11-20",
     "free": null,
@@ -1958,6 +2196,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-17",
     "free": "yes",
@@ -1969,6 +2208,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / restricted key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -1980,6 +2220,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "local Summer Engine session / app (local MCP)",
     "checked": "2026-10-30",
     "free": null,
@@ -1991,6 +2232,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2002,6 +2244,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Bring your own engine sign-in or provider API key; no engine was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -2013,6 +2256,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -2024,6 +2268,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2035,6 +2280,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "oauth / api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2046,6 +2292,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -2057,6 +2304,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none for local core CLI/MCP; optional AI image features use a user-supplied endpoint and key",
     "checked": "2026-11-14",
     "free": null,
@@ -2068,6 +2316,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -2079,6 +2328,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "An API key for the chosen model provider; no provider account was connected",
     "checked": "2026-11-25",
     "free": "yes",
@@ -2090,6 +2340,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none for local inference after obtaining the public code and weights",
     "checked": "2026-11-22",
     "free": "yes",
@@ -2101,6 +2352,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "browser-login",
     "checked": "2026-10-24",
     "free": "yes",
@@ -2112,6 +2364,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Tripo OpenAPI key / platform auth (see docs.tripo3d.ai authentication)",
     "checked": "2026-11-01",
     "free": null,
@@ -2123,6 +2376,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none for local search; host agent accounts are separate",
     "checked": "2026-11-23",
     "free": null,
@@ -2134,6 +2388,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Unity account / editor auth as documented",
     "checked": "2026-11-02",
     "free": null,
@@ -2145,6 +2400,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2156,6 +2412,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2167,6 +2424,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none / cloud key",
     "checked": "2026-10-19",
     "free": null,
@@ -2178,6 +2436,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2189,6 +2448,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "Vercel login / OIDC for hosted boards; local boards are available",
     "checked": "2026-11-23",
     "free": null,
@@ -2200,6 +2460,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -2211,6 +2472,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -2222,6 +2484,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "none for local scene authoring and rendering; optional cloud requirements not verified",
     "checked": "2026-11-27",
     "free": null,
@@ -2233,6 +2496,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-19",
     "free": null,
@@ -2244,6 +2508,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "wp application password / oauth",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2255,6 +2520,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "Header WLT-Api-Key",
     "checked": "2026-10-31",
     "free": null,
@@ -2266,6 +2532,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth",
     "checked": "2026-10-17",
     "free": "yes",
@@ -2277,6 +2544,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "account login (QR)",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2288,6 +2556,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth1 + bearer",
     "checked": "2026-10-17",
     "free": null,
@@ -2299,6 +2568,7 @@
     "verdict": "recommended"
   },
   {
+    "archived": false,
     "auth": "See official documentation; no account was connected for this review",
     "checked": "2026-11-24",
     "free": "yes",
@@ -2310,6 +2580,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "api_key",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2321,6 +2592,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-19",
     "free": "yes",
@@ -2332,6 +2604,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "none",
     "checked": "2026-10-17",
     "free": "yes",
@@ -2343,6 +2616,7 @@
     "verdict": "situational"
   },
   {
+    "archived": false,
     "auth": "oauth / server url",
     "checked": "2026-10-19",
     "free": null,

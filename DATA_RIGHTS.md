@@ -1,12 +1,16 @@
 # MuseRush Open Data — Field-Level Rights & Attribution
 
+> **Unreviewed AI Rule Summary Disclaimer / AI 规则摘要未审声明**
+> **AI 规则摘要为机器转述、未经人工审核，一切参赛与工具条款以主办方官方原文为准。**
+> AI rule summaries (`opportunities.summary`, accompanied by `summary_reviewed: false`) are machine-paraphrased and **not human-reviewed**. They are provided for reference only; always verify all contest eligibility, AI rules, fees, tool availability/shutdown status, and commercial licensing terms directly against the **primary official organizer/vendor source**.
+
 Generated directly from MuseRush's canonical rights registry (`data/field_rights.json` -> `datasets.*.fields`)
 and verified 1:1 against every exported projection alias and nested key.
 
 ## License Scope (Strict Layer Separation)
-- **Objective facts (`fact` / `facts_cite_source`)**: Dates, names, prize amounts, fees, official URLs, status, and factual plan attributes are not copyrightable; cite the primary official source URL alongside MuseRush verification date.
-- **MuseRush original analysis (`our_original_analysis` / `cc_by_4_0`)**: ONLY fields marked `our_original_analysis` + `cc_by_4_0` below are licensed under **CC BY 4.0** (attribution: `MuseRush · https://www.muserush.net/`).
-- **Strictly excluded**: ALL `internal` / `internal_only` fields (including `contests.rule_checked`, `contests.rule_coverage`, `jury.personas`, `jury.red_flags`, `skills_and_code`), ALL `third_party_text` fields (`ai_rule`, `*.quote`, `agent_tools.install`, `jury.criteria.official`, `agent_usecases.source_content`, `tools.logo`, third-party images), affiliate `/go/` redirects, and datasets not yet registered in `data/field_rights.json` (`cases`/`workflows`, `addons`, `daily`).
+- **Objective facts (`fact` / `facts_cite_source`)**: Dates, names, prize amounts, fees, official URLs, operational status (`status`, `available`, `archived`), and factual plan attributes are not copyrightable; cite the primary official source URL alongside MuseRush verification date.
+- **MuseRush original analysis (`our_original_analysis` / `cc_by_4_0`)**: ONLY fields marked `our_original_analysis` + `cc_by_4_0` below are licensed under **CC BY 4.0** (attribution: `MuseRush · https://www.muserush.net/`). For `opportunities.summary`, check `summary_reviewed` (`false` = machine-paraphrased, not human-reviewed; official primary source governs).
+- **Strictly excluded**: ALL `internal` / `internal_only` fields (including `contests.rule_checked`, `contests.rule_coverage`, `jury.personas`, `jury.red_flags`, `skills_and_code`), ALL `third_party_text` fields (`ai_rule`, `*.quote`, `agent_tools.install`, `jury.criteria.official`, `agent_usecases.source_content`, `tools.logo`, third-party images), affiliate `/go/` redirects, and excluded datasets (`cases`/`workflows`, `addons`, `daily`, `jury`).
 
 ## Exported Fields (1:1 Mapped to `datasets.*.fields`)
 
@@ -37,11 +41,15 @@ and verified 1:1 against every exported projection alias and nested key.
 | `opportunities` | `verified` | `contests.last_verified` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `opportunities` | `dnote` | `contests.deadline_note` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `opportunities` | `summary` | `contests.ai_rule_summary` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
+| `opportunities` | `summary_reviewed` | `contests.ai_rule_summary` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
+| `opportunities` | `source_notice` | `contests.source` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `opportunities` | `hist.state` | `contests.history` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `opportunities` | `hist.ui` | `contests.history` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `opportunities` | `hist.limits` | `contests.history` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `opportunities` | `hist.src` | `contests.history` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 | `tools` | `name` | `tools.name` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
+| `tools` | `status` | `tools.last_verified` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
+| `tools` | `available` | `tools.last_verified` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `tools` | `free` | `tools.free_tier` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `tools` | `commercial` | `tools.commercial` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `tools` | `src` | `tools.source_url` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
@@ -56,6 +64,7 @@ and verified 1:1 against every exported projection alias and nested key.
 | `agent_tools` | `maker` | `agent_tools.maker` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `agent_tools` | `home` | `agent_tools.homepage` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `agent_tools` | `repo` | `agent_tools.repo` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
+| `agent_tools` | `archived` | `agent_tools.repo` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `agent_tools` | `auth` | `agent_tools.auth` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `agent_tools` | `free` | `agent_tools.free_tier` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `agent_tools` | `checked` | `agent_tools.checked` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
@@ -83,9 +92,6 @@ and verified 1:1 against every exported projection alias and nested key.
 | `deals` | `expires` | `deals.expires` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `deals` | `src` | `deals.url` | `fact` | `facts_cite_source` | Objective fact (cite primary official source) |
 | `deals` | `cond` | `deals.note` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
-| `jury` | `criteria[].id` | `jury.criteria.ours` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
-| `jury` | `criteria[].name` | `jury.criteria.ours` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
-| `jury` | `criteria[].desc` | `jury.criteria.ours` | `our_original_analysis` | `cc_by_4_0` | **CC BY 4.0** (cite MuseRush) |
 
 ## Explicitly Excluded Datasets (Unmapped in `field_rights.json`)
 
@@ -94,6 +100,7 @@ and verified 1:1 against every exported projection alias and nested key.
 | `cases` | Not registered in data/field_rights.json (`workflows.json`); excluded fail-closed until registered. |
 | `addons` | Not registered in data/field_rights.json (`addons.json`); excluded fail-closed until registered. |
 | `daily` | Not registered in data/field_rights.json (`daily.editions`); excluded fail-closed until registered. |
+| `jury` | Excluded pending `data/field_rights.json` `_doc` distribution reconciliation (both `jury.personas` and full criteria JSON held back; zero jury files exported). |
 
 ## Explicitly Excluded `internal` & `third_party_text` Registry Fields (Never Exported)
 

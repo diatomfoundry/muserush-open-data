@@ -126,18 +126,25 @@
     "tool": "gensong"
   },
   {
+    "cond": "Standing offer on heygen.com/pricing (no end date listed): switching paid Creator, Pro, or Business plans to yearly billing saves 2 months.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen · Offre à prix réduit",
+    "tool": "heygen"
+  },
+  {
+    "cond": "Ongoing $0/mo Free plan (no end date listed): up to 3 watermarked 1-minute videos per month with Avatar 6, 1 Custom Avatar, 1 Voice Clone, and 30+ languages.",
+    "expires": null,
+    "src": "https://www.heygen.com/pricing",
+    "title": "HeyGen Free · Accès gratuit",
+    "tool": "heygen"
+  },
+  {
     "cond": "Higgsfield MCP propose actuellement un essai de 72 h à 0 $, avec un accès illimité aux meilleurs modèles vidéo, image et audio. Les 72 h commencent au moment où chaque utilisateur lance son essai ; il n’existe pas de date d’expiration calendaire commune. Vous pouvez annuler à tout moment et un e-mail de rappel est envoyé avant la fin de l’essai. Sans annulation, le compte passe automatiquement à Higgsfield Ultra au bout de 72 h, avec 40 % de réduction sur le premier mois. La publication ne précise ni le tarif de base d’Ultra ni son prix de renouvellement ultérieur.",
     "expires": null,
     "src": "https://x.com/higgsfield_ai/status/2120160110588711359",
     "title": "Higgsfield MCP · Essai gratuit",
     "tool": "higgsfield-mcp"
-  },
-  {
-    "cond": "L’offre est valable du 19 octobre au 14 décembre 2026, les tarifs complets du Black Friday prenant effet le 9 novembre. Avec un engagement de 48 mois, Premium revient à 1,99 $/mois (95,52 $ payés d’avance), puis se renouvelle à 10,99 $/mois pour la même durée. Unlimited revient à 2,79 $/mois (133,92 $ payés d’avance), puis se renouvelle à 16,99 $/mois. Les allocations promotionnelles de crédits IA passent respectivement de 250 et 500 à 500 et 1 000. Aucun code n’est nécessaire. Vérifiez la durée admissible et le tarif de renouvellement au règlement ; ni l’heure de clôture ni le fuseau horaire ne sont précisés.",
-    "expires": "2026-12-14",
-    "src": "https://www.hostinger.com/black-friday-ai-builder-deals",
-    "title": "Hostinger AI Builder · Offre à prix réduit",
-    "tool": "hostinger-ai-builder"
   },
   {
     "cond": "Les nouveaux comptes peuvent réclamer 20 crédits une fois, sans carte. Le fournisseur peut modifier ou retirer ce crédit, qui peut s’épuiser temporairement en période de forte demande. Aucune date de fin commune n’est indiquée. Les créations gratuites sont réservées aux projets personnels. Une mise à niveau ne confère pas de droits commerciaux sur les créations antérieures.",
@@ -159,13 +166,6 @@
     "src": "https://www.kapwing.com/pricing",
     "title": "Kapwing Free · Accès gratuit",
     "tool": "kapwing"
-  },
-  {
-    "cond": "Du 17/11/2026 à 9 h 00 au 10/12/2026 à 9 h 00 PT (UTC-08:00). -40 % automatiques sans code sur les Kits et la 1re année des abonnements annuels éligibles ; renouvellement au tarif normal. Teams : 569 $/siège la 1re année.",
-    "expires": "2026-12-10",
-    "src": "https://help.kitbash3d.com/en/articles/12684646-cyber-month-2026-sale",
-    "title": "KitBash3D Cyber Month · Offre à prix réduit",
-    "tool": "kitbash3d"
   },
   {
     "cond": "L’aide officielle recense les ressources Cargo gratuites et les kits gratuits du site. Les kits complets et fichiers FBX/OBJ nécessitent un compte et une commande gratuite. L’usage personnel ou commercial est permis dans une œuvre plus vaste contenant une part substantielle de contenu nouveau. La revente des ressources seules est interdite. Le fournisseur peut modifier ou arrêter l’accès gratuit sans date de fin fixe annoncée.",
@@ -203,6 +203,13 @@
     "tool": "lovart"
   },
   {
+    "cond": "Standing offer on lumalabs.ai/pricing: Plus $300/yr (vs $360), Pro $900/yr (vs $1,080), Ultra $3,000/yr (vs $3,600) with shared multi-model credits.",
+    "expires": null,
+    "src": "https://lumalabs.ai/pricing",
+    "title": "Luma AI · Offre à prix réduit",
+    "tool": "luma"
+  },
+  {
     "cond": "Permanent ; jusqu'à 10 tâches en file ; les actifs sont publics sous licence CC BY 4.0 (usage commercial avec attribution à Meshy)",
     "expires": null,
     "src": "https://www.meshy.ai/pricing",
@@ -229,13 +236,6 @@
     "src": "https://narrateai.app/",
     "title": "NarrateAI Free · Accès gratuit",
     "tool": "narrateai"
-  },
-  {
-    "cond": "La publication officielle indique 40 % de remise la première année ou 30 % le premier mois de Business jusqu’au 2026-12-14 à 23:59, heure du Pacifique. Jusqu’à 60 membres partagent les crédits sans frais par siège, avec budgets par membre et projet, droits par rôle et licence commerciale. Vérifiez au paiement le prix final en USD, l’admissibilité, les taxes, le renouvellement et tout code promo. L’offre Black Friday des comptes individuels, jusqu’au 30 novembre, suit des conditions distinctes.",
-    "expires": "2026-12-14",
-    "src": "https://x.com/openart_ai/status/2125357248654520825",
-    "title": "OpenArt Business Cyber Monday · Offre à prix réduit",
-    "tool": "openart"
   },
   {
     "cond": "L’offre Free comprend 60 crédits par mois. Les nouveaux utilisateurs peuvent essayer Pro 7 jours sans carte, puis choisir une offre payante ou rester sur Free. Les exports gratuits portent un filigrane. Le tableau tarifaire indique une limite de 3 jours pour l’export MP4 et des clips jusqu’à 1080p. Aucune date de fin commune n’est publiée.",
@@ -285,13 +285,6 @@
     "src": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
     "title": "Tripo Studio · Accès gratuit",
     "tool": "tripo3d"
-  },
-  {
-    "cond": "Selon la doc officielle, le code BLACKFRIDAY2026 donne -60 % sur Lifetime Premium jusqu’au 15/12/2026 (79,20 $ au relevé). Valable uniquement sur Lifetime Premium ; API modèles et stockage cloud facturés séparément.",
-    "expires": "2026-12-15",
-    "src": "https://typingmind.com/buy",
-    "title": "TypingMind Lifetime Premium · Offre avec accès à vie",
-    "tool": "typingmind"
   },
   {
     "cond": "10 crédits par jour, puis un quota distinct de 100 par mois. Aucun report. Les morceaux longs sont limités à trois par jour.",
